@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="営業・投資・財務キャッシュフロー、運転資金、直接法と間接法">
+
+<title>3-4 キャッシュフロー ― 利益と現金収支の関係 – 財務分析 勉強会</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">財務分析 勉強会</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="サーチ"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="ナビゲーションを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">ホーム</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul class="collapse">
+  <li><a href="#statement-of-cash-flowsキャッシュフロー計算書" id="toc-statement-of-cash-flowsキャッシュフロー計算書" class="nav-link active" data-scroll-target="#statement-of-cash-flowsキャッシュフロー計算書"><span class="header-section-number">1</span> Statement of Cash Flows（キャッシュフロー計算書）</a></li>
+  <li><a href="#営業キャッシュフローcfo" id="toc-営業キャッシュフローcfo" class="nav-link" data-scroll-target="#営業キャッシュフローcfo"><span class="header-section-number">2</span> 営業キャッシュフロー（CFO）</a></li>
+  <li><a href="#投資キャッシュフローcfi" id="toc-投資キャッシュフローcfi" class="nav-link" data-scroll-target="#投資キャッシュフローcfi"><span class="header-section-number">3</span> 投資キャッシュフロー（CFI）</a></li>
+  <li><a href="#財務キャッシュフローcff" id="toc-財務キャッシュフローcff" class="nav-link" data-scroll-target="#財務キャッシュフローcff"><span class="header-section-number">4</span> 財務キャッシュフロー（CFF）</a></li>
+  <li><a href="#直接法direct-methodと間接法indirect-method" id="toc-直接法direct-methodと間接法indirect-method" class="nav-link" data-scroll-target="#直接法direct-methodと間接法indirect-method"><span class="header-section-number">5</span> 直接法（Direct method）と間接法（Indirect method）</a></li>
+  <li><a href="#補足同じ取引を直接法間接法で計算する" id="toc-補足同じ取引を直接法間接法で計算する" class="nav-link" data-scroll-target="#補足同じ取引を直接法間接法で計算する"><span class="header-section-number">6</span> 補足：同じ取引を直接法・間接法で計算する</a></li>
+  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">7</span> 財務分析への応用</a></li>
+  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">8</span> 理解度チェック</a></li>
+  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">9</span> 参考資料</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3-4 キャッシュフロー ― 利益と現金収支の関係</h1>
+</div>
+
+<div>
+  <div class="description">
+    営業・投資・財務キャッシュフロー、運転資金、直接法と間接法
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>参考資料の3-4（pp.198–203）に沿って、キャッシュフローの分類と、発生主義で作成されたPL・BSから現金収支を求める考え方を整理する。</p>
+<section id="statement-of-cash-flowsキャッシュフロー計算書" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="statement-of-cash-flowsキャッシュフロー計算書"><span class="header-section-number">1</span> Statement of Cash Flows（キャッシュフロー計算書）</h2>
+<p>キャッシュフロー計算書は、一定期間に企業がどのように現金を獲得し、何に使用したかを示す。PLが収益と費用の発生を記録するのに対し、CFは現金収支を記録する。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>区分</th>
+<th>英語</th>
+<th>主な内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>営業キャッシュフロー</td>
+<td>Cash Flow from Operations（CFO）</td>
+<td>売上代金の回収、仕入代金・給与・税金の支払い</td>
+</tr>
+<tr class="even">
+<td>投資キャッシュフロー</td>
+<td>Cash Flow from Investing（CFI）</td>
+<td>固定資産の購入・売却、企業買収等</td>
+</tr>
+<tr class="odd">
+<td>財務キャッシュフロー</td>
+<td>Cash Flow from Financing（CFF）</td>
+<td>借入・社債発行、借入返済、株式発行、自己株買取、配当</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[
+\text{Ending cash balance}=\text{Beginning cash}+CFO+CFI+CFF
+\]</span></p>
+<p>為替換算による影響等は上式では省略している。実際の財務諸表では現金及び現金同等物の範囲にも注意する。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[期首現金 50] --&gt; B[営業 CF +100] --&gt; C[投資 CF ▲70] --&gt; D[財務 CF +20] --&gt; E[期末現金 100]
+    classDef cash fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef op fill:#dcefe5,stroke:#78a991,color:#254e40
+    classDef inv fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef fin fill:#e9e0f2,stroke:#a58bbd,color:#513d69
+    class A,E cash
+    class B op
+    class C inv
+    class D fin
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>現金が増加していても、営業活動から現金を獲得したとは限らない。借入による現金増加はCFFであり、企業の本業の収益力を示すものではない。</p>
+</section>
+<section id="営業キャッシュフローcfo" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="営業キャッシュフローcfo"><span class="header-section-number">2</span> 営業キャッシュフロー（CFO）</h2>
+<section id="当期利益からcfoへの調整" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="当期利益からcfoへの調整"><span class="header-section-number">2.1</span> 当期利益からCFOへの調整</h3>
+<p>間接法（Indirect method）では、当期利益を出発点として、現金収支を伴わない損益、投資・財務活動に関係する損益、運転資金の増減を調整する。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">CFOへの調整</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>当期利益</td>
+<td style="text-align: right;">出発点</td>
+<td>発生主義による利益</td>
+</tr>
+<tr class="even">
+<td>Non-cash expense（減価償却ほか）</td>
+<td style="text-align: right;">＋</td>
+<td>当期の現金支出を伴わない費用</td>
+</tr>
+<tr class="odd">
+<td>Capital gain（売却益）</td>
+<td style="text-align: right;">▲</td>
+<td>固定資産の売却収入はCFIに計上</td>
+</tr>
+<tr class="even">
+<td>Capital loss（売却損）</td>
+<td style="text-align: right;">＋</td>
+<td>同上</td>
+</tr>
+<tr class="odd">
+<td>Working capital（運転資金増減）</td>
+<td style="text-align: right;">±</td>
+<td>収益・費用の認識と現金収支の時期の差</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="減価償却費を加算する理由" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="減価償却費を加算する理由"><span class="header-section-number">2.2</span> 減価償却費を加算する理由</h3>
+<p>設備100を現金で購入し、5年間で定額償却する場合、購入時にCFIが100減少する。その後の減価償却費20は毎年PLに計上されるが、その時点で新たな現金支出は生じない。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>取引</th>
+<th style="text-align: right;">PLへの影響</th>
+<th style="text-align: right;">CFOへの影響</th>
+<th style="text-align: right;">CFIへの影響</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>設備購入</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">▲100</td>
+</tr>
+<tr class="even">
+<td>年間減価償却</td>
+<td style="text-align: right;">▲20</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>税効果を除く。間接法では当期利益に含まれる減価償却費20を加算して、現金支出を伴わない費用の影響を取り消す。減価償却そのものが現金を生むわけではない。</p>
+</section>
+<section id="運転資金working-capitalの増減" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="運転資金working-capitalの増減"><span class="header-section-number">2.3</span> 運転資金（Working capital）の増減</h3>
+<p>ここでは現金や有利子負債を除く営業関連の資産・負債を考える。例えば売掛金・在庫・買掛金に限定すれば、営業運転資金は次式で表せる。</p>
+<p><span class="math display">\[
+WC=AR+Inventory-AP
+\]</span></p>
+<p><span class="math display">\[
+\text{CFOへの調整}=-\Delta AR-\Delta Inventory+\Delta AP
+\]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>勘定科目</th>
+<th style="text-align: right;">増加時のCFO調整</th>
+<th style="text-align: right;">減少時のCFO調整</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>売掛金（Accounts receivable）</td>
+<td style="text-align: right;">▲</td>
+<td style="text-align: right;">＋</td>
+<td>売上と回収の差</td>
+</tr>
+<tr class="even">
+<td>在庫（Inventory）</td>
+<td style="text-align: right;">▲</td>
+<td style="text-align: right;">＋</td>
+<td>仕入と売上原価の差</td>
+</tr>
+<tr class="odd">
+<td>買掛金（Accounts payable）</td>
+<td style="text-align: right;">＋</td>
+<td style="text-align: right;">▲</td>
+<td>仕入と支払いの差</td>
+</tr>
+<tr class="even">
+<td>未払賃金・未払税金等</td>
+<td style="text-align: right;">＋</td>
+<td style="text-align: right;">▲</td>
+<td>費用計上と支払いの差</td>
+</tr>
+</tbody>
+</table>
+<p>例えば原価60の商品を100で掛け売りしたとき、利益は40増加するが、販売時点の現金収支はゼロである。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>借方（Debit）</th>
+<th>貸方（Credit）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>売掛金 100</td>
+<td>売上高 100</td>
+</tr>
+<tr class="even">
+<td>売上原価 60</td>
+<td>在庫 60</td>
+</tr>
+</tbody>
+</table>
+<p>間接法では当期利益40から売掛金増加100を差し引き、在庫減少60を加算するため、CFOは0となる。商品購入時の現金支出は別の取引として扱う。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[当期利益 40] --&gt; B[売掛金増加 ▲100] --&gt; C[在庫減少 +60] --&gt; D[CFO 0]
+    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef adj fill:#e2eaf4,stroke:#839fbe,color:#294662
+    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40
+    class A pl
+    class B,C adj
+    class D cf
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>売掛金や在庫が増加する理由には売上成長と回収遅延・過剰在庫の両方がある。CFOの悪化を分析する際は、残高の増加率を売上高や売上原価の伸びと比較する必要がある。</p>
+</section>
+<section id="キャッシュフロー分類におけるu.s.gaapとifrsの差利息配当金" class="level3" data-number="2.4">
+<h3 data-number="2.4" class="anchored" data-anchor-id="キャッシュフロー分類におけるu.s.gaapとifrsの差利息配当金"><span class="header-section-number">2.4</span> キャッシュフロー分類におけるU.S.GAAPとIFRSの差（利息・配当金）</h3>
+<p>図表3-8の整理（IFRS 18適用前）。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th>U.S.GAAP</th>
+<th>IFRS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>受取利息・受取配当金</td>
+<td>営業C/F</td>
+<td>営業C/F or 投資C/F</td>
+</tr>
+<tr class="even">
+<td>支払利息</td>
+<td>営業C/F</td>
+<td>営業C/F or 財務C/F</td>
+</tr>
+<tr class="odd">
+<td>支払配当金</td>
+<td>財務C/F</td>
+<td>営業C/F or 財務C/F</td>
+</tr>
+</tbody>
+</table>
+<p>例えば支払利息控除前のCFOが100、支払利息20の場合、営業CFに分類すればCFOは80、財務CFに分類すればCFOは100となる。現金収支の合計は変わらないため、企業間比較では分類を揃える必要がある。</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ノート</span>IFRS 18による変更（補足）
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>2027年1月1日以降開始する事業年度から適用されるIFRS 18（早期適用可）に伴い、IAS 7も改正される。一般的な事業会社では受取利息・受取配当金は投資CF、支払利息・支払配当金は財務CFとなる。また間接法の出発点は営業利益となる。特定の主要事業活動を有する企業には別の取扱いがある。上表は適用前の基準に基づく。</p>
+</div>
+</div>
+</section>
+</section>
+<section id="投資キャッシュフローcfi" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="投資キャッシュフローcfi"><span class="header-section-number">3</span> 投資キャッシュフロー（CFI）</h2>
+<ul>
+<li>＋ Sale’s proceeds from fixed assets（資産売却）</li>
+<li>▲ Acquisition of fixed assets（固定資産購入）</li>
+</ul>
+<p>固定資産を売却したとき、PLには売却価額と帳簿価額の差額が売却損益として計上される。一方、CFIには実際に受け取った売却代金の全額が計上される。</p>
+<p>例えば、帳簿価額70の設備を100で現金売却した場合の仕訳は以下のとおり（税金等を除く）。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>借方</th>
+<th>貸方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>現金 100</td>
+<td>固定資産 70</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>固定資産売却益 30</td>
+</tr>
+</tbody>
+</table>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[固定資産売却代金 100] --&gt; B[帳簿価額 70]
+    A --&gt; C[売却益 30]
+    C --&gt; D[PL 当期利益に +30]
+    D --&gt; E[間接法 CFOで ▲30]
+    A --&gt; F[CFIに +100]
+    classDef asset fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40
+    class A,B asset
+    class C,D pl
+    class E,F cf
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>売却益30をCFOから除外するのは、売却代金100をCFIに計上するためであり、売却益が存在しなかったという意味ではない。</p>
+<p>CFIがマイナスであっても、それだけで悪いとは判断できない。維持更新投資と成長投資では将来のCFへの意味が異なる。</p>
+</section>
+<section id="財務キャッシュフローcff" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="財務キャッシュフローcff"><span class="header-section-number">4</span> 財務キャッシュフロー（CFF）</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>キャッシュイン</th>
+<th>キャッシュアウト</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>借入・社債発行</td>
+<td>借入返済</td>
+</tr>
+<tr class="even">
+<td>株式発行</td>
+<td>自己株買取</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>現金配当</td>
+</tr>
+</tbody>
+</table>
+<p>借入で100の現金を受け取っても収益は発生しない。また、借入元本100を返済しても費用は発生しない。いずれも現金と負債の増減としてBSに反映される。</p>
+<p>元本返済と支払利息を区別することが重要である。前者は負債の減少であり、後者は資金調達に伴う費用である。なお、株式を対価とする買収や現金支出を伴わないリース開始などの非資金取引は、当初のCFには計上されない。</p>
+</section>
+<section id="直接法direct-methodと間接法indirect-method" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="直接法direct-methodと間接法indirect-method"><span class="header-section-number">5</span> 直接法（Direct method）と間接法（Indirect method）</h2>
+<p>直接法は売上債権の現金回収や仕入債務の現金支払いなどを個別に集計する。間接法は利益を起点として、非現金費用や運転資金の増減等を調整する。同じ分類・範囲を前提とすれば、両者で求められるCFOは一致する。</p>
+<section id="売上債権の現金回収図表3-10" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="売上債権の現金回収図表3-10"><span class="header-section-number">5.1</span> 売上債権の現金回収（図表3-10）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>売上債権の増加要因</th>
+<th>売上債権の減少・期末残高</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>期首売上債権</td>
+<td>売上債権の現金回収</td>
+</tr>
+<tr class="even">
+<td>売上高</td>
+<td>期末売上債権</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[
+\text{現金回収}=\text{売上高}-\Delta\text{売上債権}
+\]</span></p>
+<p>売上高100,000、売上債権増加1,000の場合、現金回収は99,000。売上として計上された金額のうち1,000はまだ回収されていない。</p>
+</section>
+<section id="在庫増減と仕入額の関係図表3-11" class="level3" data-number="5.2">
+<h3 data-number="5.2" class="anchored" data-anchor-id="在庫増減と仕入額の関係図表3-11"><span class="header-section-number">5.2</span> 在庫増減と仕入額の関係（図表3-11）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>在庫の増加要因</th>
+<th>在庫の減少・期末残高</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>期首在庫</td>
+<td>売上原価</td>
+</tr>
+<tr class="even">
+<td>仕入高</td>
+<td>期末在庫</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[
+\text{仕入高}=\text{売上原価}+\Delta\text{在庫}
+\]</span></p>
+<p>売上原価40,000、在庫減少2,000の場合、仕入高は38,000。売上原価の一部は過年度に仕入れた在庫で賄われているため、当期仕入高は売上原価より小さい。</p>
+</section>
+<section id="仕入債務の現金支払い図表3-12" class="level3" data-number="5.3">
+<h3 data-number="5.3" class="anchored" data-anchor-id="仕入債務の現金支払い図表3-12"><span class="header-section-number">5.3</span> 仕入債務の現金支払い（図表3-12）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>仕入債務の減少・期末残高</th>
+<th>仕入債務の増加要因</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>仕入債務の現金支払い</td>
+<td>期首仕入債務</td>
+</tr>
+<tr class="even">
+<td>期末仕入債務</td>
+<td>仕入高</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[
+\text{現金支払い}=\text{仕入高}-\Delta\text{仕入債務}
+\]</span></p>
+<p>仕入高38,000、仕入債務増加4,000の場合、現金支払いは34,000。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[売上原価 40,000] --&gt;|在庫減少 2,000| B[仕入高 38,000]
+    B --&gt;|仕入債務増加 4,000| C[現金支払い 34,000]
+    classDef a fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef b fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef c fill:#dcefe5,stroke:#78a991,color:#254e40
+    class A a
+    class B b
+    class C c
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>これらの式は売掛金の貸倒れ、為替換算、買収による残高変動等を除いた単純化したケースである。実務ではBSの前期比だけで現金収支を正確に逆算できるとは限らない。</p>
+</section>
+<section id="直接法による営業キャッシュフローの例図表3-9" class="level3" data-number="5.4">
+<h3 data-number="5.4" class="anchored" data-anchor-id="直接法による営業キャッシュフローの例図表3-9"><span class="header-section-number">5.4</span> 直接法による営業キャッシュフローの例（図表3-9）</h3>
+<p>単位：ドル。参考資料の数値を用いる。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th>計算</th>
+<th style="text-align: right;">現金収支</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>売上債権の現金回収</td>
+<td>100,000 − 1,000</td>
+<td style="text-align: right;">99,000</td>
+</tr>
+<tr class="even">
+<td>仕入債務の現金支払い</td>
+<td>▲40,000 ＋ 2,000 ＋ 4,000</td>
+<td style="text-align: right;">▲34,000</td>
+</tr>
+<tr class="odd">
+<td>賃金現金支払い</td>
+<td>▲5,000 − 3,500</td>
+<td style="text-align: right;">▲8,500</td>
+</tr>
+<tr class="even">
+<td>金利現金支払い</td>
+<td>▲1,000 ＋ 500</td>
+<td style="text-align: right;">▲500</td>
+</tr>
+<tr class="odd">
+<td>税金現金支払い</td>
+<td>▲20,000 ＋ 1,000 ＋ 5,000</td>
+<td style="text-align: right;">▲14,000</td>
+</tr>
+<tr class="even">
+<td>営業キャッシュフロー</td>
+<td></td>
+<td style="text-align: right;">42,000</td>
+</tr>
+</tbody>
+</table>
+<p>税金費用には繰延税金費用が含まれるため、この例では繰延税金負債増加5,000も加算して現金支払額を求めている。</p>
+</section>
+</section>
+<section id="補足同じ取引を直接法間接法で計算する" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="補足同じ取引を直接法間接法で計算する"><span class="header-section-number">6</span> 補足：同じ取引を直接法・間接法で計算する</h2>
+<p>以下は両方式の関係を理解するための追加例。単位は任意、税金等は省略する。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>PL</th>
+<th style="text-align: right;">金額</th>
+<th>BSの増減</th>
+<th style="text-align: right;">金額</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>売上高</td>
+<td style="text-align: right;">100</td>
+<td>売掛金増加</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="even">
+<td>売上原価</td>
+<td style="text-align: right;">▲60</td>
+<td>在庫増加</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>賃金</td>
+<td style="text-align: right;">▲10</td>
+<td>買掛金増加</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td>減価償却費</td>
+<td style="text-align: right;">▲10</td>
+<td></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td>当期利益</td>
+<td style="text-align: right;">20</td>
+<td></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>直接法</th>
+<th style="text-align: right;">金額</th>
+<th>間接法</th>
+<th style="text-align: right;">金額</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>現金回収（100−15）</td>
+<td style="text-align: right;">85</td>
+<td>当期利益</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="even">
+<td>仕入支払い（60＋5−8）</td>
+<td style="text-align: right;">▲57</td>
+<td>減価償却費</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>賃金支払い</td>
+<td style="text-align: right;">▲10</td>
+<td>売掛金増加</td>
+<td style="text-align: right;">▲15</td>
+</tr>
+<tr class="even">
+<td></td>
+<td style="text-align: right;"></td>
+<td>在庫増加</td>
+<td style="text-align: right;">▲5</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td style="text-align: right;"></td>
+<td>買掛金増加</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td>CFO</td>
+<td style="text-align: right;">18</td>
+<td>CFO</td>
+<td style="text-align: right;">18</td>
+</tr>
+</tbody>
+</table>
+<p>直接法では減価償却費が現金支出に含まれず、間接法では当期利益に加算して取り消される。運転資金の調整も両方式で実質的に同じことを行っている。</p>
+</section>
+<section id="財務分析への応用" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">7</span> 財務分析への応用</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>CFの動き</th>
+<th>確認したいこと</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>利益増加・CFO減少</td>
+<td>売掛金・在庫の増加、利益の現金化</td>
+</tr>
+<tr class="even">
+<td>CFO増加・買掛金急増</td>
+<td>支払条件の変更、支払遅延、サプライヤーファイナンス</td>
+</tr>
+<tr class="odd">
+<td>CFIの大幅なマイナス</td>
+<td>維持更新投資、成長投資、買収の内訳</td>
+</tr>
+<tr class="even">
+<td>CFFの大幅なプラス</td>
+<td>外部調達への依存、借換え、新規資金調達</td>
+</tr>
+</tbody>
+</table>
+<p>クレジット分析では、CFOから設備投資や利払い等を控除した後に、債務返済に充当できる現金がどれだけ残るかが重要になる。次節3-5ではFCFFとFCFEを扱う。</p>
+</section>
+<section id="理解度チェック" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">8</span> 理解度チェック</h2>
+<ol type="1">
+<li>減価償却費を間接法で加算するのはなぜか。</li>
+<li>売上高300,000、売掛金が20,000減少した場合、現金回収額はいくらか（参考資料p.202–203）。</li>
+<li>売上原価60、在庫増加10、買掛金減少5の場合、仕入先への現金支払額はいくらか。</li>
+<li>帳簿価額80の設備を100で現金売却した場合、売却益に対する間接法のCFO調整額とCFIはいくらか。</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ヒント</span>解答
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>当期の現金支出を伴わない費用を取り消すため。</li>
+<li>320,000。過年度の売上債権も回収している。</li>
+<li>75（60＋10＋5）。</li>
+<li>CFO調整▲20、CFI＋100（税効果を除く）。</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="参考資料" class="level2" data-number="9">
+<h2 data-number="9" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">9</span> 参考資料</h2>
+<ul>
+<li>勉強会参考資料「3-4 キャッシュフロー」pp.198–203、図表3-8～3-12。</li>
+<li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html/">IFRS Foundation – IAS 7 Statement of Cash Flows</a></li>
+<li><a href="https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf">IFRS Foundation – IFRS 18 Project Summary</a></li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

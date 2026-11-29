@@ -1,0 +1,17 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "財務分析 勉強会"
+  navbar:
+    left:
+      - href: index.qmd
+        text: ホーム
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    link-external-newwindow: true
+lang: ja

@@ -1,0 +1,118 @@
+---
+title: "3-8 在庫の評価方法 ― その2（低価法）"
+description: "NRV、再調達価格、評価損の戻し入れ"
+lang: ja
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    link-external-newwindow: true
+---
+
+在庫の評価は取得原価の配分だけで完結しない。販売によって回収できる金額が取得原価を下回る場合には、損失を販売時まで先送りせず、在庫の帳簿価額を引き下げる必要がある。
+
+## 低価法
+
+物理的劣化（Deterioration）、陳腐化（Obsolescence）、市場価格の下落などにより、在庫の回収可能な価額が低下することがある。低価法はこうした損失を適時に認識するための方法である。
+
+## IFRS（Lower of cost or NRV）
+
+$$NRV=見積販売価格-見積完成コスト-見積販売コスト$$
+
+$$在庫評価額=\min(Cost,NRV)$$
+
+NRV（Net realizable value、正味実現可能価額）は企業自身が通常の営業過程で回収できる正味金額であり、市場参加者の公正価値とは必ずしも一致しない。
+
+### 評価損と戻し入れ（Reversal）
+
+| 項目 | 借方 | 貸方 |
+|---|---|---|
+| 評価減7 | 棚卸資産評価損 7 | 在庫 7 |
+| 戻し入れ7 | 在庫 7 | 棚卸資産評価損の戻し入れ 7 |
+
+評価減は現金支出を伴わない。IFRSではNRVが回復したとき、以前の評価減の範囲内で戻し入れる。元の取得原価を超える評価益は計上しない。
+
+## U.S.GAAP（Lower of cost or market）
+
+| 評価方法 | 比較対象 | 評価減後の戻し入れ |
+|---|---|---|
+| IFRS（FIFO、加重平均法） | NRV | 可能（上限は以前の評価減） |
+| U.S.GAAP（FIFO、加重平均法） | NRV | 原則不可 |
+| U.S.GAAP（LIFO、Retail inventory method） | Market | 原則不可 |
+
+U.S.GAAPのLIFO等ではMarketを単純に再調達価格とせず、上限と下限を設定する。
+
+## U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定（図表3-25）
+
+- 上限：NRV
+- 再調達価格（Current replacement cost）
+- 下限：NRV − Normal profit margin（通常の利益額）
+
+$$Market=\operatorname{median}(NRV,Replacement\ cost,NRV-Normal\ profit)$$
+
+$$在庫評価額=\min(Cost,Market)$$
+
+```{mermaid}
+flowchart LR
+ A["再調達価格"] --> B{"NRVを超える？"}
+ B -- Yes --> C["上限：NRV"]
+ B -- No --> D{"NRV−通常利益を下回る？"}
+ D -- Yes --> E["下限：NRV−通常利益"]
+ D -- No --> F["再調達価格"]
+ C --> G["取得原価と比較し低い方"]
+ E --> G
+ F --> G
+ classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568
+ classDef green fill:#dceee5,stroke:#83b39d,color:#285d46
+ class A,B,D blue
+ class C,E,F,G green
+```
+
+上限は回収見込額を超える評価を防ぎ、下限は再調達価格の一時的な低下によって過大な評価減を行い、将来の利益を過度に押し上げることを抑える。
+
+## 計算例（p.223、図表3-26）
+
+| 項目 | 金額 |
+|---|---:|
+| Historical cost | $210 |
+| Estimated selling price | $225 |
+| Estimated selling cost | $22 |
+| NRV | $203 |
+| Replacement cost | $197 |
+| Normal profit margin（利益額） | $12 |
+
+IFRSでは $\min(210,203)=203$ となり、評価損は $7。翌期NRVが $213 に回復すると帳簿価額は $210、戻し入れは $7 となる。
+
+補足として同じ数値をU.S.GAAPのLIFOに当てはめると、下限は $203-12=191$。再調達価格197は上下限内なのでMarketは197、評価損は13となる。翌期の戻し入れは原則として認められない。
+
+| 時点 | IFRS | U.S.GAAP（FIFO） | U.S.GAAP（LIFO、補足計算） |
+|---|---:|---:|---:|
+| 取得時 | 210 | 210 | 210 |
+| 評価減後 | 203 | 203 | 197 |
+| 翌期NRV回復後 | 210 | 203 | 197 |
+
+同じ在庫を継続保有し、追加の評価減がない場合。
+
+## 財務分析への応用
+
+評価減は当期利益と資産を減少させるが、それ自体は非現金費用である。翌期に在庫を販売すると低い帳簿価額が原価になるため、利益率が改善して見える場合がある。IFRSでは戻し入れ自体も利益改善要因になる。市況関連企業では数量、販売価格、評価損・戻し入れを分けて分析する。
+
+農産物・鉱産物等については一定の業界慣行・基準上の例外がある。すべての農産物・鉱産物が無条件に時価評価されるわけではない（IFRSではIAS 2の測定範囲の例外等）。
+
+## 理解度チェック
+
+1. Cost 100、NRV 80の場合のIFRS評価額は？
+2. 翌期NRVが110になったときのIFRSの戻し入れ額は？
+3. LIFOでNRV 90、通常利益20、再調達価格60、取得原価100の場合のMarketは？
+
+::: {.callout-tip collapse="true"}
+## 解答
+1. 80。
+2. 20（取得原価100が上限）。
+3. 70（下限）。評価損は30。
+:::
+
+## 参考資料
+
+- 勉強会参考資料 3-8（pp.220–224）、図表3-24～3-26。

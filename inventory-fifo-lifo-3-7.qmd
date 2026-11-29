@@ -1,0 +1,128 @@
+---
+title: "3-7 在庫の評価方法 ― その1（FIFOとLIFO）"
+description: "原価配分、LIFO ReserveとLIFO Liquidation"
+lang: ja
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    link-external-newwindow: true
+---
+
+在庫評価方法は、販売した商品にどの取得原価を対応させるかを決める。現物の移動順序と会計上の原価配分は必ずしも一致しない。
+
+## FIFOとLIFO
+
+- First-in first-out（FIFO、先入先出法）：古い取得原価から売上原価に振り替える。
+- Last-in first-out（LIFO、後入先出法）：新しい取得原価から売上原価に振り替える。IFRSでは認められない。
+- Weighted average cost（加重平均価格法）：取得原価を数量で加重平均する。
+
+$$Beg.\ Inventory+Purchase-End.\ Inventory=COGS$$
+
+販売可能な在庫原価の総額は同じであるため、期末在庫を高く評価すれば売上原価（COGS）は低くなる。
+
+```{mermaid}
+flowchart LR
+ A["古い在庫<br/>100個 × $10"] --> B["FIFO：COGS $1,000"]
+ C["新しい在庫<br/>100個 × $14"] --> D["FIFO：期末在庫 $1,400"]
+ A --> E["LIFO：期末在庫 $1,000"]
+ C --> F["LIFO：COGS $1,400"]
+ classDef old fill:#f3e3cc,stroke:#c4a16e,color:#694c28
+ classDef new fill:#dce8f5,stroke:#89a9cc,color:#294c75
+ classDef cost fill:#e9dce0,stroke:#bd929d,color:#713e4b
+ classDef stock fill:#dcece3,stroke:#88b29c,color:#285c46
+ class A old
+ class C new
+ class B,F cost
+ class D,E stock
+```
+
+### 同一の取引を3つの方法で比較
+
+上図の在庫200個のうち100個を1個 $20で販売したとする（仕入後に販売、期間加重平均）。
+
+| 項目 | FIFO | LIFO | 加重平均価格法 |
+|---|---:|---:|---:|
+| 売上高 | 2,000 | 2,000 | 2,000 |
+| 売上原価 | 1,000 | 1,400 | 1,200 |
+| 期末在庫 | 1,400 | 1,000 | 1,200 |
+| 売上総利益 | 1,000 | 600 | 800 |
+| グロスマージン | 50% | 30% | 40% |
+
+## FIFOとLIFOの差異（図表3-17、3-21）
+
+仕入価格が継続的に上昇し、古いLIFO在庫を取り崩さない場合の一般的な比較。
+
+| 評価方法 | 売上原価（インフレ時） | 期末在庫（インフレ時） | 利益水準 |
+|---|---|---|---|
+| FIFO（U.S.GAAP, IFRS） | 昔の購入価格（低い） | 最近の購入価格（高い） | 高い |
+| LIFO（U.S.GAAP only） | 最近の購入価格（高い） | 昔の購入価格（低い） | 低い |
+| Weighted average cost | 平均価格（中間） | 平均価格（中間） | 中間 |
+
+LIFOは最近の原価を売上に対応させるため、インフレ時の利益は現在の仕入コストに近い。一方、BSには古い取得原価が残るため、在庫の現在価値から乖離し得る。税務上もLIFOを用いれば、利益の低下によって税金が少なくなる可能性がある。税効果がなければ原価配分だけで現金収支は変わらない。
+
+## LIFO Reserve
+
+補足：異なる在庫評価方法を採用する企業を比較するため、LIFO Reserve（FIFO等とLIFOによる在庫評価額の差額）を利用する。FIFOとの差額として開示されている場合、次の調整が可能である。
+
+$$\begin{aligned}
+Inventory_{FIFO}&=Inventory_{LIFO}+LIFO\ Reserve\\
+COGS_{FIFO}&=COGS_{LIFO}-\Delta LIFO\ Reserve
+\end{aligned}$$
+
+例えば期首Reserve 100、期末Reserve 150、LIFO COGS 900ならFIFO COGSは850。Reserveの増加50は当期の原価差であり、期末Reserve全額150を控除するわけではない。税率25%なら、単純化したBS調整では在庫＋150、繰延税金負債＋37.5、資本＋112.5となる。
+
+## LIFO Liquidation（pp.217–219）
+
+購入数量が販売数量を下回ると、古いLIFO在庫の層が売上原価に流入する。インフレ下では現在の仕入価格より低い原価が認識され、利益が一時的に改善する。
+
+### 図表3-22の計算例
+
+| 購入年 | 個数 | 購入単価 | 在庫金額 |
+|---|---:|---:|---:|
+| 2024 | 240 | $10 | $2,400 |
+| 2025 | 280 | $11 | $3,080 |
+| 2026 | 280 | $12 | $3,360 |
+| 2027年期首 | 800 | | $8,840 |
+
+2027年は仕入ゼロ、560個を販売。現在の仕入単価は $14 とする。
+
+$$COGS=280\times12+280\times11=6,440$$
+
+$$End.\ Inventory=240\times10=2,400$$
+
+| 項目 | 通常どおり560個を補充した場合 | Liquidation発生 |
+|---|---:|---:|
+| 売上原価 | 7,840 | 6,440 |
+| 粗利益の差 | — | +1,400 |
+
+```{mermaid}
+flowchart LR
+ A["販売560個<br/>仕入ゼロ"] --> B["古い在庫層を取崩し"] --> C["COGS低下<br/>$1,400"] --> D["一時的な利益増加"]
+ classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568
+ classDef amber fill:#f4e7d4,stroke:#c5a16c,color:#70522c
+ class A,B blue
+ class C,D amber
+```
+
+### 財務分析上の着眼点
+
+利益率の改善が価格決定力や生産効率の改善ではなく、古い在庫原価の取崩しに起因する可能性がある。LIFO Reserveの減少は手掛かりだが、価格下落等でも減少するため、それだけでLiquidationと断定しない。在庫数量、注記の利益影響額、翌期の補充コストも確認する。
+
+## 理解度チェック
+
+1. インフレ下で通常、期末在庫が高くなるのはFIFOとLIFOのどちらか。
+2. LIFO Reserveが20増加した場合、FIFO換算のCOGSはLIFOよりいくら低いか。
+3. LIFO Liquidationによる利益増加を恒常的と考えてよいか。
+
+::: {.callout-tip collapse="true"}
+## 解答
+1. FIFO。
+2. 20。
+3. 原則として否。古い低原価在庫の取崩しは継続できるとは限らない。
+:::
+
+## 参考資料
+
+- 勉強会参考資料 3-7（pp.215–220）、図表3-17～3-23。

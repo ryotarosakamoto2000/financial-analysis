@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="NRV、再調達価格、評価損の戻し入れ">
+
+<title>3-8 在庫の評価方法 ― その2（低価法） – 財務分析 勉強会</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">財務分析 勉強会</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="サーチ"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="ナビゲーションを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">ホーム</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul class="collapse">
+  <li><a href="#低価法" id="toc-低価法" class="nav-link active" data-scroll-target="#低価法"><span class="header-section-number">1</span> 低価法</a></li>
+  <li><a href="#ifrslower-of-cost-or-nrv" id="toc-ifrslower-of-cost-or-nrv" class="nav-link" data-scroll-target="#ifrslower-of-cost-or-nrv"><span class="header-section-number">2</span> IFRS（Lower of cost or NRV）</a></li>
+  <li><a href="#u.s.gaaplower-of-cost-or-market" id="toc-u.s.gaaplower-of-cost-or-market" class="nav-link" data-scroll-target="#u.s.gaaplower-of-cost-or-market"><span class="header-section-number">3</span> U.S.GAAP（Lower of cost or market）</a></li>
+  <li><a href="#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定図表3-25" id="toc-u.s.gaap-lifo在庫に低価法を適用する際の時価の決定図表3-25" class="nav-link" data-scroll-target="#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定図表3-25"><span class="header-section-number">4</span> U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定（図表3-25）</a></li>
+  <li><a href="#計算例p.223図表3-26" id="toc-計算例p.223図表3-26" class="nav-link" data-scroll-target="#計算例p.223図表3-26"><span class="header-section-number">5</span> 計算例（p.223、図表3-26）</a></li>
+  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">6</span> 財務分析への応用</a></li>
+  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">7</span> 理解度チェック</a></li>
+  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">8</span> 参考資料</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3-8 在庫の評価方法 ― その2（低価法）</h1>
+</div>
+
+<div>
+  <div class="description">
+    NRV、再調達価格、評価損の戻し入れ
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>在庫の評価は取得原価の配分だけで完結しない。販売によって回収できる金額が取得原価を下回る場合には、損失を販売時まで先送りせず、在庫の帳簿価額を引き下げる必要がある。</p>
+<section id="低価法" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="低価法"><span class="header-section-number">1</span> 低価法</h2>
+<p>物理的劣化（Deterioration）、陳腐化（Obsolescence）、市場価格の下落などにより、在庫の回収可能な価額が低下することがある。低価法はこうした損失を適時に認識するための方法である。</p>
+</section>
+<section id="ifrslower-of-cost-or-nrv" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="ifrslower-of-cost-or-nrv"><span class="header-section-number">2</span> IFRS（Lower of cost or NRV）</h2>
+<p><span class="math display">\[NRV=見積販売価格-見積完成コスト-見積販売コスト\]</span></p>
+<p><span class="math display">\[在庫評価額=\min(Cost,NRV)\]</span></p>
+<p>NRV（Net realizable value、正味実現可能価額）は企業自身が通常の営業過程で回収できる正味金額であり、市場参加者の公正価値とは必ずしも一致しない。</p>
+<section id="評価損と戻し入れreversal" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="評価損と戻し入れreversal"><span class="header-section-number">2.1</span> 評価損と戻し入れ（Reversal）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th>借方</th>
+<th>貸方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>評価減7</td>
+<td>棚卸資産評価損 7</td>
+<td>在庫 7</td>
+</tr>
+<tr class="even">
+<td>戻し入れ7</td>
+<td>在庫 7</td>
+<td>棚卸資産評価損の戻し入れ 7</td>
+</tr>
+</tbody>
+</table>
+<p>評価減は現金支出を伴わない。IFRSではNRVが回復したとき、以前の評価減の範囲内で戻し入れる。元の取得原価を超える評価益は計上しない。</p>
+</section>
+</section>
+<section id="u.s.gaaplower-of-cost-or-market" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="u.s.gaaplower-of-cost-or-market"><span class="header-section-number">3</span> U.S.GAAP（Lower of cost or market）</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>評価方法</th>
+<th>比較対象</th>
+<th>評価減後の戻し入れ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IFRS（FIFO、加重平均法）</td>
+<td>NRV</td>
+<td>可能（上限は以前の評価減）</td>
+</tr>
+<tr class="even">
+<td>U.S.GAAP（FIFO、加重平均法）</td>
+<td>NRV</td>
+<td>原則不可</td>
+</tr>
+<tr class="odd">
+<td>U.S.GAAP（LIFO、Retail inventory method）</td>
+<td>Market</td>
+<td>原則不可</td>
+</tr>
+</tbody>
+</table>
+<p>U.S.GAAPのLIFO等ではMarketを単純に再調達価格とせず、上限と下限を設定する。</p>
+</section>
+<section id="u.s.gaap-lifo在庫に低価法を適用する際の時価の決定図表3-25" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="u.s.gaap-lifo在庫に低価法を適用する際の時価の決定図表3-25"><span class="header-section-number">4</span> U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定（図表3-25）</h2>
+<ul>
+<li>上限：NRV</li>
+<li>再調達価格（Current replacement cost）</li>
+<li>下限：NRV − Normal profit margin（通常の利益額）</li>
+</ul>
+<p><span class="math display">\[Market=\operatorname{median}(NRV,Replacement\ cost,NRV-Normal\ profit)\]</span></p>
+<p><span class="math display">\[在庫評価額=\min(Cost,Market)\]</span></p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+ A["再調達価格"] --&gt; B{"NRVを超える？"}
+ B -- Yes --&gt; C["上限：NRV"]
+ B -- No --&gt; D{"NRV−通常利益を下回る？"}
+ D -- Yes --&gt; E["下限：NRV−通常利益"]
+ D -- No --&gt; F["再調達価格"]
+ C --&gt; G["取得原価と比較し低い方"]
+ E --&gt; G
+ F --&gt; G
+ classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568
+ classDef green fill:#dceee5,stroke:#83b39d,color:#285d46
+ class A,B,D blue
+ class C,E,F,G green
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>上限は回収見込額を超える評価を防ぎ、下限は再調達価格の一時的な低下によって過大な評価減を行い、将来の利益を過度に押し上げることを抑える。</p>
+</section>
+<section id="計算例p.223図表3-26" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="計算例p.223図表3-26"><span class="header-section-number">5</span> 計算例（p.223、図表3-26）</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">金額</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Historical cost</td>
+<td style="text-align: right;">$210</td>
+</tr>
+<tr class="even">
+<td>Estimated selling price</td>
+<td style="text-align: right;">$225</td>
+</tr>
+<tr class="odd">
+<td>Estimated selling cost</td>
+<td style="text-align: right;">$22</td>
+</tr>
+<tr class="even">
+<td>NRV</td>
+<td style="text-align: right;">$203</td>
+</tr>
+<tr class="odd">
+<td>Replacement cost</td>
+<td style="text-align: right;">$197</td>
+</tr>
+<tr class="even">
+<td>Normal profit margin（利益額）</td>
+<td style="text-align: right;">$12</td>
+</tr>
+</tbody>
+</table>
+<p>IFRSでは <span class="math inline">\(\min(210,203)=203\)</span> となり、評価損は $7。翌期NRVが $213 に回復すると帳簿価額は $210、戻し入れは $7 となる。</p>
+<p>補足として同じ数値をU.S.GAAPのLIFOに当てはめると、下限は <span class="math inline">\(203-12=191\)</span>。再調達価格197は上下限内なのでMarketは197、評価損は13となる。翌期の戻し入れは原則として認められない。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>時点</th>
+<th style="text-align: right;">IFRS</th>
+<th style="text-align: right;">U.S.GAAP（FIFO）</th>
+<th style="text-align: right;">U.S.GAAP（LIFO、補足計算）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>取得時</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">210</td>
+</tr>
+<tr class="even">
+<td>評価減後</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">197</td>
+</tr>
+<tr class="odd">
+<td>翌期NRV回復後</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">197</td>
+</tr>
+</tbody>
+</table>
+<p>同じ在庫を継続保有し、追加の評価減がない場合。</p>
+</section>
+<section id="財務分析への応用" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">6</span> 財務分析への応用</h2>
+<p>評価減は当期利益と資産を減少させるが、それ自体は非現金費用である。翌期に在庫を販売すると低い帳簿価額が原価になるため、利益率が改善して見える場合がある。IFRSでは戻し入れ自体も利益改善要因になる。市況関連企業では数量、販売価格、評価損・戻し入れを分けて分析する。</p>
+<p>農産物・鉱産物等については一定の業界慣行・基準上の例外がある。すべての農産物・鉱産物が無条件に時価評価されるわけではない（IFRSではIAS 2の測定範囲の例外等）。</p>
+</section>
+<section id="理解度チェック" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">7</span> 理解度チェック</h2>
+<ol type="1">
+<li>Cost 100、NRV 80の場合のIFRS評価額は？</li>
+<li>翌期NRVが110になったときのIFRSの戻し入れ額は？</li>
+<li>LIFOでNRV 90、通常利益20、再調達価格60、取得原価100の場合のMarketは？</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ヒント</span>解答
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>80。</li>
+<li>20（取得原価100が上限）。</li>
+<li>70（下限）。評価損は30。</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="参考資料" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">8</span> 参考資料</h2>
+<ul>
+<li>勉強会参考資料 3-8（pp.220–224）、図表3-24～3-26。</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

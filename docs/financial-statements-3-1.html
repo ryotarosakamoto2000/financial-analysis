@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="財務諸表の構成要素、収益・費用認識、開示資料、監査意見">
+
+<title>3-1 財務諸表 ― 財務分析の出発点 – 財務分析 勉強会</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">財務分析 勉強会</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="サーチ"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="ナビゲーションを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">ホーム</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul class="collapse">
+  <li><a href="#財務諸表の構成要素" id="toc-財務諸表の構成要素" class="nav-link active" data-scroll-target="#財務諸表の構成要素"><span class="header-section-number">1</span> 財務諸表の構成要素</a></li>
+  <li><a href="#収益認識revenue-recognition" id="toc-収益認識revenue-recognition" class="nav-link" data-scroll-target="#収益認識revenue-recognition"><span class="header-section-number">2</span> 収益認識（Revenue recognition）</a></li>
+  <li><a href="#契約資産契約負債" id="toc-契約資産契約負債" class="nav-link" data-scroll-target="#契約資産契約負債"><span class="header-section-number">3</span> 契約資産・契約負債</a></li>
+  <li><a href="#費用認識expense-recognition" id="toc-費用認識expense-recognition" class="nav-link" data-scroll-target="#費用認識expense-recognition"><span class="header-section-number">4</span> 費用認識（Expense recognition）</a></li>
+  <li><a href="#各種報告書" id="toc-各種報告書" class="nav-link" data-scroll-target="#各種報告書"><span class="header-section-number">5</span> 各種報告書</a></li>
+  <li><a href="#監査報告書auditors-report" id="toc-監査報告書auditors-report" class="nav-link" data-scroll-target="#監査報告書auditors-report"><span class="header-section-number">6</span> 監査報告書（Auditor’s report）</a></li>
+  <li><a href="#ifrsとus-gaapの比較" id="toc-ifrsとus-gaapの比較" class="nav-link" data-scroll-target="#ifrsとus-gaapの比較"><span class="header-section-number">7</span> IFRSとUS GAAPの比較</a></li>
+  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">8</span> 理解度チェック</a></li>
+  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">9</span> 参考資料</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3-1 財務諸表 ― 財務分析の出発点</h1>
+</div>
+
+<div>
+  <div class="description">
+    財務諸表の構成要素、収益・費用認識、開示資料、監査意見
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>本稿は勉強会参考資料「3-1 財務諸表」（pp.188–192の該当部分）に沿った補足教材である。参考書の論点を起点に、仕訳、具体例、アナリストの着眼点を追加する。金額例は説明用の仮定であり、税金等は省略する。</p>
+<section id="財務諸表の構成要素" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="財務諸表の構成要素"><span class="header-section-number">1</span> 財務諸表の構成要素</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>要素</th>
+<th>英語</th>
+<th>意味</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>資産</td>
+<td>Asset</td>
+<td>過去の事象の結果として企業が支配する現在の経済的資源</td>
+<td>現金、設備、売掛金</td>
+</tr>
+<tr class="even">
+<td>負債</td>
+<td>Liability</td>
+<td>過去の事象の結果として経済的資源を移転する現在の義務</td>
+<td>買掛金、借入金</td>
+</tr>
+<tr class="odd">
+<td>資本</td>
+<td>Equity</td>
+<td>資産から負債を控除した残余持分</td>
+<td>資本金、利益剰余金</td>
+</tr>
+<tr class="even">
+<td>収益（広義）</td>
+<td>Income</td>
+<td>出資以外の資産増加・負債減少による資本の増加</td>
+<td>売上高、売却益</td>
+</tr>
+<tr class="odd">
+<td>費用</td>
+<td>Expense</td>
+<td>株主への分配以外の資産減少・負債増加による資本の減少</td>
+<td>売上原価、給与</td>
+</tr>
+</tbody>
+</table>
+<p>Income は通常の活動から生じる Revenue より広い概念である。資産は物理的な所有物に限らず、経済的便益を生み出す可能性のある権利も含む。</p>
+<p><span class="math display">\[
+Assets = Liabilities + Equity
+\]</span></p>
+<p>現金100を借り入れると資産と負債が100ずつ増えるが、収益は発生しない。株主から100の出資を受けても収益にはならない。</p>
+<section id="財務三表の関係補足" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="財務三表の関係補足"><span class="header-section-number">1.1</span> 財務三表の関係（補足）</h3>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[期首 BS] --&gt; B[期末 BS]
+    P[PL：期間損益] --&gt; R[利益剰余金の変動] --&gt; B
+    C[CF：現金収支] --&gt; H[現金残高の変動] --&gt; B
+    classDef bs fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40
+    class A,B bs
+    class P,R pl
+    class C,H cf
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>BSは一時点の残高（ストック）、PLとCFは一定期間の変動（フロー）を示す。利益剰余金には配当等、現金残高には為替換算等も影響する。</p>
+<p>原価60の商品を100で掛け売りした場合、売掛金が100増え、在庫が60減る。利益は40増えるが、販売時点の現金増減はゼロである。発生主義による利益と現金収支は一致しない。</p>
+</section>
+</section>
+<section id="収益認識revenue-recognition" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="収益認識revenue-recognition"><span class="header-section-number">2</span> 収益認識（Revenue recognition）</h2>
+<p>IFRS 15と米国ASC 606は共通の基本モデルを採用する。顧客への財・サービスの移転を、企業が受け取ると見込む対価に対応させて収益として認識する。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[1 契約の識別] --&gt; B[2 履行義務の識別] --&gt; C[3 取引価格の特定] --&gt; D[4 価格の配分] --&gt; E[5 収益認識]
+    classDef s fill:#e1eaf5,stroke:#8ca4c0,color:#253c55
+    classDef m fill:#f8e9d6,stroke:#c6a171,color:#62451f
+    classDef e fill:#dcefe5,stroke:#79a992,color:#244e3e
+    class A,B s
+    class C,D m
+    class E e
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<section id="step-1契約の識別" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="step-1契約の識別"><span class="header-section-number">2.1</span> Step 1：契約の識別</h3>
+<p>当事者の承認、権利・支払条件の識別、経済的実質、対価の回収可能性などを確認する。契約書があるだけで売上が発生するわけではない。</p>
+</section>
+<section id="step-2履行義務の識別" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="step-2履行義務の識別"><span class="header-section-number">2.2</span> Step 2：履行義務の識別</h3>
+<p>履行義務（Performance obligation）は顧客に区別できる財・サービス等を移転する約束である。顧客が単独または利用可能な他の資源と組み合わせて便益を得られ、契約上も他の約束から区別できるかを検討する。</p>
+<p>機器販売と保守サービスは独立した履行義務となり得る。一方、建設工事の設計・施工が高度に統合されている場合には一つの履行義務となり得る。</p>
+</section>
+<section id="step-3取引価格の特定" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="step-3取引価格の特定"><span class="header-section-number">2.3</span> Step 3：取引価格の特定</h3>
+<p>固定対価のほか、値引き、リベート、成果報酬等の変動対価を考慮する。期待値または最頻値のうち適切な方法で見積もり、重大な収益の戻入れが生じない可能性が非常に高い範囲で含める（IFRS 15）。</p>
+</section>
+<section id="step-4履行義務への配分" class="level3" data-number="2.4">
+<h3 data-number="2.4" class="anchored" data-anchor-id="step-4履行義務への配分"><span class="header-section-number">2.4</span> Step 4：履行義務への配分</h3>
+<p>原則として独立販売価格（Stand-alone selling price）の比率で配分する。機器の独立販売価格が100、年間保守が50、セット契約額が120の場合：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>履行義務</th>
+<th style="text-align: right;">独立販売価格</th>
+<th style="text-align: right;">配分後の取引価格</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>機器</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="even">
+<td>保守</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr class="odd">
+<td>合計</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">120</td>
+</tr>
+</tbody>
+</table>
+<p>機器への配分額は <span class="math inline">\(120\times100/150=80\)</span>。保守への配分額は40となる。特定の履行義務への割引配分等の例外は省略する。</p>
+</section>
+<section id="step-5履行義務の充足と収益認識" class="level3" data-number="2.5">
+<h3 data-number="2.5" class="anchored" data-anchor-id="step-5履行義務の充足と収益認識"><span class="header-section-number">2.5</span> Step 5：履行義務の充足と収益認識</h3>
+<p>機器は支配が移転した時点で80、保守は均等に提供されるなら毎月 <span class="math inline">\(40/12\)</span> を認識する。</p>
+<p>一定期間にわたる収益認識は、顧客が便益を同時に受け取る、顧客が形成中の資産を支配する、または資産に代替用途がなく履行済部分への強制可能な支払請求権がある、という要件のいずれかを満たす場合に適用する。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>進捗測定</th>
+<th>内容</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Output method</td>
+<td>顧客に移転した成果を測定</td>
+<td>完成数量、達成済工程</td>
+</tr>
+<tr class="even">
+<td>Input method</td>
+<td>履行に投入した資源を測定</td>
+<td>発生原価、作業時間</td>
+</tr>
+</tbody>
+</table>
+<p>契約額300、見積総原価240、進捗を適切に表す発生原価120なら、原価比例法の進捗率は50%、累計売上は150となる。見積総原価が300に増加すると進捗率40%、累計売上120となる。見積りの変化は収益にも影響し得る。</p>
+</section>
+</section>
+<section id="契約資産契約負債" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="契約資産契約負債"><span class="header-section-number">3</span> 契約資産・契約負債</h2>
+<p>参考書p.191の仕訳を、請求・入金との関係から整理する。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>勘定</th>
+<th>英語</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>契約資産</td>
+<td>Contract asset</td>
+<td>履行済みだが、対価への権利に時間の経過以外の条件が残る</td>
+</tr>
+<tr class="even">
+<td>売掛金</td>
+<td>Accounts receivable</td>
+<td>対価への無条件の権利。支払期日までの時間経過のみが必要</td>
+</tr>
+<tr class="odd">
+<td>契約負債</td>
+<td>Contract liability</td>
+<td>対価を受領済み、または支払期限が到来しているが履行義務が残る</td>
+</tr>
+</tbody>
+</table>
+<section id="履行が請求権の確定に先行する場合" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="履行が請求権の確定に先行する場合"><span class="header-section-number">3.1</span> 履行が請求権の確定に先行する場合</h3>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[履行・収益認識] --&gt; B[契約資産] --&gt; C[無条件の請求権] --&gt; D[売掛金] --&gt; E[現金回収]
+    classDef a fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef b fill:#dcefe5,stroke:#78a991,color:#254e40
+    class B,D a
+    class E b
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>タイミング</th>
+<th>借方</th>
+<th>貸方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>履行済部分の収益認識</td>
+<td>契約資産 180,000</td>
+<td>売上高 180,000</td>
+</tr>
+<tr class="even">
+<td>無条件の請求権が確定</td>
+<td>売掛金 180,000</td>
+<td>契約資産 180,000</td>
+</tr>
+<tr class="odd">
+<td>入金</td>
+<td>現金 180,000</td>
+<td>売掛金 180,000</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="入金が履行に先行する場合" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="入金が履行に先行する場合"><span class="header-section-number">3.2</span> 入金が履行に先行する場合</h3>
+<p>年間サービス代金50,000を前受けし、サービスを均等に提供する例。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>タイミング</th>
+<th>借方</th>
+<th>貸方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>前受時</td>
+<td>現金 50,000</td>
+<td>契約負債 50,000</td>
+</tr>
+<tr class="even">
+<td>半年経過時の累計収益認識</td>
+<td>契約負債 25,000</td>
+<td>売上高 25,000</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ノート</span>アナリストの着眼点
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>契約資産の増加は売上成長や契約条件による場合もあるが、請求条件、見積り、回収リスクを確認したい。契約負債は先行入金による資金面の利点を示し得るが、将来の履行義務も残る。残高増加をそのまま新規受注や現金入金とみなすことはできない。</p>
+</div>
+</div>
+</section>
+</section>
+<section id="費用認識expense-recognition" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="費用認識expense-recognition"><span class="header-section-number">4</span> 費用認識（Expense recognition）</h2>
+<p>参考書は費用収益対応、発生時の費用認識、資産計上の三つを挙げる。費用収益対応は有用な考え方だが、対応させるためだけに資産の定義を満たさない支出を繰り延べることはできない。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>処理</th>
+<th>例</th>
+<th>認識時点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>収益と対応する費用</td>
+<td>売上原価</td>
+<td>商品販売時</td>
+</tr>
+<tr class="even">
+<td>発生時の費用認識</td>
+<td>給与・電気代</td>
+<td>サービスを受けた期間</td>
+</tr>
+<tr class="odd">
+<td>資産計上と期間配分</td>
+<td>設備購入</td>
+<td>使用に応じ減価償却</td>
+</tr>
+</tbody>
+</table>
+<section id="費用処理と資産計上の違い" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="費用処理と資産計上の違い"><span class="header-section-number">4.1</span> 費用処理と資産計上の違い</h3>
+<p>現金100を支出し、耐用年数5年、残存価額ゼロの設備を期首に取得した場合（定額法）。即時費用処理は比較のための仮想ケースであり、任意に選択できるわけではない。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>初年度への影響</th>
+<th style="text-align: right;">即時費用処理（仮想）</th>
+<th style="text-align: right;">資産計上</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>費用</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="even">
+<td>期末設備簿価</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="odd">
+<td>利益への影響</td>
+<td style="text-align: right;">−100</td>
+<td style="text-align: right;">−20</td>
+</tr>
+<tr class="even">
+<td>現金増減</td>
+<td style="text-align: right;">−100</td>
+<td style="text-align: right;">−100</td>
+</tr>
+</tbody>
+</table>
+<p>資産計上は支出を消すのではなく、費用認識の時期を変える。初年度の利益やEBITDAが高く見えても、現金支出は生じている。</p>
+<p>参考書にある販売手数料も、IFRS 15では契約獲得の増分コストで回収が見込まれる場合、原則資産計上し、関連サービス等の移転に対応して償却する。償却期間が1年以内なら即時費用処理を認める実務上の便法がある。</p>
+</section>
+</section>
+<section id="各種報告書" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="各種報告書"><span class="header-section-number">5</span> 各種報告書</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>資料</th>
+<th>主な内容</th>
+<th>分析上の使い方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Form 10-K</td>
+<td>年次報告、監査済財務諸表、事業・リスク、MD&amp;A</td>
+<td>年次業績、会計方針、債務の注記</td>
+</tr>
+<tr class="even">
+<td>Annual Report</td>
+<td>株主向け年次報告</td>
+<td>経営戦略、業績の概観</td>
+</tr>
+<tr class="odd">
+<td>Form 10-Q</td>
+<td>四半期報告、未監査の中間財務諸表</td>
+<td>直近業績、流動性。通常は監査人のレビュー対象</td>
+</tr>
+<tr class="even">
+<td>Proxy Statement</td>
+<td>株主総会議案、役員報酬</td>
+<td>経営陣のインセンティブ、ガバナンス</td>
+</tr>
+<tr class="odd">
+<td>Registration Statement</td>
+<td>証券募集・登録に関する情報（S-1等）</td>
+<td>資本構成、資金使途、リスク</td>
+</tr>
+</tbody>
+</table>
+<p>米国国内発行体を想定した整理である。外国民間発行体では20-F、6-K等が用いられる場合がある。Annual Reportと10-Kは常に別の文書というわけではない。</p>
+</section>
+<section id="監査報告書auditors-report" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="監査報告書auditors-report"><span class="header-section-number">6</span> 監査報告書（Auditor’s report）</h2>
+<p>監査は財務諸表に重要な虚偽表示がないことについて合理的保証を得るための手続であり、企業の健全性や支払能力を保証するものではない。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>意見</th>
+<th>英語</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>無限定適正意見</td>
+<td>Unqualified / Unmodified opinion</td>
+<td>重要な点において適正に表示されている</td>
+</tr>
+<tr class="even">
+<td>限定付適正意見</td>
+<td>Qualified opinion</td>
+<td>特定の重要な事項を除けば適正</td>
+</tr>
+<tr class="odd">
+<td>不適正意見</td>
+<td>Adverse opinion</td>
+<td>虚偽表示の影響が重要かつ広範で全体として適正でない</td>
+</tr>
+<tr class="even">
+<td>意見不表明</td>
+<td>Disclaimer of opinion</td>
+<td>十分な証拠を得られず、潜在的影響が重要かつ広範である等のため意見を表明できない</td>
+</tr>
+</tbody>
+</table>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[重要な監査上の問題] --&gt; B{問題の性質}
+    B --&gt;|虚偽表示| C{影響が広範か}
+    B --&gt;|証拠不足| D{潜在的影響が広範か}
+    C --&gt;|はい| E[不適正意見]
+    D --&gt;|はい| F[意見不表明]
+    C --&gt;|いいえ| G[限定付適正意見]
+    D --&gt;|いいえ| G
+    classDef n fill:#e1eaf5,stroke:#8ca4c0,color:#253c55
+    classDef w fill:#f8e9d6,stroke:#c6a171,color:#62451f
+    classDef s fill:#f4deda,stroke:#c78b80,color:#73382e
+    class A,B,C,D n
+    class G w
+    class E,F s
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>上図は重要な問題がある場合の一般的な整理（ISA型の説明）であり、各国の監査基準の詳細は異なる。参考書の例題では会計原則からの特定の逸脱に対して Qualified opinion が正答だが、影響が広範なら不適正意見となり得る。Modified opinion は限定付・不適正・意見不表明を含む総称として使われるため、Qualified opinion と完全な同義語ではない。</p>
+<p>無限定適正意見でも継続企業の前提に関する記載や重要な監査事項（KAM/CAM）が存在し得る。クレジット分析では流動性や借換えリスクにも着目する。</p>
+</section>
+<section id="ifrsとus-gaapの比較" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="ifrsとus-gaapの比較"><span class="header-section-number">7</span> IFRSとUS GAAPの比較</h2>
+<p>参考書pp.189–190の比較表を基に、一般的な非金融企業を想定して整理する。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>項目</th>
+<th>US GAAP</th>
+<th>IFRS（IFRS 18適用前）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>基準設定主体</td>
+<td>FASB</td>
+<td>IASB</td>
+</tr>
+<tr class="even">
+<td>基本的特徴</td>
+<td>比較的詳細な規定</td>
+<td>比較的原則重視</td>
+</tr>
+<tr class="odd">
+<td>支払利息のCF区分</td>
+<td>営業（一般的な支払利息）</td>
+<td>営業または財務</td>
+</tr>
+<tr class="even">
+<td>在庫評価</td>
+<td>FIFO、LIFO、平均原価法等</td>
+<td>FIFO、加重平均法等（LIFO不可）</td>
+</tr>
+<tr class="odd">
+<td>開発費</td>
+<td>原則費用処理（ソフトウェア等の例外あり）</td>
+<td>IAS 38の要件を満たす開発費は資産計上</td>
+</tr>
+<tr class="even">
+<td>棚卸資産評価損の戻入れ</td>
+<td>原則不可</td>
+<td>要件を満たせば当初評価損の範囲内で戻入れ</td>
+</tr>
+</tbody>
+</table>
+<p>「ルールベース／原則ベース」は相対的な特徴であり、どちらにも原則と詳細規定がある。IFRSでも研究費は原則費用処理であり、開発費とは区別する。</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">重要</span>基準改正の補足
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>IFRS 18は2027年1月1日以後開始する年次報告期間から適用される（早期適用可）。関連するIAS 7改正により、特定の主要事業活動を持たない企業では支払利息・支払配当は財務CF、受取利息・受取配当は投資CFに分類される。金融機関等には別途規定がある。参考書の比較表はIFRS 18適用前の整理として読む。</p>
+</div>
+</div>
+<p>開発支出を資産計上する企業と費用処理する企業では、同じ支出でも営業利益、EBITDA、資産残高が異なり得る。在庫評価方法の違いはグロスマージンや運転資本にも影響する。企業比較では会計方針・注記を確認し、必要に応じて調整する。</p>
+</section>
+<section id="理解度チェック" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">8</span> 理解度チェック</h2>
+<ol type="1">
+<li>借入金100を受け取った場合、資産・負債・収益はどう変化するか。</li>
+<li>年間保守料120を一括で受け取り、3か月間均等にサービスを提供した場合、累計売上高と契約負債はいくらか。</li>
+<li>契約資産と売掛金の本質的な違いは何か。</li>
+<li>開発支出を資産計上した企業の初年度利益が高い場合、現金創出力も高いと判断できるか。</li>
+<li>無限定適正意見は債務返済能力を保証するか。</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ヒント</span>解答・解説
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>資産＋100、負債＋100、収益ゼロ。</li>
+<li>累計売上高30、契約負債90。</li>
+<li>対価への権利に時間の経過以外の条件が残るかどうか。</li>
+<li>できない。費用認識の時期と現金支出を区別する必要がある。</li>
+<li>保証しない。監査意見は財務諸表の適正表示に関するものである。</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="参考資料" class="level2" data-number="9">
+<h2 data-number="9" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">9</span> 参考資料</h2>
+<ul>
+<li>勉強会参考資料「第3章 会計・財務分析」3-1 財務諸表、pp.188–192（添付画像。書名・版は未確認）。</li>
+<li>IFRS Foundation: <a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/" target="_blank" rel="noopener noreferrer">IFRS 15 Revenue from Contracts with Customers</a></li>
+<li>AASB: <a href="https://standards.aasb.gov.au/aasb-15-dec-2022" target="_blank" rel="noopener noreferrer">AASB 15（IFRS 15対応、特に第9、22–38、50–59、91–94、105–108項）</a></li>
+<li>PCAOB: <a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101" target="_blank" rel="noopener noreferrer">AS 3101</a> / <a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS3105" target="_blank" rel="noopener noreferrer">AS 3105</a></li>
+<li>KPMG: <a href="https://kpmg.com/us/en/articles/2026/inventory-accounting-ifrs-accounting-standards-vs-us-gaap.html" target="_blank" rel="noopener noreferrer">Inventory accounting: IFRS Accounting Standards vs US GAAP</a></li>
+<li>IFRS Foundation: <a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/" target="_blank" rel="noopener noreferrer">IFRS 18 Presentation and Disclosure in Financial Statements</a></li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

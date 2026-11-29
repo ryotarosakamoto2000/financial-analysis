@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="FCFF・FCFEの計算、税引後支払金利、WACCと企業価値評価">
+
+<title>3-5 フリー・キャッシュフロー ― FCFFとFCFE – 財務分析 勉強会</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">財務分析 勉強会</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="サーチ"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="ナビゲーションを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">ホーム</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul class="collapse">
+  <li><a href="#free-cash-flow-to-the-firmfcff" id="toc-free-cash-flow-to-the-firmfcff" class="nav-link active" data-scroll-target="#free-cash-flow-to-the-firmfcff"><span class="header-section-number">1</span> Free Cash Flow to the Firm（FCFF）</a></li>
+  <li><a href="#ディスカウントキャッシュフローによる価値評価" id="toc-ディスカウントキャッシュフローによる価値評価" class="nav-link" data-scroll-target="#ディスカウントキャッシュフローによる価値評価"><span class="header-section-number">2</span> ディスカウント・キャッシュフローによる価値評価</a></li>
+  <li><a href="#free-cash-flow-to-equityfcfe" id="toc-free-cash-flow-to-equityfcfe" class="nav-link" data-scroll-target="#free-cash-flow-to-equityfcfe"><span class="header-section-number">3</span> Free Cash Flow to Equity（FCFE）</a></li>
+  <li><a href="#例題財務諸表からfcfffcfeを計算する" id="toc-例題財務諸表からfcfffcfeを計算する" class="nav-link" data-scroll-target="#例題財務諸表からfcfffcfeを計算する"><span class="header-section-number">4</span> 例題：財務諸表からFCFF・FCFEを計算する</a></li>
+  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</a></li>
+  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">6</span> 理解度チェック</a></li>
+  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">7</span> 参考資料</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3-5 フリー・キャッシュフロー ― FCFFとFCFE</h1>
+</div>
+
+<div>
+  <div class="description">
+    FCFF・FCFEの計算、税引後支払金利、WACCと企業価値評価
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>フリー・キャッシュフロー（Free Cash Flow）とは、事業活動で獲得した現金から、事業の維持・成長に必要な投資を控除した後のキャッシュフローである。誰に帰属するキャッシュフローを求めるかによって、FCFFとFCFEを区別する。</p>
+<p>参考資料3-5（pp.203–210）に沿って、計算式の背景と企業価値評価との関係を整理する。</p>
+<section id="free-cash-flow-to-the-firmfcff" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="free-cash-flow-to-the-firmfcff"><span class="header-section-number">1</span> Free Cash Flow to the Firm（FCFF）</h2>
+<p>FCFFは、Debt投資家（債権者）とEquity投資家（株主）の双方に帰属するキャッシュフローである。資金調達方法の影響を取り除き、事業そのものがどれだけ現金を生み出すかを捉える。</p>
+<p><span class="math display">\[
+\begin{aligned}
+FCFF &amp;= NI+NCC+[Int\times(1-t)]-FCInv-WCInv\\
+&amp;= CFO+[Int\times(1-t)]-FCInv
+\end{aligned}
+\]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>記号</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>NI</td>
+<td>当期利益（Net Income）</td>
+</tr>
+<tr class="even">
+<td>NCC</td>
+<td>非現金費用（DepreciationとAmortization等）</td>
+</tr>
+<tr class="odd">
+<td>Int</td>
+<td>支払金利（Interest）</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(t\)</span></td>
+<td>税率（Tax rate）</td>
+</tr>
+<tr class="odd">
+<td>FC Inv</td>
+<td>ネット固定資産投資（ネット設備投資）</td>
+</tr>
+<tr class="even">
+<td>WC Inv</td>
+<td>運転資金投資（運転資金増加額）</td>
+</tr>
+<tr class="odd">
+<td>CFO</td>
+<td>営業キャッシュフロー（Cash Flow from Operations）</td>
+</tr>
+</tbody>
+</table>
+<p>上式は、支払金利がCFOに含まれていることを前提とする。また、NIから計算する場合、固定資産売却損益等の非営業項目も適切に調整する必要がある。</p>
+<section id="なぜcfoからfc-invを差し引くのか" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="なぜcfoからfc-invを差し引くのか"><span class="header-section-number">1.1</span> なぜCFOからFC Invを差し引くのか</h3>
+<p>CFOは営業活動で獲得した現金を示すが、その全額を投資家へ還元できるわけではない。例えば、製造業では老朽化した設備の更新や生産能力の拡大に資金を投じる必要がある。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">金額</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>営業キャッシュフロー</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td>固定資産購入</td>
+<td style="text-align: right;">▲40</td>
+</tr>
+<tr class="odd">
+<td>固定資産売却による現金収入</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>ネット固定資産投資（FC Inv）</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>CFO − FC Inv</td>
+<td style="text-align: right;">70</td>
+</tr>
+</tbody>
+</table>
+<p>この70には、既にCFOから控除された支払金利の影響が残っている。したがって、債権者と株主の双方に帰属するFCFFを求めるには、次の金利調整が必要になる。</p>
+<p>なお、FC Invは通常の設備投資の純額を指し、企業買収や金融資産の取得等を含むCFI全体と必ずしも一致しない。</p>
+</section>
+<section id="なぜ支払金利に1-tax-rateを掛けるのか" class="level3" data-number="1.2">
+<h3 data-number="1.2" class="anchored" data-anchor-id="なぜ支払金利に1-tax-rateを掛けるのか"><span class="header-section-number">1.2</span> なぜ支払金利に（1 − tax rate）を掛けるのか</h3>
+<p>支払金利は債権者への資金の分配であるため、Debt投資家とEquity投資家の双方に帰属するキャッシュフローを求める際には、その影響を取り除く必要がある。</p>
+<p>ただし、支払金利には節税効果（Tax shield）がある。支払金利が税務上全額損金算入されると仮定し、EBITが100、支払金利が20、税率が30%の企業を考える。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">借入あり</th>
+<th style="text-align: right;">無借金</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>EBIT</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td>支払金利</td>
+<td style="text-align: right;">▲20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>EBT（税引前利益）</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td>税金</td>
+<td style="text-align: right;">▲24</td>
+<td style="text-align: right;">▲30</td>
+</tr>
+<tr class="odd">
+<td>NI（当期利益）</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">70</td>
+</tr>
+</tbody>
+</table>
+<p>借入によって税金が6減少する。借入の影響を取り除くためには、金利20を加算するだけでなく、この節税効果6も取り除かなければならない。</p>
+<p><span class="math display">\[
+NI+Int(1-t)=56+20\times(1-0.3)=70
+\]</span></p>
+<p><span class="math display">\[
+EBIT(1-t)=100\times(1-0.3)=70
+\]</span></p>
+<p>したがって、税引後支払金利を加算することで、資本構成に依存しない税引後営業利益（NOPAT：Net Operating Profit After Tax）に戻すことができる。これは図表3-14の考え方に対応する。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[当期利益 56] --&gt; B[金利を加算 +20] --&gt; C[節税効果を除去 ▲6] --&gt; D[EBIT × 税引後係数 = 70]
+    classDef profit fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef result fill:#dcefe5,stroke:#78a991,color:#254e40
+    class A profit
+    class B,C adj
+    class D result
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>この関係を利用すると、営業利益から直接FCFFを求めることもできる。</p>
+<p><span class="math display">\[
+FCFF=EBIT(1-t)+NCC-FCInv-WCInv
+\]</span></p>
+<p>ここではEBITに非営業損益が含まれず、税金や非現金項目等が整合的に調整されていると仮定している。実際には欠損金や金利の損金算入制限により、節税効果が単純な税率計算と一致しない場合もある。</p>
+</section>
+</section>
+<section id="ディスカウントキャッシュフローによる価値評価" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="ディスカウントキャッシュフローによる価値評価"><span class="header-section-number">2</span> ディスカウント・キャッシュフローによる価値評価</h2>
+<p>DCF（Discounted Cash Flow）では、将来獲得すると予想されるキャッシュフローを、リスクや時間価値に対応する割引率で現在価値に換算する。</p>
+<p><span class="math display">\[
+V=\sum_{t=1}^{\infty}\frac{CF_t}{(1+\text{discount rate})^t}
+\]</span></p>
+<p>例えば、1年後の110を割引率10%で割り引くと、現在価値は100となる。将来の現金と現在の現金を同じ価値として扱わないのがDCFの基本である。</p>
+<section id="fcffとwacc" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="fcffとwacc"><span class="header-section-number">2.1</span> FCFFとWACC</h3>
+<p>FCFFはDebt投資家とEquity投資家の双方に帰属するため、割引率には両者の要求収益率を加重平均したWACC（Weighted Average Cost of Capital：加重平均資本コスト）を用いる。</p>
+<p><span class="math display">\[
+V_A=\sum_{t=1}^{\infty}\frac{FCFF_t}{(1+WACC)^t}
+\]</span></p>
+<p><span class="math display">\[
+WACC=W_dr_d(1-t)+W_er_e
+\]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>記号</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(W_d\)</span></td>
+<td>負債の構成比率</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(W_e\)</span></td>
+<td>株主資本の構成比率</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(r_d\)</span></td>
+<td>負債コスト（Debt投資家の要求収益率）</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(r_e\)</span></td>
+<td>株主資本コスト（Equity投資家の要求収益率）</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math inline">\(W_d+W_e=1\)</span>。通常、構成比率は時価ベースの資本構成を用いる。</p>
+<p>例えば、負債比率40%、株主資本比率60%、負債コスト5%、株主資本コスト10%、税率30%の場合、WACCは7.4%となる。</p>
+<p><span class="math display">\[
+WACC=0.4\times0.05\times(1-0.3)+0.6\times0.10=7.4\%
+\]</span></p>
+<p>FCFFでは金利の節税効果を除いたキャッシュフローを用い、WACCでは税引後負債コストを用いることで節税効果を評価に反映する。この二つを整合させることが重要である。</p>
+</section>
+<section id="定率成長モデル" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="定率成長モデル"><span class="header-section-number">2.2</span> 定率成長モデル</h3>
+<p>FCFFが成長率 <span class="math inline">\(g\)</span> で永久に成長し、WACCが一定と仮定すると、事業価値は次式となる。</p>
+<p><span class="math display">\[
+V_A=\frac{FCFF_1}{WACC-g}
+\]</span></p>
+<p>翌期FCFFが100、WACCが8%、成長率が2%の場合、事業価値は約1,667となる。<span class="math inline">\(FCFF_1\)</span> は翌期のFCFFであり、当期FCFFではない。また、モデルが成立するには <span class="math inline">\(WACC&gt;g\)</span> が必要となる。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>翌期FCFF 100</th>
+<th style="text-align: right;">成長率 1%</th>
+<th style="text-align: right;">成長率 2%</th>
+<th style="text-align: right;">成長率 3%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>WACC 7%</td>
+<td style="text-align: right;">1,667</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">2,500</td>
+</tr>
+<tr class="even">
+<td>WACC 8%</td>
+<td style="text-align: right;">1,429</td>
+<td style="text-align: right;">1,667</td>
+<td style="text-align: right;">2,000</td>
+</tr>
+<tr class="odd">
+<td>WACC 9%</td>
+<td style="text-align: right;">1,250</td>
+<td style="text-align: right;">1,429</td>
+<td style="text-align: right;">1,667</td>
+</tr>
+</tbody>
+</table>
+<p>割引率と成長率のわずかな変化でも評価額は大きく変わる。実務では明示的な予測期間を設け、その後の価値（Terminal Value）を推定することが多い。</p>
+<p>FCFFから求めた事業価値（Enterprise Value）に余剰現金等の非事業用資産を加え、債務の時価等を控除することで株主価値を求める。単純化すれば、EVからネット有利子負債を控除する考え方である。</p>
+</section>
+</section>
+<section id="free-cash-flow-to-equityfcfe" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="free-cash-flow-to-equityfcfe"><span class="header-section-number">3</span> Free Cash Flow to Equity（FCFE）</h2>
+<p>FCFEは、Debt投資家への金利支払い・元本返済と新規借入を考慮した後、Equity投資家に帰属するキャッシュフローである。</p>
+<p><span class="math display">\[
+\begin{aligned}
+FCFE &amp;= FCFF-Int(1-t)-\text{Debt Repayment}+\text{New Borrowing}\\
+&amp;= CFO-FCInv+\text{Net Borrowing}
+\end{aligned}
+\]</span></p>
+<p><span class="math display">\[
+\text{Net Borrowing}=\text{新規借入}-\text{借入返済}
+\]</span></p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[税引後営業利益] --&gt; B[非現金費用・運転資金・固定資産投資を調整] --&gt; C[FCFF：債権者と株主]
+    C --&gt; D[税引後金利を控除] --&gt; E[ネット借入を加算] --&gt; F[FCFE：株主]
+    classDef op fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef firm fill:#dcefe5,stroke:#78a991,color:#254e40
+    classDef eq fill:#e9e0f2,stroke:#a58bbd,color:#513d69
+    class A,B op
+    class D,E adj
+    class C firm
+    class F eq
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<section id="なぜ新規借入を加算するのか" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="なぜ新規借入を加算するのか"><span class="header-section-number">3.1</span> なぜ新規借入を加算するのか</h3>
+<p>FCFEでは、株主に帰属する現金の余力を計算するため、借入による資金流入も考慮する。例えば、設備投資後の現金が50で、新規借入30、元本返済10の場合、FCFEは70となる。</p>
+<p>一方、借入の増加は本業のキャッシュフロー創出力が改善したことを意味しない。将来の利払い・返済負担も増加するため、FCFEの増加をそのまま信用力の改善と判断することはできない。</p>
+<p>FCFEは実際の配当金ではなく、株主に分配可能なキャッシュフローの概念である。実際に分配できる額は、契約上の制限、必要な手元流動性等にも左右される。</p>
+</section>
+<section id="fcfeによる株主価値評価" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="fcfeによる株主価値評価"><span class="header-section-number">3.2</span> FCFEによる株主価値評価</h3>
+<p>FCFEは株主に帰属するため、株主資本コスト <span class="math inline">\(r_e\)</span> で割り引く。</p>
+<p><span class="math display">\[
+V_E=\sum_{t=1}^{\infty}\frac{FCFE_t}{(1+r_e)^t}
+\]</span></p>
+<p>定率成長を仮定した場合は次のとおり。</p>
+<p><span class="math display">\[
+V_E=\frac{FCFE_1}{r_e-g}
+\]</span></p>
+<p>参考資料p.206の定率成長式の左辺は <span class="math inline">\(V_A\)</span> と記載されているが、ここでは直前の説明に合わせ、株主価値を示す <span class="math inline">\(V_E\)</span> と表記する。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>比較項目</th>
+<th>FCFF</th>
+<th>FCFE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>帰属先</td>
+<td>Debt投資家＋Equity投資家</td>
+<td>Equity投資家</td>
+</tr>
+<tr class="even">
+<td>支払金利</td>
+<td>税引後金利の影響を除く</td>
+<td>考慮する</td>
+</tr>
+<tr class="odd">
+<td>ネット借入</td>
+<td>考慮しない</td>
+<td>考慮する</td>
+</tr>
+<tr class="even">
+<td>割引率</td>
+<td>WACC</td>
+<td>株主資本コスト</td>
+</tr>
+<tr class="odd">
+<td>評価対象</td>
+<td>事業価値</td>
+<td>株主価値</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="例題財務諸表からfcfffcfeを計算する" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="例題財務諸表からfcfffcfeを計算する"><span class="header-section-number">4</span> 例題：財務諸表からFCFF・FCFEを計算する</h2>
+<p>参考資料pp.207–210の例題。税率40%。金額単位はドル。</p>
+<section id="step-1.-cfo営業キャッシュフロー" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="step-1.-cfo営業キャッシュフロー"><span class="header-section-number">4.1</span> Step 1. CFO（営業キャッシュフロー）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">金額</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Net income（純益）</td>
+<td style="text-align: right;">74,000</td>
+</tr>
+<tr class="even">
+<td>Gain from sale of land（土地売却益）</td>
+<td style="text-align: right;">▲20,000</td>
+</tr>
+<tr class="odd">
+<td>Depreciation（減価償却）</td>
+<td style="text-align: right;">14,000</td>
+</tr>
+<tr class="even">
+<td>小計</td>
+<td style="text-align: right;">68,000</td>
+</tr>
+<tr class="odd">
+<td>売掛金増</td>
+<td style="text-align: right;">▲2,000</td>
+</tr>
+<tr class="even">
+<td>在庫減</td>
+<td style="text-align: right;">4,000</td>
+</tr>
+<tr class="odd">
+<td>買掛金増</td>
+<td style="text-align: right;">8,000</td>
+</tr>
+<tr class="even">
+<td>未払賃金減</td>
+<td style="text-align: right;">▲7,000</td>
+</tr>
+<tr class="odd">
+<td>未払金利増</td>
+<td style="text-align: right;">1,000</td>
+</tr>
+<tr class="even">
+<td>未払税金増</td>
+<td style="text-align: right;">2,000</td>
+</tr>
+<tr class="odd">
+<td>繰延税金増</td>
+<td style="text-align: right;">10,000</td>
+</tr>
+<tr class="even">
+<td>CFO</td>
+<td style="text-align: right;">84,000</td>
+</tr>
+</tbody>
+</table>
+<p>土地売却益はCFIに関係するため、間接法のCFOでは控除する。繰延税金負債の増加は、この例では当期の現金納税を伴わない税金費用の調整として扱われている。</p>
+</section>
+<section id="step-2.-fc-invネット固定資産投資" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="step-2.-fc-invネット固定資産投資"><span class="header-section-number">4.2</span> Step 2. FC Inv（ネット固定資産投資）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
+<th style="text-align: right;">増減</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>土地</td>
+<td style="text-align: right;">80,000</td>
+<td style="text-align: right;">70,000</td>
+<td style="text-align: right;">▲10,000</td>
+</tr>
+<tr class="even">
+<td>建物機械（総額）</td>
+<td style="text-align: right;">120,000</td>
+<td style="text-align: right;">170,000</td>
+<td style="text-align: right;">50,000</td>
+</tr>
+<tr class="odd">
+<td>減価償却累積額</td>
+<td style="text-align: right;">18,000</td>
+<td style="text-align: right;">32,000</td>
+<td style="text-align: right;">14,000</td>
+</tr>
+<tr class="even">
+<td>建物機械（純額）</td>
+<td style="text-align: right;">102,000</td>
+<td style="text-align: right;">138,000</td>
+<td style="text-align: right;">36,000</td>
+</tr>
+</tbody>
+</table>
+<p>例題では建物機械の総額増加50,000を設備購入額とし、土地の帳簿価額減少10,000と売却益20,000から売却収入30,000を求める。</p>
+<p><span class="math display">\[
+FCInv=50,000-(10,000+20,000)=20,000
+\]</span></p>
+<p>固定資産の純額増加36,000をそのまま設備投資額としてはならない。純額には減価償却が反映されているためである。なお、実際の企業では取得・売却・為替換算・企業結合等も残高に影響するため、CF計算書や注記を確認する。</p>
+</section>
+<section id="step-3.-fcffとfcfe" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="step-3.-fcffとfcfe"><span class="header-section-number">4.3</span> Step 3. FCFFとFCFE</h3>
+<p>支払金利2,000、社債残高20,000から30,000への増加（ネット借入10,000）を使用する。</p>
+<p><span class="math display">\[
+FCFF=84,000+2,000(1-0.4)-20,000=65,200
+\]</span></p>
+<p><span class="math display">\[
+FCFE=84,000-20,000+10,000=74,000
+\]</span></p>
+<p>FCFFからも同じ結果が得られる。</p>
+<p><span class="math display">\[
+FCFE=65,200-1,200+10,000=74,000
+\]</span></p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[CFO 84,000] --&gt; B[FC Inv ▲20,000] --&gt; C[64,000]
+    C --&gt; D[税引後金利 +1,200] --&gt; E[FCFF 65,200]
+    C --&gt; F[ネット借入 +10,000] --&gt; G[FCFE 74,000]
+    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef firm fill:#dcefe5,stroke:#78a991,color:#254e40
+    classDef eq fill:#e9e0f2,stroke:#a58bbd,color:#513d69
+    class A,C base
+    class B,D,F adj
+    class E firm
+    class G eq
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ノート</span>例題の金利の扱い
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>参考資料の解答はPLの支払金利2,000を使ってFCFFを計算している。一方、未払金利が1,000増加しているため、他の変動がなければ実際の現金利払いは1,000となる。厳密に資金調達の影響を除くには、金利の発生額・現金支払額・未払金利の増減・税効果を整合させる必要がある。ここでは参考資料の計算方法と解答を維持している。</p>
+</div>
+</div>
+</section>
+</section>
+<section id="財務分析への応用" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</h2>
+<section id="fcffと一般的なfcfの違い" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="fcffと一般的なfcfの違い"><span class="header-section-number">5.1</span> FCFFと一般的なFCFの違い</h3>
+<p>企業の決算資料では、Free Cash FlowをCFOからCapexを控除した金額として開示することが多い。このFCFは、支払金利がCFOに含まれる場合、利払い後・元本返済前のキャッシュフローであり、FCFFやFCFEと必ずしも一致しない。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>指標</th>
+<th>基本的な計算（支払金利がCFOに含まれる場合）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>一般的なFCF</td>
+<td>CFO − Capex（定義は企業ごとに確認）</td>
+</tr>
+<tr class="even">
+<td>FCFF</td>
+<td>CFO ＋ 税引後支払金利 − FC Inv</td>
+</tr>
+<tr class="odd">
+<td>FCFE</td>
+<td>CFO − FC Inv ＋ Net Borrowing</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="クレジット分析での着眼点" class="level3" data-number="5.2">
+<h3 data-number="5.2" class="anchored" data-anchor-id="クレジット分析での着眼点"><span class="header-section-number">5.2</span> クレジット分析での着眼点</h3>
+<ul>
+<li>FCFF：資本構成の影響を除いた事業の現金創出力を評価する。</li>
+<li>利払い後FCF：設備投資・利払い後に債務返済へ充当できる現金の余力を確認する。</li>
+<li>FCFE：ネット借入によって増加し得るため、本業の改善と資金調達による増加を分けて考える。</li>
+</ul>
+<p>例えば、CFO 100、Capex 70、債務元本返済50の場合、利払いが既にCFOに含まれていればFCFは30であり、元本返済後には20の資金不足が生じる。手元現金や借換えで補う必要がある。利益やFCFFがプラスであっても、直近の債務満期を乗り切れるとは限らない。</p>
+<p>なお、支払金利が財務キャッシュフローに分類されている場合は、CFOに金利を機械的に加算してはならない。税効果を含め、比較対象間で計算の前提を統一する必要がある。</p>
+</section>
+</section>
+<section id="理解度チェック" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">6</span> 理解度チェック</h2>
+<ol type="1">
+<li>FCFFの計算で支払金利を税引後の金額で加算するのはなぜか。</li>
+<li>CFO 120、支払金利20、税率30%、FC Inv 50の場合、FCFFはいくらか。</li>
+<li>問2の企業が新規借入40、元本返済30を行った場合、FCFEはいくらか。</li>
+<li>翌期FCFFが60、WACCが8%、永久成長率が2%の場合、事業価値はいくらか。</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ヒント</span>解答
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>債権者への支払金利と、その節税効果の双方を取り除き、資金調達方法に依存しないCFを求めるため。</li>
+<li>84（120＋20×0.7−50）。</li>
+<li>80（120−50＋40−30）。</li>
+<li>1,000（60÷0.06）。</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="参考資料" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">7</span> 参考資料</h2>
+<ul>
+<li>勉強会参考資料「3-5 フリー・キャッシュフロー」pp.203–210、図表3-13～3-15。</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
