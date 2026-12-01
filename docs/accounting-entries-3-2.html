@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="識別可能性、支配、取得・内部創出、償却と減損">
+<meta name="description" content="借方・貸方、在庫・売掛金・買掛金の増減と仕入代金の計算">
 
-<title>3-12 無形資産 – 財務分析 勉強会</title>
+<title>3-2 会計処理（仕訳） ― 勘定残高と現金収支 – 財務分析 勉強会</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -147,13 +147,14 @@ window.Quarto = {
     <h2 id="toc-title">目次</h2>
    
   <ul class="collapse">
-  <li><a href="#無形資産intangible-assets" id="toc-無形資産intangible-assets" class="nav-link active" data-scroll-target="#無形資産intangible-assets"><span class="header-section-number">1</span> 無形資産（Intangible assets）</a></li>
-  <li><a href="#補足取得した無形資産と内部創出無形資産" id="toc-補足取得した無形資産と内部創出無形資産" class="nav-link" data-scroll-target="#補足取得した無形資産と内部創出無形資産"><span class="header-section-number">2</span> 補足：取得した無形資産と内部創出無形資産</a></li>
-  <li><a href="#補足耐用年数と償却" id="toc-補足耐用年数と償却" class="nav-link" data-scroll-target="#補足耐用年数と償却"><span class="header-section-number">3</span> 補足：耐用年数と償却</a></li>
-  <li><a href="#補足企業結合とのれん" id="toc-補足企業結合とのれん" class="nav-link" data-scroll-target="#補足企業結合とのれん"><span class="header-section-number">4</span> 補足：企業結合とのれん</a></li>
-  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</a></li>
-  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">6</span> 理解度チェック</a></li>
-  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">7</span> 参考資料</a></li>
+  <li><a href="#assets-liabilities-equity" id="toc-assets-liabilities-equity" class="nav-link active" data-scroll-target="#assets-liabilities-equity"><span class="header-section-number">1</span> Assets = Liabilities + Equity</a></li>
+  <li><a href="#借方debitと貸方credit" id="toc-借方debitと貸方credit" class="nav-link" data-scroll-target="#借方debitと貸方credit"><span class="header-section-number">2</span> 借方（Debit）と貸方（Credit）</a></li>
+  <li><a href="#仕訳で会計事象を把握する" id="toc-仕訳で会計事象を把握する" class="nav-link" data-scroll-target="#仕訳で会計事象を把握する"><span class="header-section-number">3</span> 仕訳で会計事象を把握する</a></li>
+  <li><a href="#在庫売掛金買掛金の増減をボックスで把握する" id="toc-在庫売掛金買掛金の増減をボックスで把握する" class="nav-link" data-scroll-target="#在庫売掛金買掛金の増減をボックスで把握する"><span class="header-section-number">4</span> 在庫・売掛金・買掛金の増減をボックスで把握する</a></li>
+  <li><a href="#計算例仕入先に支払った現金" id="toc-計算例仕入先に支払った現金" class="nav-link" data-scroll-target="#計算例仕入先に支払った現金"><span class="header-section-number">5</span> 計算例：仕入先に支払った現金</a></li>
+  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">6</span> 財務分析への応用</a></li>
+  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">7</span> 理解度チェック</a></li>
+  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">8</span> 参考資料</a></li>
   </ul>
 </nav>
     </div>
@@ -162,12 +163,12 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">3-12 無形資産</h1>
+<h1 class="title">3-2 会計処理（仕訳） ― 勘定残高と現金収支</h1>
 </div>
 
 <div>
   <div class="description">
-    識別可能性、支配、取得・内部創出、償却と減損
+    借方・貸方、在庫・売掛金・買掛金の増減と仕入代金の計算
   </div>
 </div>
 
@@ -184,154 +185,395 @@ window.Quarto = {
 </header>
 
 
-<p>添付資料の3-12はp.235の冒頭までである。以下の第1節は確認できる内容を基礎とし、第2節以降は無形資産の一般的な会計処理に関する補足解説である。後続ページの構成や例題を再現したものではない。</p>
-<section id="無形資産intangible-assets" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="無形資産intangible-assets"><span class="header-section-number">1</span> 無形資産（Intangible assets）</h2>
-<p>無形資産とは、物質的実体のない識別可能な非貨幣性資産をいう。重要なのは、物理的な形がないことだけではなく、企業が経済的便益を支配していることと、資産として識別可能であることである。</p>
-<ul>
-<li>支配の存在：将来の経済的便益を獲得し、他者による利用を制限する能力。</li>
-<li>識別可能性：分離して売却・交換等が可能であるか、契約その他の法的権利から生じていること。</li>
-</ul>
+<p>参考資料の3-2（pp.192–194）に対応する。仕訳は取引を記録する手段であると同時に、BSとPLから現金収支を推定するための基礎でもある。以下の計算例は独自に設定したものである。</p>
+<section id="assets-liabilities-equity" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="assets-liabilities-equity"><span class="header-section-number">1</span> Assets = Liabilities + Equity</h2>
+<p><span class="math display">\[
+Assets=Liabilities+Equity
+\]</span></p>
+<p>資産は企業が支配する経済的資源、負債と資本はその資産に対する請求権を表す。借入による資金調達では資産と負債が増え、出資による資金調達では資産と資本が増える。どちらも収入（Revenue）ではない。</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>項目</th>
-<th>考え方</th>
+<th>取引</th>
+<th style="text-align: right;">資産</th>
+<th style="text-align: right;">負債</th>
+<th style="text-align: right;">資本</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>特許権</td>
-<td>法的権利があり、識別可能</td>
+<td>現金100を出資</td>
+<td style="text-align: right;">+100</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+100</td>
 </tr>
 <tr class="even">
-<td>ソフトウェア</td>
-<td>利用権・支配と認識要件を確認</td>
+<td>銀行から60を借入</td>
+<td style="text-align: right;">+60</td>
+<td style="text-align: right;">+60</td>
+<td style="text-align: right;">—</td>
 </tr>
 <tr class="odd">
-<td>顧客関係</td>
-<td>買収等で識別可能性を満たす場合がある</td>
+<td>現金40で設備購入</td>
+<td style="text-align: right;">増減なし（内訳が変化）</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
 </tr>
 <tr class="even">
-<td>従業員の能力</td>
-<td>通常は十分な支配がなく、資産認識できない</td>
-</tr>
-<tr class="odd">
-<td>のれん（Goodwill）</td>
-<td>個別に識別できない便益の残余であり、識別可能な無形資産と区別</td>
+<td>借入元本20を返済</td>
+<td style="text-align: right;">▲20</td>
+<td style="text-align: right;">▲20</td>
+<td style="text-align: right;">—</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="補足取得した無形資産と内部創出無形資産" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="補足取得した無形資産と内部創出無形資産"><span class="header-section-number">2</span> 補足：取得した無形資産と内部創出無形資産</h2>
-<p>外部から取得した無形資産は取得原価で認識するのが基本である。企業結合で取得した識別可能な無形資産は原則として取得日の公正価値で認識する。</p>
-<p>一方、自社の広告・研究・ブランド構築などの支出は、将来の便益が期待できても識別可能性や認識要件を満たさない場合がある。内部創出ブランドや内部創出のれんは通常資産計上しない。</p>
+<section id="借方debitと貸方credit" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="借方debitと貸方credit"><span class="header-section-number">2</span> 借方（Debit）と貸方（Credit）</h2>
+<p>借方と貸方はそれぞれ勘定の左側・右側を意味し、現金の流入・流出を意味するわけではない。</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>項目</th>
-<th>IFRS</th>
-<th>U.S.GAAP</th>
+<th>勘定の種類</th>
+<th>借方（Debit）</th>
+<th>貸方（Credit）</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>研究費</td>
-<td>費用処理</td>
-<td>原則費用処理</td>
+<td>資産（Assets）</td>
+<td>増加</td>
+<td>減少</td>
 </tr>
 <tr class="even">
-<td>開発費</td>
-<td>IAS 38の要件を満たせば資産計上</td>
-<td>原則費用処理（ソフトウェア等に例外）</td>
+<td>負債（Liabilities）</td>
+<td>減少</td>
+<td>増加</td>
 </tr>
 <tr class="odd">
-<td>個別取得した識別可能な無形資産</td>
-<td>原則資産計上</td>
-<td>原則資産計上</td>
+<td>資本（Equity）</td>
+<td>減少</td>
+<td>増加</td>
+</tr>
+<tr class="even">
+<td>収入（Revenue）</td>
+<td>減少</td>
+<td>増加</td>
+</tr>
+<tr class="odd">
+<td>費用（Expenses）</td>
+<td>増加</td>
+<td>減少</td>
+</tr>
+</tbody>
+</table>
+<p>収入は利益を通じて資本を増加させ、費用は資本を減少させる。この関係を理解すれば、収入と費用の記入方向も貸借対照表の構造から理解できる。</p>
+<section id="主な勘定科目" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="主な勘定科目"><span class="header-section-number">2.1</span> 主な勘定科目</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>英語</th>
+<th>日本語</th>
+<th>区分</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cash</td>
+<td>現金</td>
+<td>資産</td>
+</tr>
+<tr class="even">
+<td>Accounts receivable（A/R）</td>
+<td>売掛金</td>
+<td>資産</td>
+</tr>
+<tr class="odd">
+<td>Inventory</td>
+<td>在庫</td>
+<td>資産</td>
+</tr>
+<tr class="even">
+<td>Plant and equipment</td>
+<td>建物機械</td>
+<td>資産</td>
+</tr>
+<tr class="odd">
+<td>Accounts payable（A/P）</td>
+<td>買掛金</td>
+<td>負債</td>
+</tr>
+<tr class="even">
+<td>Bonds</td>
+<td>社債</td>
+<td>負債</td>
+</tr>
+<tr class="odd">
+<td>Retained earnings</td>
+<td>未処分利益（利益剰余金）</td>
+<td>資本</td>
+</tr>
+<tr class="even">
+<td>Sales</td>
+<td>売上</td>
+<td>収入</td>
+</tr>
+<tr class="odd">
+<td>Cost of goods sold（COGS）</td>
+<td>売上原価</td>
+<td>費用</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="補足耐用年数と償却" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="補足耐用年数と償却"><span class="header-section-number">3</span> 補足：耐用年数と償却</h2>
+</section>
+<section id="仕訳で会計事象を把握する" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="仕訳で会計事象を把握する"><span class="header-section-number">3</span> 仕訳で会計事象を把握する</h2>
+<p>商品を80で掛仕入し、120で掛売上するケースを考える。以下では継続記録法を使用する。税金等は省略。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>取引</th>
+<th>借方</th>
+<th>貸方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>掛仕入</td>
+<td>在庫 80</td>
+<td>買掛金 80</td>
+</tr>
+<tr class="even">
+<td>掛売上</td>
+<td>売掛金 120</td>
+<td>売上 120</td>
+</tr>
+<tr class="odd">
+<td>販売した商品の原価振替</td>
+<td>売上原価 80</td>
+<td>在庫 80</td>
+</tr>
+<tr class="even">
+<td>売上代金回収</td>
+<td>現金 120</td>
+<td>売掛金 120</td>
+</tr>
+<tr class="odd">
+<td>仕入代金支払</td>
+<td>買掛金 80</td>
+<td>現金 80</td>
+</tr>
+</tbody>
+</table>
+<p>仕入（Purchase）勘定を使用する期末一括法では仕入時に仕入を借方に記録し、期末に在庫と売上原価を整理する。継続記録法とは記録のタイミングが異なるが、適切に処理すれば同じ期末在庫と売上原価になる。</p>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
 <pre class="mermaid mermaid-js">flowchart LR
- A["認識された無形資産"] --&gt; B["耐用年数が有限"] --&gt; C["規則的に償却&lt;br/&gt;減損の兆候があればテスト"]
- A --&gt; D["耐用年数が確定できない"] --&gt; E["償却しない&lt;br/&gt;少なくとも毎年減損テスト"]
- classDef blue fill:#dce8f5,stroke:#89a9cc,color:#294c75
- classDef amber fill:#f3e3cc,stroke:#c4a16e,color:#694c28
- classDef green fill:#dcece3,stroke:#88b29c,color:#285c46
- class A blue
- class B,C amber
- class D,E green
+    A[掛仕入] --&gt; B[在庫 80] --&gt; C[売上原価 80]
+    A --&gt; D[買掛金 80] --&gt; E[現金支払 80]
+    F[掛売上] --&gt; G[売掛金 120] --&gt; H[現金回収 120]
+    F --&gt; I[売上 120]
+    classDef asset fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef liability fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef profit fill:#e9e0f2,stroke:#a58bbd,color:#513d69
+    classDef cash fill:#dcefe5,stroke:#78a991,color:#254e40
+    class B,G asset
+    class D liability
+    class C,I profit
+    class E,H cash
 </pre>
 </div>
 <p></p></figure><p></p>
 </div>
 </div>
 </div>
-<p>耐用年数が確定できない（Indefinite useful life）とは、永遠に価値があるという意味ではなく、経済的便益をもたらす期間に予見可能な限界がないという判断である。</p>
-<p>例えば特許を100で購入し、経済的耐用年数5年、残存価額ゼロ、定額償却とすると、年間償却費（Amortization）は20となる。</p>
+<p>掛売上の時点で利益40が発生するが、現金は動かない。現金回収時に売上を再計上しないのは、すでに収入を認識しているためである。</p>
 </section>
-<section id="補足企業結合とのれん" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="補足企業結合とのれん"><span class="header-section-number">4</span> 補足：企業結合とのれん</h2>
-<p>単純化して、企業を500で100%取得し、識別可能な資産の公正価値450、負債の公正価値100とする。</p>
-<p><span class="math display">\[Goodwill=500-(450-100)=150\]</span></p>
-<p>買収価格には、個別に識別できないシナジーや組織能力などへの対価が含まれる場合がある。識別可能な無形資産と残余ののれんを分けることで、買収後の償却費や減損の分析が可能になる。</p>
-<p>IFRSおよび米国公開企業の一般的なU.S.GAAPでは、のれんは規則的に償却せず、定期的な減損テストを行う。減損単位・測定方法は両基準で異なる。非公開企業等には別の選択肢がある。</p>
+<section id="在庫売掛金買掛金の増減をボックスで把握する" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="在庫売掛金買掛金の増減をボックスで把握する"><span class="header-section-number">4</span> 在庫・売掛金・買掛金の増減をボックスで把握する</h2>
+<section id="在庫inventory" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="在庫inventory"><span class="header-section-number">4.1</span> 在庫（Inventory）</h3>
+<p>在庫の増加額は仕入と売上原価の差額である。期首・期末残高が分かれば、PLの売上原価から仕入を逆算できる。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>増加側</th>
+<th>減少側・残高</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>期首在庫 200</td>
+<td>売上原価 800</td>
+</tr>
+<tr class="even">
+<td>仕入 900</td>
+<td>期末在庫 300</td>
+</tr>
+<tr class="odd">
+<td>合計 1,100</td>
+<td>合計 1,100</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[
+Purchase=COGS+Ending\ Inventory-Beginning\ Inventory
+\]</span></p>
+<p>在庫が100増加した場合、仕入は売上原価より100大きい。まだ販売していない商品にも資金を投じているからである。</p>
 </section>
-<section id="財務分析への応用" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</h2>
-<p>買収を繰り返す企業では、買収由来の無形資産償却費が大きくなることがある。調整後EBITDAでは償却費が除外される一方、買収に実際の現金を要していることを忘れてはならない。また、開発費資産計上の程度によってEBITDAやCFOの比較可能性が低下することがある。</p>
+<section id="売掛金accounts-receivable" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="売掛金accounts-receivable"><span class="header-section-number">4.2</span> 売掛金（Accounts receivable）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>増加側</th>
+<th>減少側・残高</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>期首売掛金 150</td>
+<td>現金回収 1,130</td>
+</tr>
+<tr class="even">
+<td>掛売上 1,200</td>
+<td>期末売掛金 220</td>
+</tr>
+<tr class="odd">
+<td>合計 1,350</td>
+<td>合計 1,350</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[
+Cash\ collections=Sales-\Delta AR
+\]</span></p>
 </section>
-<section id="理解度チェック" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">6</span> 理解度チェック</h2>
+<section id="買掛金accounts-payable" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="買掛金accounts-payable"><span class="header-section-number">4.3</span> 買掛金（Accounts payable）</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>減少側・残高</th>
+<th>増加側</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>現金支払 940</td>
+<td>期首買掛金 140</td>
+</tr>
+<tr class="even">
+<td>期末買掛金 100</td>
+<td>掛仕入 900</td>
+</tr>
+<tr class="odd">
+<td>合計 1,040</td>
+<td>合計 1,040</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[
+Cash\ payments=Purchase-\Delta AP
+\]</span></p>
+<p>買掛金が40減少した場合、当期仕入だけでなく過去の仕入代金も純額で40支払っているため、現金支払は仕入より40大きい。</p>
+<p>ここで <span class="math inline">\(\Delta\)</span> は期末残高から期首残高を引いた値とする。上記は全取引を掛取引とし、貸倒れ・返品・為替換算・企業買収等による残高変動がない場合の簡略式である。</p>
+</section>
+</section>
+<section id="計算例仕入先に支払った現金" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="計算例仕入先に支払った現金"><span class="header-section-number">5</span> 計算例：仕入先に支払った現金</h2>
+<p>参考資料p.193–194と同じ解法を、独自の数値で確認する。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">期首</th>
+<th style="text-align: right;">期末</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>在庫</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr class="even">
+<td>買掛金</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">100</td>
+</tr>
+</tbody>
+</table>
+<p>当期の売上原価は800とする。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[売上原価 800] --&gt; B[在庫増加 100を加算] --&gt; C[仕入 900] --&gt; D[買掛金減少 40を加算] --&gt; E[現金支払 940]
+    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820
+    classDef result fill:#dcefe5,stroke:#78a991,color:#254e40
+    class A,C base
+    class B,D adj
+    class E result
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p><span class="math display">\[
+Cash\ payments=COGS+\Delta Inventory-\Delta AP
+\]</span></p>
+<p><span class="math display">\[
+=800+(300-200)-(100-140)=940
+\]</span></p>
+<p>売上原価800は販売した商品の取得原価であり、仕入代金の現金支払額ではない。ここが3-4の直接法・間接法につながる。</p>
+</section>
+<section id="財務分析への応用" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">6</span> 財務分析への応用</h2>
+<p>売掛金・在庫の増加は、売上成長による正常な資金需要の場合もあれば、回収遅延や過剰在庫の場合もある。買掛金の増加も取引拡大の結果とは限らず、支払条件の延長や資金繰り悪化を反映することがある。残高だけではなく売上高・売上原価・回転日数と合わせて確認する。</p>
+</section>
+<section id="理解度チェック" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">7</span> 理解度チェック</h2>
 <ol type="1">
-<li>物理的実体がないものはすべて無形資産として認識できるか。</li>
-<li>有限の耐用年数を持つ無形資産は通常、償却するか。</li>
-<li>内部創出のれんを通常、資産計上できるか。</li>
+<li>原価60の商品を100で掛売上したとき、利益と現金の増加額はそれぞれいくらか。</li>
+<li>売上原価500、在庫増加50、買掛金増加30の場合、仕入先への現金支払額はいくらか。</li>
+<li>売上1,000、売掛金減少80の場合、現金回収額はいくらか（他の残高変動なし）。</li>
 </ol>
-<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout callout-style-default callout-note callout-titled" title="解答・解説">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">ヒント</span>解答
+<span class="screen-reader-only">ノート</span>解答・解説
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
-<li>できない。識別可能性、支配、認識要件等を確認する。</li>
-<li>償却する。</li>
-<li>できない。</li>
+<li>利益40、現金増加0。掛売上では売掛金が増加する。</li>
+<li>500 + 50 − 30 = 520。在庫増加分を仕入に加算し、未払いの増加分を控除する。</li>
+<li>1,080。過年度に認識した売掛金の回収が純額で80発生している。</li>
 </ol>
 </div>
 </div>
 </div>
 </section>
-<section id="参考資料" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">7</span> 参考資料</h2>
+<section id="参考資料" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">8</span> 参考資料</h2>
 <ul>
-<li>勉強会参考資料 3-12（p.235、冒頭のみ）。</li>
-<li>第2節以降は一般的な会計知識による補足（IAS 38、IFRS 3、IAS 36、ASC 350等）。</li>
+<li>学習用参考資料 3-2（pp.192–194、図表3-4）。書誌情報は手元の参考書を参照。</li>
 </ul>
 
 

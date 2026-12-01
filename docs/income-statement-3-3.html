@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="非経常損益、非継続部門損益、会計方針の変更と利益の比較可能性">
+
+<title>3-3 損益計算書（非経常損益・非継続部門） – 財務分析 勉強会</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">財務分析 勉強会</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="サーチ"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="ナビゲーションを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">ホーム</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul class="collapse">
+  <li><a href="#損益計算書の構造ifrsu.s.gaap" id="toc-損益計算書の構造ifrsu.s.gaap" class="nav-link active" data-scroll-target="#損益計算書の構造ifrsu.s.gaap"><span class="header-section-number">1</span> 損益計算書の構造（IFRS・U.S.GAAP）</a></li>
+  <li><a href="#non-recurring-items非経常損益項目" id="toc-non-recurring-items非経常損益項目" class="nav-link" data-scroll-target="#non-recurring-items非経常損益項目"><span class="header-section-number">2</span> Non-recurring items（非経常損益項目）</a></li>
+  <li><a href="#discontinued-operation非継続部門損益" id="toc-discontinued-operation非継続部門損益" class="nav-link" data-scroll-target="#discontinued-operation非継続部門損益"><span class="header-section-number">3</span> Discontinued operation（非継続部門損益）</a></li>
+  <li><a href="#accounting-change会計方針の変更" id="toc-accounting-change会計方針の変更" class="nav-link" data-scroll-target="#accounting-change会計方針の変更"><span class="header-section-number">4</span> Accounting change（会計方針の変更）</a></li>
+  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</a></li>
+  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">6</span> 理解度チェック</a></li>
+  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">7</span> 参考資料</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3-3 損益計算書（非経常損益・非継続部門）</h1>
+</div>
+
+<div>
+  <div class="description">
+    非経常損益、非継続部門損益、会計方針の変更と利益の比較可能性
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>参考資料の3-3（pp.194–197）に対応する。PLは過去の業績を示すが、当期利益のすべてが将来も続くとは限らない。利益の構成を分解し、将来の業績予測に使える部分を見極めることが重要である。以下の数値・図解は独自の例である。</p>
+<section id="損益計算書の構造ifrsu.s.gaap" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="損益計算書の構造ifrsu.s.gaap"><span class="header-section-number">1</span> 損益計算書の構造（IFRS・U.S.GAAP）</h2>
+<p>参考資料の図表3-6・3-7に対応する簡略例。現行基準に合わせ、特別損益や会計方針変更の累積影響額を独立した当期利益項目として置いていない。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>項目</th>
+<th>日本語</th>
+<th style="text-align: right;">金額</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Revenue</td>
+<td>収入</td>
+<td style="text-align: right;">1,000</td>
+</tr>
+<tr class="even">
+<td>Cost of goods sold / Cost of sales</td>
+<td>売上原価</td>
+<td style="text-align: right;">(600)</td>
+</tr>
+<tr class="odd">
+<td>Gross profit</td>
+<td>売上総利益</td>
+<td style="text-align: right;">400</td>
+</tr>
+<tr class="even">
+<td>Selling, general and administrative expenses</td>
+<td>一般管理販売費</td>
+<td style="text-align: right;">(220)</td>
+</tr>
+<tr class="odd">
+<td>Operating profit</td>
+<td>営業利益</td>
+<td style="text-align: right;">180</td>
+</tr>
+<tr class="even">
+<td>Interest expense</td>
+<td>支払利息</td>
+<td style="text-align: right;">(30)</td>
+</tr>
+<tr class="odd">
+<td>Other income</td>
+<td>その他の損益（固定資産売却益と仮定）</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="even">
+<td>Income before tax</td>
+<td>税引前利益</td>
+<td style="text-align: right;">170</td>
+</tr>
+<tr class="odd">
+<td>Provision for income taxes</td>
+<td>税金</td>
+<td style="text-align: right;">(51)</td>
+</tr>
+<tr class="even">
+<td>Income from continuing operations</td>
+<td>継続部門の当期利益</td>
+<td style="text-align: right;">119</td>
+</tr>
+<tr class="odd">
+<td>Discontinued operations, net of tax</td>
+<td>非継続部門損益（税引後）</td>
+<td style="text-align: right;">(14)</td>
+</tr>
+<tr class="even">
+<td>Net income</td>
+<td>当期利益</td>
+<td style="text-align: right;">105</td>
+</tr>
+</tbody>
+</table>
+<p>税率30%、非支配持分なしと仮定。売却益の表示区分は取引の性質と適用基準によるため、この表は一般的な説明用の一例である。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[収入 1000] --&gt; B[売上総利益 400] --&gt; C[営業利益 180] --&gt; D[税引前利益 170] --&gt; E[継続部門利益 119] --&gt; F[当期利益 105]
+    classDef op fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef cont fill:#dcefe5,stroke:#78a991,color:#254e40
+    classDef net fill:#e9e0f2,stroke:#a58bbd,color:#513d69
+    class A,B,C,D op
+    class E cont
+    class F net
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>継続部門利益は今後も存続する事業の利益を把握する出発点となるが、一過性の売却益等が含まれる場合もある。継続部門利益と正常収益力は同義ではない。</p>
+</section>
+<section id="non-recurring-items非経常損益項目" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="non-recurring-items非経常損益項目"><span class="header-section-number">2</span> Non-recurring items（非経常損益項目）</h2>
+<p>参考資料では次の二つの性質に着目している。</p>
+<ul>
+<li>Unusual nature（異常な性質）：通常の事業活動との関連性が乏しい取引。</li>
+<li>Infrequency (or Nonrecurring) of occurrence（発生が非経常的）：繰り返し発生する可能性が低い取引。</li>
+</ul>
+<p>例えば、工場の売却益、自然災害による損失、大規模なリストラクチャリング費用などが分析対象になり得る。ただし、非経常的かどうかは企業の事業実態による。毎年工場を閉鎖している企業のリストラクチャリング費用を無条件に一過性として除外するのは適切ではない。</p>
+<section id="報告利益と正常収益力" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="報告利益と正常収益力"><span class="header-section-number">2.1</span> 報告利益と正常収益力</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">A社</th>
+<th style="text-align: right;">B社</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>通常の営業活動による利益</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">150</td>
+</tr>
+<tr class="even">
+<td>一時的な損益</td>
+<td style="text-align: right;">+50</td>
+<td style="text-align: right;">▲20</td>
+</tr>
+<tr class="odd">
+<td>報告された税引前利益（他の損益なし）</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">130</td>
+</tr>
+</tbody>
+</table>
+<p>報告利益ではA社が上回るが、一時的な損益を除くとB社の利益が大きい。業績予測やバリュエーションでは、調整の合理性を確認したうえで持続可能な利益を推定する。</p>
+<p>一過性であっても実際に発生した現金支出を無視できるわけではない。例えばリストラクチャリング費用を調整後EBITDAから除外しても、退職金や工場閉鎖費用の支払いは債務返済原資を減少させる。</p>
+<div class="callout callout-style-default callout-important callout-titled" title="Extraordinary item（特別損益）に関する基準上の補足">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">重要</span>Extraordinary item（特別損益）に関する基準上の補足
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>参考資料p.196には、U.S.GAAPで異常かつ非経常的な損益をExtraordinary itemとして区分する説明がある。しかしFASBはASU 2015-01により、この独立した表示区分を廃止した。現在はIFRS・U.S.GAAPともにExtraordinary itemを独立した区分として表示しない。重要な異常・非経常的項目の個別表示や注記は別途あり得る。また、非経常的という理由だけで必ず営業外損益に分類されるわけではない。</p>
+</div>
+</div>
+</section>
+</section>
+<section id="discontinued-operation非継続部門損益" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="discontinued-operation非継続部門損益"><span class="header-section-number">3</span> Discontinued operation（非継続部門損益）</h2>
+<p>事業の売却や廃止により、将来の企業の事業構成が大きく変化する場合には、過去の全社利益をそのまま将来の予測に使用できない。</p>
+<p>IFRS 5では、処分済みまたは売却目的保有に分類された構成単位で、独立した主要な事業分野・地域等に該当するものを非継続事業として扱う。U.S.GAAP（ASC 205-20）では、企業の事業活動や財務成績に重大な影響を及ぼす戦略的転換に該当する処分等が対象となる。単なる固定資産売却や小規模な事業撤退がすべて該当するわけではない。</p>
+<section id="継続部門と非継続部門の比較" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="継続部門と非継続部門の比較"><span class="header-section-number">3.1</span> 継続部門と非継続部門の比較</h3>
+<p>事業Bを売却した企業を想定する。金額は税引後であり、売却損益を含まない簡略例とする。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>項目</th>
+<th style="text-align: right;">前期</th>
+<th style="text-align: right;">当期</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>継続部門（事業A）の利益</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr class="even">
+<td>非継続部門（事業B）の利益</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>当期利益</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">120</td>
+</tr>
+</tbody>
+</table>
+<p>全社利益は14.3%減少したが、継続部門の利益は10%増加している。事業売却の影響を分離しなければ、本業の改善を見落とすことになる。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[全社利益] --&gt; B[継続部門利益] --&gt; D[将来利益予測の出発点]
+    A --&gt; C[非継続部門損益] --&gt; E[売却損益や残存債務を別途評価]
+    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef cont fill:#dcefe5,stroke:#78a991,color:#254e40
+    classDef disc fill:#f8e8d5,stroke:#c49a64,color:#684820
+    class A base
+    class B,D cont
+    class C,E disc
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>非継続部門損益には、対象事業の営業損益と処分に伴う損益等が含まれ、PLでは税引後で区分表示される。比較期間のPLも継続部門と非継続部門に区分し直す。これは過去の取引を取り消すことではなく、表示の比較可能性を高めるためである。</p>
+<p>クレジット分析では、売却後のEBITDAだけでなく、売却代金が借入返済に充当されるのか、保証や年金債務などが残るのかも確認する必要がある。</p>
+</section>
+</section>
+<section id="accounting-change会計方針の変更" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="accounting-change会計方針の変更"><span class="header-section-number">4</span> Accounting change（会計方針の変更）</h2>
+<p>参考資料の図表3-5に対応する三つの区分を整理する。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>区分</th>
+<th>原則的な処理（IFRS）</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>会計方針の変更（Change in accounting policy）</td>
+<td>遡及適用（Retrospective application）</td>
+<td>在庫原価の算定方法の変更</td>
+</tr>
+<tr class="even">
+<td>会計上の見積りの変更（Change in accounting estimate）</td>
+<td>当年度および将来の期間にわたって処理（Prospective application）</td>
+<td>固定資産の耐用年数の変更</td>
+</tr>
+<tr class="odd">
+<td>誤謬の修正（Correction of errors）</td>
+<td>遡及的に修正再表示（Retrospective restatement）</td>
+<td>過年度の重要な売上計上誤り</td>
+</tr>
+</tbody>
+</table>
+<p>会計方針の変更と重要な誤謬の修正では、実務上不可能な場合等に例外がある。新基準に経過措置がある場合はその規定に従う。</p>
+<section id="会計方針の変更なぜ遡及適用するのか" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="会計方針の変更なぜ遡及適用するのか"><span class="header-section-number">4.1</span> 会計方針の変更：なぜ遡及適用するのか</h3>
+<p>在庫原価の算定方法を適切な理由により変更し、前期利益が旧方針で100、新方針で120となるケースを想定する。当期利益は新方針で132とする。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>比較方法</th>
+<th style="text-align: right;">前期</th>
+<th style="text-align: right;">当期</th>
+<th style="text-align: right;">利益増加率</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>旧方針の前期利益と比較</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">132</td>
+<td style="text-align: right;">32%</td>
+</tr>
+<tr class="even">
+<td>新方針に統一して比較</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">132</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table>
+<p>遡及適用によって、会計処理の違いによる増減と、事業活動による増減を区別できる。表示する比較期間より前の累積影響は、必要に応じて最も早い比較期間の期首資本（通常は利益剰余金等）を調整する。</p>
+</section>
+<section id="会計上の見積りの変更なぜ将来に向けて処理するのか" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="会計上の見積りの変更なぜ将来に向けて処理するのか"><span class="header-section-number">4.2</span> 会計上の見積りの変更：なぜ将来に向けて処理するのか</h3>
+<p>取得価額100、残存価額ゼロ、耐用年数5年の設備を2年間使用した後、新しい情報により残存耐用年数を3年から4年に変更したとする。</p>
+<ul>
+<li>変更時点の帳簿価額：100 − 20 × 2 = 60</li>
+<li>変更後の年間減価償却費：60 ÷ 4 = 15</li>
+</ul>
+<p>過去の見積りが当時入手可能な情報に基づく合理的なものであれば、過去の減価償却費20を修正する必要はない。新しい情報は変更後の期間に反映する。</p>
+</section>
+<section id="誤謬の修正見積り変更との違い" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="誤謬の修正見積り変更との違い"><span class="header-section-number">4.3</span> 誤謬の修正：見積り変更との違い</h3>
+<p>過年度に請求書を受領していたにもかかわらず重要な費用を計上し忘れた場合、当時利用可能だった情報を正しく使用していない。これは新情報による見積り変更とは異なり、原則として過年度の比較情報を修正再表示する。</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+    A[会計処理に変更が発生] --&gt; B{変更の性質}
+    B --&gt; C[会計方針の変更] --&gt; F[原則 遡及適用]
+    B --&gt; D[新情報による見積り変更] --&gt; G[当期と必要に応じ将来]
+    B --&gt; E[過年度の重要な誤謬] --&gt; H[原則 遡及修正]
+    classDef past fill:#dce8f5,stroke:#7896b7,color:#233d58
+    classDef future fill:#dcefe5,stroke:#78a991,color:#254e40
+    class C,E,F,H past
+    class D,G future
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled" title="U.S.GAAPの会計方針変更に関する補足">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">重要</span>U.S.GAAPの会計方針変更に関する補足
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>参考資料p.197では会計方針変更の累積影響額を継続部門利益と当期利益の間に表示する説明がある。現行のASC 250では会計原則の変更は原則として遡及適用であり、当該累積影響額を通常の当期PLの独立項目として計上する方法ではない。個別基準の経過措置や実務上不可能な場合等は別途考慮する。</p>
+</div>
+</div>
+</section>
+</section>
+<section id="財務分析への応用" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</h2>
+<p>利益の比較では、まず継続部門と非継続部門を分け、次に継続部門の中の非経常損益を検討し、最後に会計方針や見積りの変更による影響を確認する。調整後利益は分析のための指標であり、会計基準上の利益に置き換わるものではない。</p>
+</section>
+<section id="理解度チェック" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">6</span> 理解度チェック</h2>
+<ol type="1">
+<li>主要事業の売却で非継続部門に分類された事業の損益は、将来の継続部門利益予測にそのまま含めるべきか。</li>
+<li>新しい技術情報を得たため固定資産の残存耐用年数を変更した場合、過去の減価償却費を修正するか。</li>
+<li>自社が毎年度計上するリストラクチャリング費用を、常に一過性として調整後EBITDAから除外してよいか。</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled" title="解答・解説">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">ノート</span>解答・解説
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>原則含めない。ただし売却後の残存費用・債務等は別途検討する。</li>
+<li>原則修正しない。新しい情報による見積りの変更は変更時点以降の期間に反映する。</li>
+<li>一律には除外できない。発生頻度と事業の実態を考慮する。</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="参考資料" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">7</span> 参考資料</h2>
+<ul>
+<li>学習用参考資料 3-3（pp.194–197、図表3-5～3-7）。書誌情報は手元の参考書を参照。</li>
+<li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-8-basis-of-preparation-of-financial-statements/">IFRS Foundation — IAS 8</a></li>
+<li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-5-non-current-assets-held-for-sale-and-discontinued-operations/">IFRS Foundation — IFRS 5</a></li>
+<li><a href="https://asc.fasb.org/">FASB — Accounting Standards Codification（ASC 250、205-20）</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1544861/000147793215004770/R9.htm">SEC EDGAR — ASU 2015-01およびASU 2014-08に関する開示例</a></li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

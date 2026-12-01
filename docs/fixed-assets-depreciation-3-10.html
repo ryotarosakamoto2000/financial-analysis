@@ -74,9 +74,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "サーチ"
   }
 }</script>
-<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
-<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
-<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -148,7 +145,7 @@ window.Quarto = {
    
   <ul class="collapse">
   <li><a href="#減価償却の4方法" id="toc-減価償却の4方法" class="nav-link active" data-scroll-target="#減価償却の4方法"><span class="header-section-number">1</span> 減価償却の4方法</a></li>
-  <li><a href="#減価償却方法の違いによる影響図表3-28" id="toc-減価償却方法の違いによる影響図表3-28" class="nav-link" data-scroll-target="#減価償却方法の違いによる影響図表3-28"><span class="header-section-number">2</span> 減価償却方法の違いによる影響（図表3-28）</a></li>
+  <li><a href="#減価償却方法の違いによる影響" id="toc-減価償却方法の違いによる影響" class="nav-link" data-scroll-target="#減価償却方法の違いによる影響"><span class="header-section-number">2</span> 減価償却方法の違いによる影響</a></li>
   <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">3</span> 財務分析への応用</a></li>
   </ul>
 </nav>
@@ -231,7 +228,7 @@ window.Quarto = {
 <p>200%定率法（Double-declining balance, DDB）の償却率は定額法の償却率の2倍となる。</p>
 <p><span class="math display">\[DDB\ rate=\frac{1}{5}\times200\%=40\%\]</span></p>
 <p><span class="math display">\[DDB\ Depreciation=\min(期首帳簿価額\times40\%,期首帳簿価額-残存価額)\]</span></p>
-<p>教科書の例（p.229）では、償却額を計算する際に残存価額を最初から控除しない点が重要である。ただし、帳簿価額が残存価額を下回ることはない。</p>
+<p>償却額を計算する際に残存価額を最初から控除しない点が重要。ただし、帳簿価額が残存価額を下回ることはない。</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -282,85 +279,13 @@ window.Quarto = {
 </table>
 <p>5年目は通常の40%計算では約1,037となるが、残存価額までの592に制限する。</p>
 </section>
-<section id="つの償却方法の比較" class="level3" data-number="1.3">
-<h3 data-number="1.3" class="anchored" data-anchor-id="つの償却方法の比較"><span class="header-section-number">1.3</span> 3つの償却方法の比較</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>年度</th>
-<th style="text-align: right;">定額法</th>
-<th style="text-align: right;">級数法</th>
-<th style="text-align: right;">200%定率法</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1</td>
-<td style="text-align: right;">3,600</td>
-<td style="text-align: right;">6,000</td>
-<td style="text-align: right;">8,000</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td style="text-align: right;">3,600</td>
-<td style="text-align: right;">4,800</td>
-<td style="text-align: right;">4,800</td>
-</tr>
-<tr class="odd">
-<td>3</td>
-<td style="text-align: right;">3,600</td>
-<td style="text-align: right;">3,600</td>
-<td style="text-align: right;">2,880</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td style="text-align: right;">3,600</td>
-<td style="text-align: right;">2,400</td>
-<td style="text-align: right;">1,728</td>
-</tr>
-<tr class="odd">
-<td>5</td>
-<td style="text-align: right;">3,600</td>
-<td style="text-align: right;">1,200</td>
-<td style="text-align: right;">592</td>
-</tr>
-<tr class="even">
-<td>累計</td>
-<td style="text-align: right;">18,000</td>
-<td style="text-align: right;">18,000</td>
-<td style="text-align: right;">18,000</td>
-</tr>
-</tbody>
-</table>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
- A["償却可能額 $18,000"] --&gt; B["定額法&lt;br/&gt;毎年 $3,600"] --&gt; E["累計 $18,000"]
- A --&gt; C["級数法&lt;br/&gt;初年度 $6,000"] --&gt; E
- A --&gt; D["200%定率法&lt;br/&gt;初年度 $8,000"] --&gt; E
- classDef blue fill:#dce8f5,stroke:#89a9cc,color:#294c75
- classDef amber fill:#f3e3cc,stroke:#c4a16e,color:#694c28
- classDef green fill:#dcece3,stroke:#88b29c,color:#285c46
- class A blue
- class B,C,D amber
- class E green
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</section>
-<section id="units-of-production-methoduop生産高比例法" class="level3" data-number="1.4">
-<h3 data-number="1.4" class="anchored" data-anchor-id="units-of-production-methoduop生産高比例法"><span class="header-section-number">1.4</span> Units-of-production method（UOP、生産高比例法）</h3>
+<section id="units-of-production-methoduop生産高比例法" class="level3" data-number="1.3">
+<h3 data-number="1.3" class="anchored" data-anchor-id="units-of-production-methoduop生産高比例法"><span class="header-section-number">1.3</span> Units-of-production method（UOP、生産高比例法）</h3>
 <p>推定総生産高100,000個、当期生産高25,000個なら、償却費は <span class="math inline">\(18,000\times25,000/100,000=4,500\)</span>。経過時間より稼働量が資産の消耗を適切に表す場合に適している。</p>
 </section>
 </section>
-<section id="減価償却方法の違いによる影響図表3-28" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="減価償却方法の違いによる影響図表3-28"><span class="header-section-number">2</span> 減価償却方法の違いによる影響（図表3-28）</h2>
+<section id="減価償却方法の違いによる影響" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="減価償却方法の違いによる影響"><span class="header-section-number">2</span> 減価償却方法の違いによる影響</h2>
 <p>取得直後の数年間を比較する（その他の条件一定）。</p>
 <table class="caption-top table">
 <thead>

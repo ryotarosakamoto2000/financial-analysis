@@ -74,9 +74,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "サーチ"
   }
 }</script>
-<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
-<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
-<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -152,10 +149,7 @@ window.Quarto = {
   <li><a href="#投資キャッシュフローcfi" id="toc-投資キャッシュフローcfi" class="nav-link" data-scroll-target="#投資キャッシュフローcfi"><span class="header-section-number">3</span> 投資キャッシュフロー（CFI）</a></li>
   <li><a href="#財務キャッシュフローcff" id="toc-財務キャッシュフローcff" class="nav-link" data-scroll-target="#財務キャッシュフローcff"><span class="header-section-number">4</span> 財務キャッシュフロー（CFF）</a></li>
   <li><a href="#直接法direct-methodと間接法indirect-method" id="toc-直接法direct-methodと間接法indirect-method" class="nav-link" data-scroll-target="#直接法direct-methodと間接法indirect-method"><span class="header-section-number">5</span> 直接法（Direct method）と間接法（Indirect method）</a></li>
-  <li><a href="#補足同じ取引を直接法間接法で計算する" id="toc-補足同じ取引を直接法間接法で計算する" class="nav-link" data-scroll-target="#補足同じ取引を直接法間接法で計算する"><span class="header-section-number">6</span> 補足：同じ取引を直接法・間接法で計算する</a></li>
-  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">7</span> 財務分析への応用</a></li>
-  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">8</span> 理解度チェック</a></li>
-  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">9</span> 参考資料</a></li>
+  <li><a href="#同じ取引を直接法間接法で計算する" id="toc-同じ取引を直接法間接法で計算する" class="nav-link" data-scroll-target="#同じ取引を直接法間接法で計算する"><span class="header-section-number">6</span> 同じ取引を直接法・間接法で計算する</a></li>
   </ul>
 </nav>
     </div>
@@ -186,7 +180,6 @@ window.Quarto = {
 </header>
 
 
-<p>参考資料の3-4（pp.198–203）に沿って、キャッシュフローの分類と、発生主義で作成されたPL・BSから現金収支を求める考え方を整理する。</p>
 <section id="statement-of-cash-flowsキャッシュフロー計算書" class="level2" data-number="1">
 <h2 data-number="1" class="anchored" data-anchor-id="statement-of-cash-flowsキャッシュフロー計算書"><span class="header-section-number">1</span> Statement of Cash Flows（キャッシュフロー計算書）</h2>
 <p>キャッシュフロー計算書は、一定期間に企業がどのように現金を獲得し、何に使用したかを示す。PLが収益と費用の発生を記録するのに対し、CFは現金収支を記録する。</p>
@@ -222,111 +215,21 @@ window.Quarto = {
 </tbody>
 </table>
 <p><span class="math display">\[
-\text{Ending cash balance}=\text{Beginning cash}+CFO+CFI+CFF
+\text{Change in the cash account}=CFO+CFI+CFF
 \]</span></p>
-<p>為替換算による影響等は上式では省略している。実際の財務諸表では現金及び現金同等物の範囲にも注意する。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-    A[期首現金 50] --&gt; B[営業 CF +100] --&gt; C[投資 CF ▲70] --&gt; D[財務 CF +20] --&gt; E[期末現金 100]
-    classDef cash fill:#dce8f5,stroke:#7896b7,color:#233d58
-    classDef op fill:#dcefe5,stroke:#78a991,color:#254e40
-    classDef inv fill:#f8e8d5,stroke:#c49a64,color:#684820
-    classDef fin fill:#e9e0f2,stroke:#a58bbd,color:#513d69
-    class A,E cash
-    class B op
-    class C inv
-    class D fin
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<p>現金が増加していても、営業活動から現金を獲得したとは限らない。借入による現金増加はCFFであり、企業の本業の収益力を示すものではない。</p>
+<p><span class="math display">\[
+\text{Ending cash balance}=\text{Beginning cash}+\text{Change in the cash account}
+\]</span></p>
 </section>
 <section id="営業キャッシュフローcfo" class="level2" data-number="2">
 <h2 data-number="2" class="anchored" data-anchor-id="営業キャッシュフローcfo"><span class="header-section-number">2</span> 営業キャッシュフロー（CFO）</h2>
 <section id="当期利益からcfoへの調整" class="level3" data-number="2.1">
 <h3 data-number="2.1" class="anchored" data-anchor-id="当期利益からcfoへの調整"><span class="header-section-number">2.1</span> 当期利益からCFOへの調整</h3>
 <p>間接法（Indirect method）では、当期利益を出発点として、現金収支を伴わない損益、投資・財務活動に関係する損益、運転資金の増減を調整する。</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 30%">
-<col style="width: 40%">
-<col style="width: 30%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>項目</th>
-<th style="text-align: right;">CFOへの調整</th>
-<th>理由</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>当期利益</td>
-<td style="text-align: right;">出発点</td>
-<td>発生主義による利益</td>
-</tr>
-<tr class="even">
-<td>Non-cash expense（減価償却ほか）</td>
-<td style="text-align: right;">＋</td>
-<td>当期の現金支出を伴わない費用</td>
-</tr>
-<tr class="odd">
-<td>Capital gain（売却益）</td>
-<td style="text-align: right;">▲</td>
-<td>固定資産の売却収入はCFIに計上</td>
-</tr>
-<tr class="even">
-<td>Capital loss（売却損）</td>
-<td style="text-align: right;">＋</td>
-<td>同上</td>
-</tr>
-<tr class="odd">
-<td>Working capital（運転資金増減）</td>
-<td style="text-align: right;">±</td>
-<td>収益・費用の認識と現金収支の時期の差</td>
-</tr>
-</tbody>
-</table>
+<p>・減価償却費 間接法では、現金支出を伴わない費用である減価償却費を足し戻す。 ←例えば、設備100を現金で購入し、5年間で定額償却する場合、購入時にCFIが100減少する。その後の減価償却費20は毎年PLに計上されるが、その時点で新たなキャッシュアウトは発生しないため、足し戻し。</p>
 </section>
-<section id="減価償却費を加算する理由" class="level3" data-number="2.2">
-<h3 data-number="2.2" class="anchored" data-anchor-id="減価償却費を加算する理由"><span class="header-section-number">2.2</span> 減価償却費を加算する理由</h3>
-<p>設備100を現金で購入し、5年間で定額償却する場合、購入時にCFIが100減少する。その後の減価償却費20は毎年PLに計上されるが、その時点で新たな現金支出は生じない。</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>取引</th>
-<th style="text-align: right;">PLへの影響</th>
-<th style="text-align: right;">CFOへの影響</th>
-<th style="text-align: right;">CFIへの影響</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>設備購入</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">▲100</td>
-</tr>
-<tr class="even">
-<td>年間減価償却</td>
-<td style="text-align: right;">▲20</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
-</tr>
-</tbody>
-</table>
-<p>税効果を除く。間接法では当期利益に含まれる減価償却費20を加算して、現金支出を伴わない費用の影響を取り消す。減価償却そのものが現金を生むわけではない。</p>
-</section>
-<section id="運転資金working-capitalの増減" class="level3" data-number="2.3">
-<h3 data-number="2.3" class="anchored" data-anchor-id="運転資金working-capitalの増減"><span class="header-section-number">2.3</span> 運転資金（Working capital）の増減</h3>
-<p>ここでは現金や有利子負債を除く営業関連の資産・負債を考える。例えば売掛金・在庫・買掛金に限定すれば、営業運転資金は次式で表せる。</p>
+<section id="運転資金working-capitalの増減" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="運転資金working-capitalの増減"><span class="header-section-number">2.2</span> 運転資金（Working capital）の増減</h3>
 <p><span class="math display">\[
 WC=AR+Inventory-AP
 \]</span></p>
@@ -369,49 +272,10 @@ WC=AR+Inventory-AP
 </tr>
 </tbody>
 </table>
-<p>例えば原価60の商品を100で掛け売りしたとき、利益は40増加するが、販売時点の現金収支はゼロである。</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>借方（Debit）</th>
-<th>貸方（Credit）</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>売掛金 100</td>
-<td>売上高 100</td>
-</tr>
-<tr class="even">
-<td>売上原価 60</td>
-<td>在庫 60</td>
-</tr>
-</tbody>
-</table>
-<p>間接法では当期利益40から売掛金増加100を差し引き、在庫減少60を加算するため、CFOは0となる。商品購入時の現金支出は別の取引として扱う。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-    A[当期利益 40] --&gt; B[売掛金増加 ▲100] --&gt; C[在庫減少 +60] --&gt; D[CFO 0]
-    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820
-    classDef adj fill:#e2eaf4,stroke:#839fbe,color:#294662
-    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40
-    class A pl
-    class B,C adj
-    class D cf
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<p>売掛金や在庫が増加する理由には売上成長と回収遅延・過剰在庫の両方がある。CFOの悪化を分析する際は、残高の増加率を売上高や売上原価の伸びと比較する必要がある。</p>
+<p>売掛金や在庫が増加する理由には売上成長と売掛回収の遅延や過剰在庫の両面がある。CFOの悪化を分析する際は、高成長等のポジティブな要因かどうかを見極める必要がある。また、卸売の企業はキャッシュコンバージョンサイクルをWorking Capitalの増減とともに確認する必要がある。</p>
 </section>
-<section id="キャッシュフロー分類におけるu.s.gaapとifrsの差利息配当金" class="level3" data-number="2.4">
-<h3 data-number="2.4" class="anchored" data-anchor-id="キャッシュフロー分類におけるu.s.gaapとifrsの差利息配当金"><span class="header-section-number">2.4</span> キャッシュフロー分類におけるU.S.GAAPとIFRSの差（利息・配当金）</h3>
+<section id="キャッシュフロー分類におけるu.s.gaapとifrsの差利息配当金" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="キャッシュフロー分類におけるu.s.gaapとifrsの差利息配当金"><span class="header-section-number">2.3</span> キャッシュフロー分類におけるU.S.GAAPとIFRSの差（利息・配当金）</h3>
 <p>図表3-8の整理（IFRS 18適用前）。</p>
 <table class="caption-top table">
 <thead>
@@ -440,72 +304,13 @@ WC=AR+Inventory-AP
 </tbody>
 </table>
 <p>例えば支払利息控除前のCFOが100、支払利息20の場合、営業CFに分類すればCFOは80、財務CFに分類すればCFOは100となる。現金収支の合計は変わらないため、企業間比較では分類を揃える必要がある。</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">ノート</span>IFRS 18による変更（補足）
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>2027年1月1日以降開始する事業年度から適用されるIFRS 18（早期適用可）に伴い、IAS 7も改正される。一般的な事業会社では受取利息・受取配当金は投資CF、支払利息・支払配当金は財務CFとなる。また間接法の出発点は営業利益となる。特定の主要事業活動を有する企業には別の取扱いがある。上表は適用前の基準に基づく。</p>
-</div>
-</div>
 </section>
 </section>
 <section id="投資キャッシュフローcfi" class="level2" data-number="3">
 <h2 data-number="3" class="anchored" data-anchor-id="投資キャッシュフローcfi"><span class="header-section-number">3</span> 投資キャッシュフロー（CFI）</h2>
-<ul>
-<li>＋ Sale’s proceeds from fixed assets（資産売却）</li>
-<li>▲ Acquisition of fixed assets（固定資産購入）</li>
-</ul>
-<p>固定資産を売却したとき、PLには売却価額と帳簿価額の差額が売却損益として計上される。一方、CFIには実際に受け取った売却代金の全額が計上される。</p>
-<p>例えば、帳簿価額70の設備を100で現金売却した場合の仕訳は以下のとおり（税金等を除く）。</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>借方</th>
-<th>貸方</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>現金 100</td>
-<td>固定資産 70</td>
-</tr>
-<tr class="even">
-<td></td>
-<td>固定資産売却益 30</td>
-</tr>
-</tbody>
-</table>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-    A[固定資産売却代金 100] --&gt; B[帳簿価額 70]
-    A --&gt; C[売却益 30]
-    C --&gt; D[PL 当期利益に +30]
-    D --&gt; E[間接法 CFOで ▲30]
-    A --&gt; F[CFIに +100]
-    classDef asset fill:#dce8f5,stroke:#7896b7,color:#233d58
-    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820
-    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40
-    class A,B asset
-    class C,D pl
-    class E,F cf
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<p>売却益30をCFOから除外するのは、売却代金100をCFIに計上するためであり、売却益が存在しなかったという意味ではない。</p>
-<p>CFIがマイナスであっても、それだけで悪いとは判断できない。維持更新投資と成長投資では将来のCFへの意味が異なる。</p>
+<p>＋ Sale’s proceeds from fixed assets（資産売却） - Acquisition of fixed assets（固定資産購入）</p>
+<p>固定資産を売却したとき、PLには売却価額と帳簿価額の差額が売却損益として計上される。一方、CFIは実際に受け取った売却代金の全額が計上される。</p>
+<p>NZAMでは、投資キャッシュフローはCapExと事業買収・売却に分け、CapExはMaintenance CapExとGrowth CapExに分けて考えることが多い。ストレスシナリオを想定した際に、Growth CapExは削ることができるとの想定。</p>
 </section>
 <section id="財務キャッシュフローcff" class="level2" data-number="4">
 <h2 data-number="4" class="anchored" data-anchor-id="財務キャッシュフローcff"><span class="header-section-number">4</span> 財務キャッシュフロー（CFF）</h2>
@@ -531,110 +336,14 @@ WC=AR+Inventory-AP
 </tr>
 </tbody>
 </table>
-<p>借入で100の現金を受け取っても収益は発生しない。また、借入元本100を返済しても費用は発生しない。いずれも現金と負債の増減としてBSに反映される。</p>
-<p>元本返済と支払利息を区別することが重要である。前者は負債の減少であり、後者は資金調達に伴う費用である。なお、株式を対価とする買収や現金支出を伴わないリース開始などの非資金取引は、当初のCFには計上されない。</p>
+<p>財務キャッシュフローでは、企業（あるいはPEスポンサー）の財務政策の積極性を確認。また、プロジェクション作成時には配当は毎年据え置きもしくは業績連動で増加する仮定を置き、自社株買いはストレス時に停止する仮定を置くことが多い。</p>
 </section>
 <section id="直接法direct-methodと間接法indirect-method" class="level2" data-number="5">
 <h2 data-number="5" class="anchored" data-anchor-id="直接法direct-methodと間接法indirect-method"><span class="header-section-number">5</span> 直接法（Direct method）と間接法（Indirect method）</h2>
-<p>直接法は売上債権の現金回収や仕入債務の現金支払いなどを個別に集計する。間接法は利益を起点として、非現金費用や運転資金の増減等を調整する。同じ分類・範囲を前提とすれば、両者で求められるCFOは一致する。</p>
-<section id="売上債権の現金回収図表3-10" class="level3" data-number="5.1">
-<h3 data-number="5.1" class="anchored" data-anchor-id="売上債権の現金回収図表3-10"><span class="header-section-number">5.1</span> 売上債権の現金回収（図表3-10）</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>売上債権の増加要因</th>
-<th>売上債権の減少・期末残高</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>期首売上債権</td>
-<td>売上債権の現金回収</td>
-</tr>
-<tr class="even">
-<td>売上高</td>
-<td>期末売上債権</td>
-</tr>
-</tbody>
-</table>
-<p><span class="math display">\[
-\text{現金回収}=\text{売上高}-\Delta\text{売上債権}
-\]</span></p>
-<p>売上高100,000、売上債権増加1,000の場合、現金回収は99,000。売上として計上された金額のうち1,000はまだ回収されていない。</p>
-</section>
-<section id="在庫増減と仕入額の関係図表3-11" class="level3" data-number="5.2">
-<h3 data-number="5.2" class="anchored" data-anchor-id="在庫増減と仕入額の関係図表3-11"><span class="header-section-number">5.2</span> 在庫増減と仕入額の関係（図表3-11）</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>在庫の増加要因</th>
-<th>在庫の減少・期末残高</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>期首在庫</td>
-<td>売上原価</td>
-</tr>
-<tr class="even">
-<td>仕入高</td>
-<td>期末在庫</td>
-</tr>
-</tbody>
-</table>
-<p><span class="math display">\[
-\text{仕入高}=\text{売上原価}+\Delta\text{在庫}
-\]</span></p>
-<p>売上原価40,000、在庫減少2,000の場合、仕入高は38,000。売上原価の一部は過年度に仕入れた在庫で賄われているため、当期仕入高は売上原価より小さい。</p>
-</section>
-<section id="仕入債務の現金支払い図表3-12" class="level3" data-number="5.3">
-<h3 data-number="5.3" class="anchored" data-anchor-id="仕入債務の現金支払い図表3-12"><span class="header-section-number">5.3</span> 仕入債務の現金支払い（図表3-12）</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>仕入債務の減少・期末残高</th>
-<th>仕入債務の増加要因</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>仕入債務の現金支払い</td>
-<td>期首仕入債務</td>
-</tr>
-<tr class="even">
-<td>期末仕入債務</td>
-<td>仕入高</td>
-</tr>
-</tbody>
-</table>
-<p><span class="math display">\[
-\text{現金支払い}=\text{仕入高}-\Delta\text{仕入債務}
-\]</span></p>
-<p>仕入高38,000、仕入債務増加4,000の場合、現金支払いは34,000。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-    A[売上原価 40,000] --&gt;|在庫減少 2,000| B[仕入高 38,000]
-    B --&gt;|仕入債務増加 4,000| C[現金支払い 34,000]
-    classDef a fill:#f8e8d5,stroke:#c49a64,color:#684820
-    classDef b fill:#dce8f5,stroke:#7896b7,color:#233d58
-    classDef c fill:#dcefe5,stroke:#78a991,color:#254e40
-    class A a
-    class B b
-    class C c
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<p>これらの式は売掛金の貸倒れ、為替換算、買収による残高変動等を除いた単純化したケースである。実務ではBSの前期比だけで現金収支を正確に逆算できるとは限らない。</p>
-</section>
-<section id="直接法による営業キャッシュフローの例図表3-9" class="level3" data-number="5.4">
-<h3 data-number="5.4" class="anchored" data-anchor-id="直接法による営業キャッシュフローの例図表3-9"><span class="header-section-number">5.4</span> 直接法による営業キャッシュフローの例（図表3-9）</h3>
+<p>・直接法は売上債権の現金回収や仕入債務の現金支払いなどを個別に集計する。 ・間接法は当期純利益を起点として、非現金費用や運転資金の増減等を調整する。</p>
+<p>CFOは両者で一致するはず。</p>
+<section id="直接法による営業キャッシュフローの例図表3-9" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="直接法による営業キャッシュフローの例図表3-9"><span class="header-section-number">5.1</span> 直接法による営業キャッシュフローの例（図表3-9）</h3>
 <p>単位：ドル。参考資料の数値を用いる。</p>
 <table class="caption-top table">
 <thead>
@@ -680,8 +389,8 @@ WC=AR+Inventory-AP
 <p>税金費用には繰延税金費用が含まれるため、この例では繰延税金負債増加5,000も加算して現金支払額を求めている。</p>
 </section>
 </section>
-<section id="補足同じ取引を直接法間接法で計算する" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="補足同じ取引を直接法間接法で計算する"><span class="header-section-number">6</span> 補足：同じ取引を直接法・間接法で計算する</h2>
+<section id="同じ取引を直接法間接法で計算する" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="同じ取引を直接法間接法で計算する"><span class="header-section-number">6</span> 同じ取引を直接法・間接法で計算する</h2>
 <p>以下は両方式の関係を理解するための追加例。単位は任意、税金等は省略する。</p>
 <table class="caption-top table">
 <thead>
@@ -774,78 +483,6 @@ WC=AR+Inventory-AP
 </tbody>
 </table>
 <p>直接法では減価償却費が現金支出に含まれず、間接法では当期利益に加算して取り消される。運転資金の調整も両方式で実質的に同じことを行っている。</p>
-</section>
-<section id="財務分析への応用" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">7</span> 財務分析への応用</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>CFの動き</th>
-<th>確認したいこと</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>利益増加・CFO減少</td>
-<td>売掛金・在庫の増加、利益の現金化</td>
-</tr>
-<tr class="even">
-<td>CFO増加・買掛金急増</td>
-<td>支払条件の変更、支払遅延、サプライヤーファイナンス</td>
-</tr>
-<tr class="odd">
-<td>CFIの大幅なマイナス</td>
-<td>維持更新投資、成長投資、買収の内訳</td>
-</tr>
-<tr class="even">
-<td>CFFの大幅なプラス</td>
-<td>外部調達への依存、借換え、新規資金調達</td>
-</tr>
-</tbody>
-</table>
-<p>クレジット分析では、CFOから設備投資や利払い等を控除した後に、債務返済に充当できる現金がどれだけ残るかが重要になる。次節3-5ではFCFFとFCFEを扱う。</p>
-</section>
-<section id="理解度チェック" class="level2" data-number="8">
-<h2 data-number="8" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">8</span> 理解度チェック</h2>
-<ol type="1">
-<li>減価償却費を間接法で加算するのはなぜか。</li>
-<li>売上高300,000、売掛金が20,000減少した場合、現金回収額はいくらか（参考資料p.202–203）。</li>
-<li>売上原価60、在庫増加10、買掛金減少5の場合、仕入先への現金支払額はいくらか。</li>
-<li>帳簿価額80の設備を100で現金売却した場合、売却益に対する間接法のCFO調整額とCFIはいくらか。</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">ヒント</span>解答
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="1">
-<li>当期の現金支出を伴わない費用を取り消すため。</li>
-<li>320,000。過年度の売上債権も回収している。</li>
-<li>75（60＋10＋5）。</li>
-<li>CFO調整▲20、CFI＋100（税効果を除く）。</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="参考資料" class="level2" data-number="9">
-<h2 data-number="9" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">9</span> 参考資料</h2>
-<ul>
-<li>勉強会参考資料「3-4 キャッシュフロー」pp.198–203、図表3-8～3-12。</li>
-<li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html/">IFRS Foundation – IAS 7 Statement of Cash Flows</a></li>
-<li><a href="https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf">IFRS Foundation – IFRS 18 Project Summary</a></li>
-</ul>
 
 
 </section>

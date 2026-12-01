@@ -74,9 +74,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "サーチ"
   }
 }</script>
-<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
-<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
-<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -148,11 +145,8 @@ window.Quarto = {
    
   <ul class="collapse">
   <li><a href="#取得費用" id="toc-取得費用" class="nav-link active" data-scroll-target="#取得費用"><span class="header-section-number">1</span> 取得費用</a></li>
-  <li><a href="#支払利息の資産計上条件" id="toc-支払利息の資産計上条件" class="nav-link" data-scroll-target="#支払利息の資産計上条件"><span class="header-section-number">2</span> 支払利息の資産計上条件</a></li>
-  <li><a href="#支払利息の資産計上額" id="toc-支払利息の資産計上額" class="nav-link" data-scroll-target="#支払利息の資産計上額"><span class="header-section-number">3</span> 支払利息の資産計上額</a></li>
-  <li><a href="#費用の資産計上に伴う影響図表3-27" id="toc-費用の資産計上に伴う影響図表3-27" class="nav-link" data-scroll-target="#費用の資産計上に伴う影響図表3-27"><span class="header-section-number">4</span> 費用の資産計上に伴う影響（図表3-27）</a></li>
-  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">5</span> 理解度チェック</a></li>
-  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">6</span> 参考資料</a></li>
+  <li><a href="#支払利息の資産計上額" id="toc-支払利息の資産計上額" class="nav-link" data-scroll-target="#支払利息の資産計上額"><span class="header-section-number">2</span> 支払利息の資産計上額</a></li>
+  <li><a href="#費用の資産計上に伴う影響" id="toc-費用の資産計上に伴う影響" class="nav-link" data-scroll-target="#費用の資産計上に伴う影響"><span class="header-section-number">3</span> 費用の資産計上に伴う影響</a></li>
   </ul>
 </nav>
     </div>
@@ -225,16 +219,12 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>取得原価に含めるかは、支出が資産を使用可能な状態にするために必要であるかを基準に考える。通常の維持修繕と、能力の増強や耐用年数の延長をもたらす支出も区別する。</p>
-</section>
-<section id="支払利息の資産計上条件" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="支払利息の資産計上条件"><span class="header-section-number">2</span> 支払利息の資産計上条件</h2>
+<p>取得原価に含めるかは、支出が資産を使用可能な状態にするために必要であるかを基準に考える。 ## 支払利息の資産計上条件</p>
 <p>一定の期間を要する自社使用資産の建設や、販売・賃貸を目的とした特別仕様の資産の製造では、適格な借入コストを取得原価に含める。U.S.GAAPとIFRSの双方に利息資産計上の規定があるが、対象資産や算定方法の細部は異なる。</p>
-<p>建設期間中の利息を資産計上する理由は、資産を使用可能な状態にするために必要な資金調達コストも取得コストの一部と捉えるためである。完成後の通常の支払利息は原則として費用となる。</p>
+<p>建設期間中の利息を資産計上する理由は、資産を使用可能な状態にするために必要な資金調達コストも取得コストの一部と捉えるためであり、完成後の通常の支払利息は原則として費用となる。</p>
 </section>
-<section id="支払利息の資産計上額" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="支払利息の資産計上額"><span class="header-section-number">3</span> 支払利息の資産計上額</h2>
-<p>教科書の計算手順（p.225）は、主としてU.S.GAAPの回避可能利息の計算を理解するための枠組みとして整理する。</p>
+<section id="支払利息の資産計上額" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="支払利息の資産計上額"><span class="header-section-number">2</span> 支払利息の資産計上額</h2>
 <ol type="1">
 <li>平均累積支出額（Average accumulated expenditures）を算出。</li>
 <li>紐付き借入（Special borrowings）を特定。</li>
@@ -243,18 +233,17 @@ window.Quarto = {
 <li>その他借入について加重平均利率を適用。</li>
 <li>合計額を実際に発生した利息と比較し、上限を適用。</li>
 </ol>
-<section id="補足計算例" class="level3" data-number="3.1">
-<h3 data-number="3.1" class="anchored" data-anchor-id="補足計算例"><span class="header-section-number">3.1</span> 補足計算例</h3>
+<section id="補足計算例" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="補足計算例"><span class="header-section-number">2.1</span> 補足計算例</h3>
 <p>建設期間1年、1月初に400、7月初に600を支出。紐付き借入500（年利6%）、その他借入1,000（年利8%）が通年存在すると仮定する。</p>
 <p><span class="math display">\[平均累積支出額=400\times1+600\times\frac{6}{12}=700\]</span></p>
-<p><span class="math display">\[回避可能利息=500\times6\%+200\times8\%=46\]</span></p>
+<p><span class="math display">\[資産計上金利=500\times6\%+200\times8\%=46\]</span></p>
 <p>実際の利息は110（30＋80）であるため、資産計上額は46、費用処理額は64。</p>
-<p>IFRSのIAS 23では特定目的借入の実際の借入コストから一時運用収益を控除する方法などがあり、上記の計算を機械的に適用しない。</p>
 </section>
 </section>
-<section id="費用の資産計上に伴う影響図表3-27" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="費用の資産計上に伴う影響図表3-27"><span class="header-section-number">4</span> 費用の資産計上に伴う影響（図表3-27）</h2>
-<p>100の支出を直ちに費用処理する場合と、固定資産に計上して5年定額償却する場合を比較する。残存価額ゼロ、期首取得、税金なしと仮定する。</p>
+<section id="費用の資産計上に伴う影響" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="費用の資産計上に伴う影響"><span class="header-section-number">3</span> 費用の資産計上に伴う影響</h2>
+<p>100の支出を直ちに費用処理する場合と、固定資産に計上して5年定額償却する場合を比較する。残存価額ゼロと仮定する。</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -302,28 +291,8 @@ window.Quarto = {
 </tbody>
 </table>
 <p>上表のCF分類は通常の固定資産取得支出を想定したもの。資産計上した利息そのもののCF分類は別途適用基準を確認する。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
- A["支出100"] --&gt; B["費用処理"] --&gt; C["初年度に費用100"]
- A --&gt; D["資産計上"] --&gt; E["毎年減価償却20 × 5年"]
- classDef blue fill:#dce8f5,stroke:#89a9cc,color:#294c75
- classDef amber fill:#f3e3cc,stroke:#c4a16e,color:#694c28
- classDef green fill:#dcece3,stroke:#88b29c,color:#285c46
- class A blue
- class B,C amber
- class D,E green
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<section id="財務比率への影響" class="level3" data-number="4.1">
-<h3 data-number="4.1" class="anchored" data-anchor-id="財務比率への影響"><span class="header-section-number">4.1</span> 財務比率への影響</h3>
+<section id="財務比率への影響" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="財務比率への影響"><span class="header-section-number">3.1</span> 財務比率への影響</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -356,43 +325,9 @@ window.Quarto = {
 </table>
 <p>後年度には減価償却費が発生するため、費用処理した場合より当期利益は低くなる（他の条件一定）。資産・資本の残高差は償却とともに縮小する。</p>
 <p>利息を資産計上するとPL上の支払金利が小さくなるため、Interest coverageが実際の利払い能力より良好に見えることがある。現金利払額や資産計上利息も確認する。</p>
-</section>
-</section>
-<section id="理解度チェック" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">5</span> 理解度チェック</h2>
-<ol type="1">
-<li>取得した機械の据付費用は通常、費用処理か資産計上か。</li>
-<li>同一支出を資産計上した会社の初年度の総資産回転率は、費用処理した会社よりどうなるか。</li>
-<li>資産計上により現金支出自体は減るか。</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">ヒント</span>解答
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="1">
-<li>資産計上。</li>
-<li>売上が同じなら低くなる。</li>
-<li>減らない。税効果を除けば支出額は同じ。</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="参考資料" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">6</span> 参考資料</h2>
-<ul>
-<li>勉強会参考資料 3-9（pp.224–228）、図表3-27。</li>
-</ul>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

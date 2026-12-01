@@ -28,18 +28,18 @@
     "text": "3 U.S.GAAP（Lower of cost or market）\n\n\n\n評価方法\n比較対象\n評価減後の戻し入れ\n\n\n\n\nIFRS（FIFO、加重平均法）\nNRV\n可能（上限は以前の評価減）\n\n\nU.S.GAAP（FIFO、加重平均法）\nNRV\n原則不可\n\n\nU.S.GAAP（LIFO、Retail inventory method）\nMarket\n原則不可\n\n\n\nU.S.GAAPのLIFO等ではMarketを単純に再調達価格とせず、上限と下限を設定する。"
   },
   {
-    "objectID": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定図表3-25",
-    "href": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定図表3-25",
+    "objectID": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定",
+    "href": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定",
     "title": "3-8 在庫の評価方法 ― その2（低価法）",
-    "section": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定（図表3-25）",
-    "text": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定（図表3-25）\n\n上限：NRV\n再調達価格（Current replacement cost）\n下限：NRV − Normal profit margin（通常の利益額）\n\n\\[Market=\\operatorname{median}(NRV,Replacement\\ cost,NRV-Normal\\ profit)\\]\n\\[在庫評価額=\\min(Cost,Market)\\]\n\n\n\n\n\nflowchart LR\n A[\"再調達価格\"] --&gt; B{\"NRVを超える？\"}\n B -- Yes --&gt; C[\"上限：NRV\"]\n B -- No --&gt; D{\"NRV−通常利益を下回る？\"}\n D -- Yes --&gt; E[\"下限：NRV−通常利益\"]\n D -- No --&gt; F[\"再調達価格\"]\n C --&gt; G[\"取得原価と比較し低い方\"]\n E --&gt; G\n F --&gt; G\n classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568\n classDef green fill:#dceee5,stroke:#83b39d,color:#285d46\n class A,B,D blue\n class C,E,F,G green\n\n\n\n\n\n\n上限は回収見込額を超える評価を防ぎ、下限は再調達価格の一時的な低下によって過大な評価減を行い、将来の利益を過度に押し上げることを抑える。"
+    "section": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定",
+    "text": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定\n\n上限：NRV\n再調達価格（Current replacement cost）\n下限：NRV − Normal profit margin（通常の利益額）\n\n上限は販売によって実際に回収できる金額を示しており、過剰な資産計上を防止。一方、下限は、在庫の過度な評価切り下げによって翌期の過大な利益計上を防止している。\n\\[Market=\\operatorname{median}(NRV,Replacement\\ cost,NRV-Normal\\ profit)\\]\n\\[在庫評価額=\\min(Cost,Market)\\]\n\n\n\n\n\nflowchart LR\n A[\"再調達価格\"] --&gt; B{\"NRVを超える？\"}\n B -- Yes --&gt; C[\"上限：NRV\"]\n B -- No --&gt; D{\"NRV−通常利益を下回る？\"}\n D -- Yes --&gt; E[\"下限：NRV−通常利益\"]\n D -- No --&gt; F[\"再調達価格\"]\n C --&gt; G[\"取得原価と比較し低い方\"]\n E --&gt; G\n F --&gt; G\n classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568\n classDef green fill:#dceee5,stroke:#83b39d,color:#285d46\n class A,B,D blue\n class C,E,F,G green"
   },
   {
-    "objectID": "inventory-lower-of-cost-3-8.html#計算例p.223図表3-26",
-    "href": "inventory-lower-of-cost-3-8.html#計算例p.223図表3-26",
+    "objectID": "inventory-lower-of-cost-3-8.html#計算例",
+    "href": "inventory-lower-of-cost-3-8.html#計算例",
     "title": "3-8 在庫の評価方法 ― その2（低価法）",
-    "section": "5 計算例（p.223、図表3-26）",
-    "text": "5 計算例（p.223、図表3-26）\n\n\n\n項目\n金額\n\n\n\n\nHistorical cost\n$210\n\n\nEstimated selling price\n$225\n\n\nEstimated selling cost\n$22\n\n\nNRV\n$203\n\n\nReplacement cost\n$197\n\n\nNormal profit margin（利益額）\n$12\n\n\n\nIFRSでは \\(\\min(210,203)=203\\) となり、評価損は $7。翌期NRVが $213 に回復すると帳簿価額は $210、戻し入れは $7 となる。\n補足として同じ数値をU.S.GAAPのLIFOに当てはめると、下限は \\(203-12=191\\)。再調達価格197は上下限内なのでMarketは197、評価損は13となる。翌期の戻し入れは原則として認められない。\n\n\n\n時点\nIFRS\nU.S.GAAP（FIFO）\nU.S.GAAP（LIFO、補足計算）\n\n\n\n\n取得時\n210\n210\n210\n\n\n評価減後\n203\n203\n197\n\n\n翌期NRV回復後\n210\n203\n197\n\n\n\n同じ在庫を継続保有し、追加の評価減がない場合。"
+    "section": "5 計算例",
+    "text": "5 計算例\n\n\n\n項目\n金額\n\n\n\n\nHistorical cost\n$210\n\n\nEstimated selling price\n$225\n\n\nEstimated selling cost\n$22\n\n\nNRV\n$203\n\n\nReplacement cost\n$197\n\n\nNormal profit margin（利益額）\n$12\n\n\n\nIFRSでは \\(\\min(210,203)=203\\) となり、評価損は $7。翌期NRVが $213 に回復すると帳簿価額は $210、戻し入れは $7 となる。\n補足として同じ数値をU.S.GAAPのLIFOに当てはめると、下限は \\(203-12=191\\)。再調達価格197は上下限内なのでMarketは197、評価損は13となる。翌期の戻し入れは原則として認められない。\n\n\n\n時点\nIFRS\nU.S.GAAP（FIFO）\nU.S.GAAP（LIFO、補足計算）\n\n\n\n\n取得時\n210\n210\n210\n\n\n評価減後\n203\n203\n197\n\n\n翌期NRV回復後\n210\n203\n197\n\n\n\n同じ在庫を継続保有し、追加の評価減がない場合。"
   },
   {
     "objectID": "inventory-lower-of-cost-3-8.html#財務分析への応用",
@@ -49,130 +49,53 @@
     "text": "6 財務分析への応用\n評価減は当期利益と資産を減少させるが、それ自体は非現金費用である。翌期に在庫を販売すると低い帳簿価額が原価になるため、利益率が改善して見える場合がある。IFRSでは戻し入れ自体も利益改善要因になる。市況関連企業では数量、販売価格、評価損・戻し入れを分けて分析する。"
   },
   {
-    "objectID": "inventory-lower-of-cost-3-8.html#理解度チェック",
-    "href": "inventory-lower-of-cost-3-8.html#理解度チェック",
-    "title": "3-8 在庫の評価方法 ― その2（低価法）",
-    "section": "7 理解度チェック",
-    "text": "7 理解度チェック\n\nCost 100、NRV 80の場合のIFRS評価額は？\n翌期NRVが110になったときのIFRSの戻し入れ額は？\nLIFOでNRV 90、通常利益20、再調達価格60、取得原価100の場合のMarketは？\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\n80。\n20（取得原価100が上限）。\n70（下限）。評価損は30。"
-  },
-  {
-    "objectID": "inventory-lower-of-cost-3-8.html#参考資料",
-    "href": "inventory-lower-of-cost-3-8.html#参考資料",
-    "title": "3-8 在庫の評価方法 ― その2（低価法）",
-    "section": "8 参考資料",
-    "text": "8 参考資料\n\n勉強会参考資料 3-8（pp.220–224）、図表3-24～3-26。"
-  },
-  {
-    "objectID": "intangible-assets-3-12.html",
-    "href": "intangible-assets-3-12.html",
-    "title": "3-12 無形資産",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "財務分析 勉強会",
     "section": "",
-    "text": "添付資料の3-12はp.235の冒頭までである。以下の第1節は確認できる内容を基礎とし、第2節以降は無形資産の一般的な会計処理に関する補足解説である。後続ページの構成や例題を再現したものではない。"
+    "text": "3-1 財務諸表 ― 財務分析の出発点\n3-4 キャッシュフロー ― 利益と現金収支の関係\n3-5 フリー・キャッシュフロー ― FCFFとFCFE\n3-6 1株当り利益 ― Basic EPSとDiluted EPS\n3-7 在庫の評価方法 ― その1（FIFOとLIFO）\n3-8 在庫の評価方法 ― その2（低価法）\n3-9 固定資産 ― その1（費用の資産計上）\n3-10 固定資産 ― その2（減価償却）\n3-11 固定資産 ― その3（減損と再評価）\n3-12 無形資産"
   },
   {
-    "objectID": "intangible-assets-3-12.html#無形資産intangible-assets",
-    "href": "intangible-assets-3-12.html#無形資産intangible-assets",
-    "title": "3-12 無形資産",
-    "section": "1 無形資産（Intangible assets）",
-    "text": "1 無形資産（Intangible assets）\n無形資産とは、物質的実体のない識別可能な非貨幣性資産をいう。重要なのは、物理的な形がないことだけではなく、企業が経済的便益を支配していることと、資産として識別可能であることである。\n\n支配の存在：将来の経済的便益を獲得し、他者による利用を制限する能力。\n識別可能性：分離して売却・交換等が可能であるか、契約その他の法的権利から生じていること。\n\n\n\n\n\n\n\n\n項目\n考え方\n\n\n\n\n特許権\n法的権利があり、識別可能\n\n\nソフトウェア\n利用権・支配と認識要件を確認\n\n\n顧客関係\n買収等で識別可能性を満たす場合がある\n\n\n従業員の能力\n通常は十分な支配がなく、資産認識できない\n\n\nのれん（Goodwill）\n個別に識別できない便益の残余であり、識別可能な無形資産と区別"
-  },
-  {
-    "objectID": "intangible-assets-3-12.html#補足取得した無形資産と内部創出無形資産",
-    "href": "intangible-assets-3-12.html#補足取得した無形資産と内部創出無形資産",
-    "title": "3-12 無形資産",
-    "section": "2 補足：取得した無形資産と内部創出無形資産",
-    "text": "2 補足：取得した無形資産と内部創出無形資産\n外部から取得した無形資産は取得原価で認識するのが基本である。企業結合で取得した識別可能な無形資産は原則として取得日の公正価値で認識する。\n一方、自社の広告・研究・ブランド構築などの支出は、将来の便益が期待できても識別可能性や認識要件を満たさない場合がある。内部創出ブランドや内部創出のれんは通常資産計上しない。\n\n\n\n\n\n\n\n\n項目\nIFRS\nU.S.GAAP\n\n\n\n\n研究費\n費用処理\n原則費用処理\n\n\n開発費\nIAS 38の要件を満たせば資産計上\n原則費用処理（ソフトウェア等に例外）\n\n\n個別取得した識別可能な無形資産\n原則資産計上\n原則資産計上"
-  },
-  {
-    "objectID": "intangible-assets-3-12.html#補足耐用年数と償却",
-    "href": "intangible-assets-3-12.html#補足耐用年数と償却",
-    "title": "3-12 無形資産",
-    "section": "3 補足：耐用年数と償却",
-    "text": "3 補足：耐用年数と償却\n\n\n\n\n\nflowchart LR\n A[\"認識された無形資産\"] --&gt; B[\"耐用年数が有限\"] --&gt; C[\"規則的に償却&lt;br/&gt;減損の兆候があればテスト\"]\n A --&gt; D[\"耐用年数が確定できない\"] --&gt; E[\"償却しない&lt;br/&gt;少なくとも毎年減損テスト\"]\n classDef blue fill:#dce8f5,stroke:#89a9cc,color:#294c75\n classDef amber fill:#f3e3cc,stroke:#c4a16e,color:#694c28\n classDef green fill:#dcece3,stroke:#88b29c,color:#285c46\n class A blue\n class B,C amber\n class D,E green\n\n\n\n\n\n\n耐用年数が確定できない（Indefinite useful life）とは、永遠に価値があるという意味ではなく、経済的便益をもたらす期間に予見可能な限界がないという判断である。\n例えば特許を100で購入し、経済的耐用年数5年、残存価額ゼロ、定額償却とすると、年間償却費（Amortization）は20となる。"
-  },
-  {
-    "objectID": "intangible-assets-3-12.html#補足企業結合とのれん",
-    "href": "intangible-assets-3-12.html#補足企業結合とのれん",
-    "title": "3-12 無形資産",
-    "section": "4 補足：企業結合とのれん",
-    "text": "4 補足：企業結合とのれん\n単純化して、企業を500で100%取得し、識別可能な資産の公正価値450、負債の公正価値100とする。\n\\[Goodwill=500-(450-100)=150\\]\n買収価格には、個別に識別できないシナジーや組織能力などへの対価が含まれる場合がある。識別可能な無形資産と残余ののれんを分けることで、買収後の償却費や減損の分析が可能になる。\nIFRSおよび米国公開企業の一般的なU.S.GAAPでは、のれんは規則的に償却せず、定期的な減損テストを行う。減損単位・測定方法は両基準で異なる。非公開企業等には別の選択肢がある。"
-  },
-  {
-    "objectID": "intangible-assets-3-12.html#財務分析への応用",
-    "href": "intangible-assets-3-12.html#財務分析への応用",
-    "title": "3-12 無形資産",
-    "section": "5 財務分析への応用",
-    "text": "5 財務分析への応用\n買収を繰り返す企業では、買収由来の無形資産償却費が大きくなることがある。調整後EBITDAでは償却費が除外される一方、買収に実際の現金を要していることを忘れてはならない。また、開発費資産計上の程度によってEBITDAやCFOの比較可能性が低下することがある。"
-  },
-  {
-    "objectID": "intangible-assets-3-12.html#理解度チェック",
-    "href": "intangible-assets-3-12.html#理解度チェック",
-    "title": "3-12 無形資産",
-    "section": "6 理解度チェック",
-    "text": "6 理解度チェック\n\n物理的実体がないものはすべて無形資産として認識できるか。\n有限の耐用年数を持つ無形資産は通常、償却するか。\n内部創出のれんを通常、資産計上できるか。\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\nできない。識別可能性、支配、認識要件等を確認する。\n償却する。\nできない。"
-  },
-  {
-    "objectID": "intangible-assets-3-12.html#参考資料",
-    "href": "intangible-assets-3-12.html#参考資料",
-    "title": "3-12 無形資産",
-    "section": "7 参考資料",
-    "text": "7 参考資料\n\n勉強会参考資料 3-12（p.235、冒頭のみ）。\n第2節以降は一般的な会計知識による補足（IAS 38、IFRS 3、IAS 36、ASC 350等）。"
+    "objectID": "index.html#第3章-会計財務分析",
+    "href": "index.html#第3章-会計財務分析",
+    "title": "財務分析 勉強会",
+    "section": "",
+    "text": "3-1 財務諸表 ― 財務分析の出発点\n3-4 キャッシュフロー ― 利益と現金収支の関係\n3-5 フリー・キャッシュフロー ― FCFFとFCFE\n3-6 1株当り利益 ― Basic EPSとDiluted EPS\n3-7 在庫の評価方法 ― その1（FIFOとLIFO）\n3-8 在庫の評価方法 ― その2（低価法）\n3-9 固定資産 ― その1（費用の資産計上）\n3-10 固定資産 ― その2（減価償却）\n3-11 固定資産 ― その3（減損と再評価）\n3-12 無形資産"
   },
   {
     "objectID": "free-cash-flow-3-5.html",
     "href": "free-cash-flow-3-5.html",
     "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
     "section": "",
-    "text": "フリー・キャッシュフロー（Free Cash Flow）とは、事業活動で獲得した現金から、事業の維持・成長に必要な投資を控除した後のキャッシュフローである。誰に帰属するキャッシュフローを求めるかによって、FCFFとFCFEを区別する。\n参考資料3-5（pp.203–210）に沿って、計算式の背景と企業価値評価との関係を整理する。"
-  },
-  {
-    "objectID": "free-cash-flow-3-5.html#free-cash-flow-to-the-firmfcff",
-    "href": "free-cash-flow-3-5.html#free-cash-flow-to-the-firmfcff",
-    "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
-    "section": "1 Free Cash Flow to the Firm（FCFF）",
-    "text": "1 Free Cash Flow to the Firm（FCFF）\nFCFFは、Debt投資家（債権者）とEquity投資家（株主）の双方に帰属するキャッシュフローである。資金調達方法の影響を取り除き、事業そのものがどれだけ現金を生み出すかを捉える。\n\\[\n\\begin{aligned}\nFCFF &= NI+NCC+[Int\\times(1-t)]-FCInv-WCInv\\\\\n&= CFO+[Int\\times(1-t)]-FCInv\n\\end{aligned}\n\\]\n\n\n\n記号\n内容\n\n\n\n\nNI\n当期利益（Net Income）\n\n\nNCC\n非現金費用（DepreciationとAmortization等）\n\n\nInt\n支払金利（Interest）\n\n\n\\(t\\)\n税率（Tax rate）\n\n\nFC Inv\nネット固定資産投資（ネット設備投資）\n\n\nWC Inv\n運転資金投資（運転資金増加額）\n\n\nCFO\n営業キャッシュフロー（Cash Flow from Operations）\n\n\n\n上式は、支払金利がCFOに含まれていることを前提とする。また、NIから計算する場合、固定資産売却損益等の非営業項目も適切に調整する必要がある。\n\n1.1 なぜCFOからFC Invを差し引くのか\nCFOは営業活動で獲得した現金を示すが、その全額を投資家へ還元できるわけではない。例えば、製造業では老朽化した設備の更新や生産能力の拡大に資金を投じる必要がある。\n\n\n\n項目\n金額\n\n\n\n\n営業キャッシュフロー\n100\n\n\n固定資産購入\n▲40\n\n\n固定資産売却による現金収入\n10\n\n\nネット固定資産投資（FC Inv）\n30\n\n\nCFO − FC Inv\n70\n\n\n\nこの70には、既にCFOから控除された支払金利の影響が残っている。したがって、債権者と株主の双方に帰属するFCFFを求めるには、次の金利調整が必要になる。\nなお、FC Invは通常の設備投資の純額を指し、企業買収や金融資産の取得等を含むCFI全体と必ずしも一致しない。\n\n\n1.2 なぜ支払金利に（1 − tax rate）を掛けるのか\n支払金利は債権者への資金の分配であるため、Debt投資家とEquity投資家の双方に帰属するキャッシュフローを求める際には、その影響を取り除く必要がある。\nただし、支払金利には節税効果（Tax shield）がある。支払金利が税務上全額損金算入されると仮定し、EBITが100、支払金利が20、税率が30%の企業を考える。\n\n\n\n項目\n借入あり\n無借金\n\n\n\n\nEBIT\n100\n100\n\n\n支払金利\n▲20\n0\n\n\nEBT（税引前利益）\n80\n100\n\n\n税金\n▲24\n▲30\n\n\nNI（当期利益）\n56\n70\n\n\n\n借入によって税金が6減少する。借入の影響を取り除くためには、金利20を加算するだけでなく、この節税効果6も取り除かなければならない。\n\\[\nNI+Int(1-t)=56+20\\times(1-0.3)=70\n\\]\n\\[\nEBIT(1-t)=100\\times(1-0.3)=70\n\\]\nしたがって、税引後支払金利を加算することで、資本構成に依存しない税引後営業利益（NOPAT：Net Operating Profit After Tax）に戻すことができる。これは図表3-14の考え方に対応する。\n\n\n\n\n\nflowchart LR\n    A[当期利益 56] --&gt; B[金利を加算 +20] --&gt; C[節税効果を除去 ▲6] --&gt; D[EBIT × 税引後係数 = 70]\n    classDef profit fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef result fill:#dcefe5,stroke:#78a991,color:#254e40\n    class A profit\n    class B,C adj\n    class D result\n\n\n\n\n\n\nこの関係を利用すると、営業利益から直接FCFFを求めることもできる。\n\\[\nFCFF=EBIT(1-t)+NCC-FCInv-WCInv\n\\]\nここではEBITに非営業損益が含まれず、税金や非現金項目等が整合的に調整されていると仮定している。実際には欠損金や金利の損金算入制限により、節税効果が単純な税率計算と一致しない場合もある。"
+    "text": "フリー・キャッシュフロー（Free Cash Flow）とは、事業活動で獲得した現金から、事業の維持・成長に必要な投資を控除した後のキャッシュフローのこと。誰に帰属するキャッシュフローを求めるかによって、FCFFとFCFEを区別する。"
   },
   {
     "objectID": "free-cash-flow-3-5.html#ディスカウントキャッシュフローによる価値評価",
     "href": "free-cash-flow-3-5.html#ディスカウントキャッシュフローによる価値評価",
     "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
-    "section": "2 ディスカウント・キャッシュフローによる価値評価",
-    "text": "2 ディスカウント・キャッシュフローによる価値評価\nDCF（Discounted Cash Flow）では、将来獲得すると予想されるキャッシュフローを、リスクや時間価値に対応する割引率で現在価値に換算する。\n\\[\nV=\\sum_{t=1}^{\\infty}\\frac{CF_t}{(1+\\text{discount rate})^t}\n\\]\n例えば、1年後の110を割引率10%で割り引くと、現在価値は100となる。将来の現金と現在の現金を同じ価値として扱わないのがDCFの基本である。\n\n2.1 FCFFとWACC\nFCFFはDebt投資家とEquity投資家の双方に帰属するため、割引率には両者の要求収益率を加重平均したWACC（Weighted Average Cost of Capital：加重平均資本コスト）を用いる。\n\\[\nV_A=\\sum_{t=1}^{\\infty}\\frac{FCFF_t}{(1+WACC)^t}\n\\]\n\\[\nWACC=W_dr_d(1-t)+W_er_e\n\\]\n\n\n\n記号\n内容\n\n\n\n\n\\(W_d\\)\n負債の構成比率\n\n\n\\(W_e\\)\n株主資本の構成比率\n\n\n\\(r_d\\)\n負債コスト（Debt投資家の要求収益率）\n\n\n\\(r_e\\)\n株主資本コスト（Equity投資家の要求収益率）\n\n\n\n\\(W_d+W_e=1\\)。通常、構成比率は時価ベースの資本構成を用いる。\n例えば、負債比率40%、株主資本比率60%、負債コスト5%、株主資本コスト10%、税率30%の場合、WACCは7.4%となる。\n\\[\nWACC=0.4\\times0.05\\times(1-0.3)+0.6\\times0.10=7.4\\%\n\\]\nFCFFでは金利の節税効果を除いたキャッシュフローを用い、WACCでは税引後負債コストを用いることで節税効果を評価に反映する。この二つを整合させることが重要である。\n\n\n2.2 定率成長モデル\nFCFFが成長率 \\(g\\) で永久に成長し、WACCが一定と仮定すると、事業価値は次式となる。\n\\[\nV_A=\\frac{FCFF_1}{WACC-g}\n\\]\n翌期FCFFが100、WACCが8%、成長率が2%の場合、事業価値は約1,667となる。\\(FCFF_1\\) は翌期のFCFFであり、当期FCFFではない。また、モデルが成立するには \\(WACC&gt;g\\) が必要となる。\n\n\n\n翌期FCFF 100\n成長率 1%\n成長率 2%\n成長率 3%\n\n\n\n\nWACC 7%\n1,667\n2,000\n2,500\n\n\nWACC 8%\n1,429\n1,667\n2,000\n\n\nWACC 9%\n1,250\n1,429\n1,667\n\n\n\n割引率と成長率のわずかな変化でも評価額は大きく変わる。実務では明示的な予測期間を設け、その後の価値（Terminal Value）を推定することが多い。\nFCFFから求めた事業価値（Enterprise Value）に余剰現金等の非事業用資産を加え、債務の時価等を控除することで株主価値を求める。単純化すれば、EVからネット有利子負債を控除する考え方である。"
+    "section": "1.1 ディスカウント・キャッシュフローによる価値評価",
+    "text": "1.1 ディスカウント・キャッシュフローによる価値評価\nDCF（Discounted Cash Flow）では、将来獲得すると予想されるキャッシュフローを、リスクや時間価値に対応する割引率で現在価値に換算する。\n\\[\nV=\\sum_{t=1}^{\\infty}\\frac{CF_t}{(1+\\text{discount rate})^t}\n\\]\n\n1.1.1 FCFFとWACC\nFCFFはDebt投資家とEquity投資家の双方に帰属するため、割引率には両者の要求収益率を加重平均したWACC（Weighted Average Cost of Capital：加重平均資本コスト）を用いる。\n\\[\nV_A=\\sum_{t=1}^{\\infty}\\frac{FCFF_t}{(1+WACC)^t}\n\\]\n\\[\nWACC=W_dr_d(1-t)+W_er_e\n\\]\n\n\n\n記号\n内容\n\n\n\n\n\\(W_d\\)\n負債の構成比率\n\n\n\\(W_e\\)\n株主資本の構成比率\n\n\n\\(r_d\\)\n負債コスト（Debt投資家の要求収益率）\n\n\n\\(r_e\\)\n株主資本コスト（Equity投資家の要求収益率）\n\n\n\n\\(W_d+W_e=1\\)。\n通常、構成比率は時価ベースの資本構成を用いる。\n例えば、負債比率40%、株主資本比率60%、負債コスト5%、株主資本コスト10%、税率30%の場合、WACCは7.4%となる。\n\\[\nWACC=0.4\\times0.05\\times(1-0.3)+0.6\\times0.10=7.4\\%\n\\]\n\n\n1.1.2 定率成長モデル\nFCFFが成長率 \\(g\\) で永久に成長し、WACCが一定と仮定すると、事業価値は次式となる。\n\\[\nV_A=\\frac{FCFF_1}{WACC-g}\n\\]\n翌期FCFFが100、WACCが8%、成長率が2%の場合、事業価値は約1,667となる。\\(FCFF_1\\) は翌期のFCFFであり、当期FCFFではない。また、モデルが成立するには \\(WACC&gt;g\\) が必要となる。\n\n\n\n翌期FCFF 100\n成長率 1%\n成長率 2%\n成長率 3%\n\n\n\n\nWACC 7%\n1,667\n2,000\n2,500\n\n\nWACC 8%\n1,429\n1,667\n2,000\n\n\nWACC 9%\n1,250\n1,429\n1,667\n\n\n\n割引率と成長率のわずかな変化でも評価額は大きく変わる。実務では明示的な予測期間を設け、その後の価値（Terminal Value）を推定することが多い。\nFCFFから求めた事業価値（Enterprise Value）に余剰現金等の非事業用資産を加え、債務の時価等を控除することで株主価値を求める。単純化すれば、EVからネット有利子負債を控除する考え方である。"
   },
   {
     "objectID": "free-cash-flow-3-5.html#free-cash-flow-to-equityfcfe",
     "href": "free-cash-flow-3-5.html#free-cash-flow-to-equityfcfe",
     "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
-    "section": "3 Free Cash Flow to Equity（FCFE）",
-    "text": "3 Free Cash Flow to Equity（FCFE）\nFCFEは、Debt投資家への金利支払い・元本返済と新規借入を考慮した後、Equity投資家に帰属するキャッシュフローである。\n\\[\n\\begin{aligned}\nFCFE &= FCFF-Int(1-t)-\\text{Debt Repayment}+\\text{New Borrowing}\\\\\n&= CFO-FCInv+\\text{Net Borrowing}\n\\end{aligned}\n\\]\n\\[\n\\text{Net Borrowing}=\\text{新規借入}-\\text{借入返済}\n\\]\n\n\n\n\n\nflowchart LR\n    A[税引後営業利益] --&gt; B[非現金費用・運転資金・固定資産投資を調整] --&gt; C[FCFF：債権者と株主]\n    C --&gt; D[税引後金利を控除] --&gt; E[ネット借入を加算] --&gt; F[FCFE：株主]\n    classDef op fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef firm fill:#dcefe5,stroke:#78a991,color:#254e40\n    classDef eq fill:#e9e0f2,stroke:#a58bbd,color:#513d69\n    class A,B op\n    class D,E adj\n    class C firm\n    class F eq\n\n\n\n\n\n\n\n3.1 なぜ新規借入を加算するのか\nFCFEでは、株主に帰属する現金の余力を計算するため、借入による資金流入も考慮する。例えば、設備投資後の現金が50で、新規借入30、元本返済10の場合、FCFEは70となる。\n一方、借入の増加は本業のキャッシュフロー創出力が改善したことを意味しない。将来の利払い・返済負担も増加するため、FCFEの増加をそのまま信用力の改善と判断することはできない。\nFCFEは実際の配当金ではなく、株主に分配可能なキャッシュフローの概念である。実際に分配できる額は、契約上の制限、必要な手元流動性等にも左右される。\n\n\n3.2 FCFEによる株主価値評価\nFCFEは株主に帰属するため、株主資本コスト \\(r_e\\) で割り引く。\n\\[\nV_E=\\sum_{t=1}^{\\infty}\\frac{FCFE_t}{(1+r_e)^t}\n\\]\n定率成長を仮定した場合は次のとおり。\n\\[\nV_E=\\frac{FCFE_1}{r_e-g}\n\\]\n参考資料p.206の定率成長式の左辺は \\(V_A\\) と記載されているが、ここでは直前の説明に合わせ、株主価値を示す \\(V_E\\) と表記する。\n\n\n\n比較項目\nFCFF\nFCFE\n\n\n\n\n帰属先\nDebt投資家＋Equity投資家\nEquity投資家\n\n\n支払金利\n税引後金利の影響を除く\n考慮する\n\n\nネット借入\n考慮しない\n考慮する\n\n\n割引率\nWACC\n株主資本コスト\n\n\n評価対象\n事業価値\n株主価値"
+    "section": "1.2 Free Cash Flow to Equity（FCFE）",
+    "text": "1.2 Free Cash Flow to Equity（FCFE）\nFCFEは、Debt投資家への金利支払い・元本返済と新規借入を考慮した後、Equity投資家に帰属するキャッシュフローである。\n\\[\n\\begin{aligned}\nFCFE &= FCFF-Int(1-t)-\\text{Debt Repayment}+\\text{New Borrowing}\\\\\n&= CFO-FCInv+\\text{Net Borrowing}\n\\end{aligned}\n\\]\n\\[\n\\text{Net Borrowing}=\\text{新規借入}-\\text{借入返済}\n\\]\n\n\n\n\n\nflowchart LR\n    A[税引後営業利益] --&gt; B[非現金費用・運転資金・固定資産投資を調整] --&gt; C[FCFF：債権者と株主]\n    C --&gt; D[税引後金利を控除] --&gt; E[ネット借入を加算] --&gt; F[FCFE：株主]\n    classDef op fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef firm fill:#dcefe5,stroke:#78a991,color:#254e40\n    classDef eq fill:#e9e0f2,stroke:#a58bbd,color:#513d69\n    class A,B op\n    class D,E adj\n    class C firm\n    class F eq\n\n\n\n\n\n\n\n1.2.1 なぜ新規借入を加算するのか\nFCFEでは、株主に帰属する現金の余力を計算するため、借入による資金流入も考慮する。例えば、設備投資後の現金が50で、新規借入30、元本返済10の場合、FCFEは70となる。\n一方、借入の増加は本業のキャッシュフロー創出力が改善したことを意味しない。将来の利払い・返済負担も増加するため、FCFEの増加をそのまま信用力の改善と判断することはできない。\nFCFEは実際の配当金ではなく、株主に分配可能なキャッシュフローの概念である。実際に分配できる額は、契約上の制限、必要な手元流動性等にも左右される。\n\n\n1.2.2 FCFEによる株主価値評価\nFCFEは株主に帰属するため、株主資本コスト \\(r_e\\) で割り引く。\n\\[\nV_E=\\sum_{t=1}^{\\infty}\\frac{FCFE_t}{(1+r_e)^t}\n\\]\n定率成長を仮定した場合は次のとおり。\n\\[\nV_E=\\frac{FCFE_1}{r_e-g}\n\\]\n参考資料p.206の定率成長式の左辺は \\(V_A\\) と記載されているが、ここでは直前の説明に合わせ、株主価値を示す \\(V_E\\) と表記する。\n\n\n\n比較項目\nFCFF\nFCFE\n\n\n\n\n帰属先\nDebt投資家＋Equity投資家\nEquity投資家\n\n\n支払金利\n税引後金利の影響を除く\n考慮する\n\n\nネット借入\n考慮しない\n考慮する\n\n\n割引率\nWACC\n株主資本コスト\n\n\n評価対象\n事業価値\n株主価値"
   },
   {
     "objectID": "free-cash-flow-3-5.html#例題財務諸表からfcfffcfeを計算する",
     "href": "free-cash-flow-3-5.html#例題財務諸表からfcfffcfeを計算する",
     "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
-    "section": "4 例題：財務諸表からFCFF・FCFEを計算する",
-    "text": "4 例題：財務諸表からFCFF・FCFEを計算する\n参考資料pp.207–210の例題。税率40%。金額単位はドル。\n\n4.1 Step 1. CFO（営業キャッシュフロー）\n\n\n\n項目\n金額\n\n\n\n\nNet income（純益）\n74,000\n\n\nGain from sale of land（土地売却益）\n▲20,000\n\n\nDepreciation（減価償却）\n14,000\n\n\n小計\n68,000\n\n\n売掛金増\n▲2,000\n\n\n在庫減\n4,000\n\n\n買掛金増\n8,000\n\n\n未払賃金減\n▲7,000\n\n\n未払金利増\n1,000\n\n\n未払税金増\n2,000\n\n\n繰延税金増\n10,000\n\n\nCFO\n84,000\n\n\n\n土地売却益はCFIに関係するため、間接法のCFOでは控除する。繰延税金負債の増加は、この例では当期の現金納税を伴わない税金費用の調整として扱われている。\n\n\n4.2 Step 2. FC Inv（ネット固定資産投資）\n\n\n\n項目\n2024\n2025\n増減\n\n\n\n\n土地\n80,000\n70,000\n▲10,000\n\n\n建物機械（総額）\n120,000\n170,000\n50,000\n\n\n減価償却累積額\n18,000\n32,000\n14,000\n\n\n建物機械（純額）\n102,000\n138,000\n36,000\n\n\n\n例題では建物機械の総額増加50,000を設備購入額とし、土地の帳簿価額減少10,000と売却益20,000から売却収入30,000を求める。\n\\[\nFCInv=50,000-(10,000+20,000)=20,000\n\\]\n固定資産の純額増加36,000をそのまま設備投資額としてはならない。純額には減価償却が反映されているためである。なお、実際の企業では取得・売却・為替換算・企業結合等も残高に影響するため、CF計算書や注記を確認する。\n\n\n4.3 Step 3. FCFFとFCFE\n支払金利2,000、社債残高20,000から30,000への増加（ネット借入10,000）を使用する。\n\\[\nFCFF=84,000+2,000(1-0.4)-20,000=65,200\n\\]\n\\[\nFCFE=84,000-20,000+10,000=74,000\n\\]\nFCFFからも同じ結果が得られる。\n\\[\nFCFE=65,200-1,200+10,000=74,000\n\\]\n\n\n\n\n\nflowchart LR\n    A[CFO 84,000] --&gt; B[FC Inv ▲20,000] --&gt; C[64,000]\n    C --&gt; D[税引後金利 +1,200] --&gt; E[FCFF 65,200]\n    C --&gt; F[ネット借入 +10,000] --&gt; G[FCFE 74,000]\n    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef firm fill:#dcefe5,stroke:#78a991,color:#254e40\n    classDef eq fill:#e9e0f2,stroke:#a58bbd,color:#513d69\n    class A,C base\n    class B,D,F adj\n    class E firm\n    class G eq\n\n\n\n\n\n\n\n\n\n\n\n\nノート例題の金利の扱い\n\n\n\n参考資料の解答はPLの支払金利2,000を使ってFCFFを計算している。一方、未払金利が1,000増加しているため、他の変動がなければ実際の現金利払いは1,000となる。厳密に資金調達の影響を除くには、金利の発生額・現金支払額・未払金利の増減・税効果を整合させる必要がある。ここでは参考資料の計算方法と解答を維持している。"
+    "section": "1.3 例題：財務諸表からFCFF・FCFEを計算する",
+    "text": "1.3 例題：財務諸表からFCFF・FCFEを計算する\n参考資料pp.207–210の例題。税率40%。金額単位はドル。\n\n1.3.1 Step 1. CFO（営業キャッシュフロー）\n\n\n\n項目\n金額\n\n\n\n\nNet income（純益）\n74,000\n\n\nGain from sale of land（土地売却益）\n▲20,000\n\n\nDepreciation（減価償却）\n14,000\n\n\n小計\n68,000\n\n\n売掛金増\n▲2,000\n\n\n在庫減\n4,000\n\n\n買掛金増\n8,000\n\n\n未払賃金減\n▲7,000\n\n\n未払金利増\n1,000\n\n\n未払税金増\n2,000\n\n\n繰延税金増\n10,000\n\n\nCFO\n84,000\n\n\n\n土地売却益はCFIに関係するため、間接法のCFOでは控除する。繰延税金負債の増加は、この例では当期の現金納税を伴わない税金費用の調整として扱われている。\n\n\n1.3.2 Step 2. FC Inv（ネット固定資産投資）\n\n\n\n項目\n2024\n2025\n増減\n\n\n\n\n土地\n80,000\n70,000\n▲10,000\n\n\n建物機械（総額）\n120,000\n170,000\n50,000\n\n\n減価償却累積額\n18,000\n32,000\n14,000\n\n\n建物機械（純額）\n102,000\n138,000\n36,000\n\n\n\n例題では建物機械の総額増加50,000を設備購入額とし、土地の帳簿価額減少10,000と売却益20,000から売却収入30,000を求める。\n\\[\nFCInv=50,000-(10,000+20,000)=20,000\n\\]\n固定資産の純額増加36,000をそのまま設備投資額としてはならない。純額には減価償却が反映されているためである。なお、実際の企業では取得・売却・為替換算・企業結合等も残高に影響するため、CF計算書や注記を確認する。\n\n\n1.3.3 Step 3. FCFFとFCFE\n支払金利2,000、社債残高20,000から30,000への増加（ネット借入10,000）を使用する。\n\\[\nFCFF=84,000+2,000(1-0.4)-20,000=65,200\n\\]\n\\[\nFCFE=84,000-20,000+10,000=74,000\n\\]\nFCFFからも同じ結果が得られる。\n\\[\nFCFE=65,200-1,200+10,000=74,000\n\\]\n\n\n\n\n\nflowchart LR\n    A[CFO 84,000] --&gt; B[FC Inv ▲20,000] --&gt; C[64,000]\n    C --&gt; D[税引後金利 +1,200] --&gt; E[FCFF 65,200]\n    C --&gt; F[ネット借入 +10,000] --&gt; G[FCFE 74,000]\n    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef firm fill:#dcefe5,stroke:#78a991,color:#254e40\n    classDef eq fill:#e9e0f2,stroke:#a58bbd,color:#513d69\n    class A,C base\n    class B,D,F adj\n    class E firm\n    class G eq"
   },
   {
     "objectID": "free-cash-flow-3-5.html#財務分析への応用",
     "href": "free-cash-flow-3-5.html#財務分析への応用",
     "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
-    "section": "5 財務分析への応用",
-    "text": "5 財務分析への応用\n\n5.1 FCFFと一般的なFCFの違い\n企業の決算資料では、Free Cash FlowをCFOからCapexを控除した金額として開示することが多い。このFCFは、支払金利がCFOに含まれる場合、利払い後・元本返済前のキャッシュフローであり、FCFFやFCFEと必ずしも一致しない。\n\n\n\n指標\n基本的な計算（支払金利がCFOに含まれる場合）\n\n\n\n\n一般的なFCF\nCFO − Capex（定義は企業ごとに確認）\n\n\nFCFF\nCFO ＋ 税引後支払金利 − FC Inv\n\n\nFCFE\nCFO − FC Inv ＋ Net Borrowing\n\n\n\n\n\n5.2 クレジット分析での着眼点\n\nFCFF：資本構成の影響を除いた事業の現金創出力を評価する。\n利払い後FCF：設備投資・利払い後に債務返済へ充当できる現金の余力を確認する。\nFCFE：ネット借入によって増加し得るため、本業の改善と資金調達による増加を分けて考える。\n\n例えば、CFO 100、Capex 70、債務元本返済50の場合、利払いが既にCFOに含まれていればFCFは30であり、元本返済後には20の資金不足が生じる。手元現金や借換えで補う必要がある。利益やFCFFがプラスであっても、直近の債務満期を乗り切れるとは限らない。\nなお、支払金利が財務キャッシュフローに分類されている場合は、CFOに金利を機械的に加算してはならない。税効果を含め、比較対象間で計算の前提を統一する必要がある。"
-  },
-  {
-    "objectID": "free-cash-flow-3-5.html#理解度チェック",
-    "href": "free-cash-flow-3-5.html#理解度チェック",
-    "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
-    "section": "6 理解度チェック",
-    "text": "6 理解度チェック\n\nFCFFの計算で支払金利を税引後の金額で加算するのはなぜか。\nCFO 120、支払金利20、税率30%、FC Inv 50の場合、FCFFはいくらか。\n問2の企業が新規借入40、元本返済30を行った場合、FCFEはいくらか。\n翌期FCFFが60、WACCが8%、永久成長率が2%の場合、事業価値はいくらか。\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\n債権者への支払金利と、その節税効果の双方を取り除き、資金調達方法に依存しないCFを求めるため。\n84（120＋20×0.7−50）。\n80（120−50＋40−30）。\n1,000（60÷0.06）。"
-  },
-  {
-    "objectID": "free-cash-flow-3-5.html#参考資料",
-    "href": "free-cash-flow-3-5.html#参考資料",
-    "title": "3-5 フリー・キャッシュフロー ― FCFFとFCFE",
-    "section": "7 参考資料",
-    "text": "7 参考資料\n\n勉強会参考資料「3-5 フリー・キャッシュフロー」pp.203–210、図表3-13～3-15。"
+    "section": "1.4 財務分析への応用",
+    "text": "1.4 財務分析への応用\n\n1.4.1 FCFFと一般的なFCFの違い\n企業の決算資料では、Free Cash FlowをCFOからCapexを控除した金額として開示することが多い。このFCFは、支払金利がCFOに含まれる場合、利払い後・元本返済前のキャッシュフローであり、FCFFやFCFEと必ずしも一致しない。\n\n\n\n指標\n基本的な計算（支払金利がCFOに含まれる場合）\n\n\n\n\n一般的なFCF\nCFO − Capex（定義は企業ごとに確認）\n\n\nFCFF\nCFO ＋ 税引後支払金利 − FC Inv\n\n\nFCFE\nCFO − FC Inv ＋ Net Borrowing"
   },
   {
     "objectID": "fixed-assets-depreciation-3-10.html",
@@ -186,14 +109,14 @@
     "href": "fixed-assets-depreciation-3-10.html#減価償却の4方法",
     "title": "3-10 固定資産 ― その2（減価償却）",
     "section": "1 減価償却の4方法",
-    "text": "1 減価償却の4方法\n\n\n\n\n\n\n\n\n方法\n年間償却額の基本式\n特徴\n\n\n\n\nStraight-line method（SL、定額法）\n(Cost − Salvage value) / Useful life\n毎期同額\n\n\nSum-of-the-year’s digits method（SYD、級数法）\n(Cost − Salvage value) × 残存年数 / 延べ年数\n初期の償却額が大きい\n\n\nAccelerated method（加速度償却法、定率法）\n期首帳簿価額 × 償却率\n初期の償却額が大きい\n\n\nUnits-of-production method（UOP、生産高比例法）\n償却可能額 × 当期生産高 / 推定総生産高\n使用量に連動\n\n\n\nここでCostは取得価額、Salvage valueは残存価額、Useful lifeは耐用年数。いずれも最終的な帳簿価額が残存価額を下回らないようにする。\n\n1.1 定額法と級数法\n取得価額 $20,000、残存価額 $2,000、耐用年数5年とする。\n\\[SL=\\frac{20,000-2,000}{5}=3,600\\]\n級数法の延べ年数は \\(5+4+3+2+1=15\\)。1年目は \\(18,000\\times5/15=6,000\\)、2年目は \\(18,000\\times4/15=4,800\\)。\n\n\n1.2 Accelerated method（加速度償却法、定率法）\n200%定率法（Double-declining balance, DDB）の償却率は定額法の償却率の2倍となる。\n\\[DDB\\ rate=\\frac{1}{5}\\times200\\%=40\\%\\]\n\\[DDB\\ Depreciation=\\min(期首帳簿価額\\times40\\%,期首帳簿価額-残存価額)\\]\n教科書の例（p.229）では、償却額を計算する際に残存価額を最初から控除しない点が重要である。ただし、帳簿価額が残存価額を下回ることはない。\n\n\n\n年度\n期首帳簿価額\n減価償却費\n期末帳簿価額\n\n\n\n\n1\n20,000\n8,000\n12,000\n\n\n2\n12,000\n4,800\n7,200\n\n\n3\n7,200\n2,880\n4,320\n\n\n4\n4,320\n1,728\n2,592\n\n\n5\n2,592\n592\n2,000\n\n\n合計\n\n18,000\n\n\n\n\n5年目は通常の40%計算では約1,037となるが、残存価額までの592に制限する。\n\n\n1.3 3つの償却方法の比較\n\n\n\n年度\n定額法\n級数法\n200%定率法\n\n\n\n\n1\n3,600\n6,000\n8,000\n\n\n2\n3,600\n4,800\n4,800\n\n\n3\n3,600\n3,600\n2,880\n\n\n4\n3,600\n2,400\n1,728\n\n\n5\n3,600\n1,200\n592\n\n\n累計\n18,000\n18,000\n18,000\n\n\n\n\n\n\n\n\nflowchart LR\n A[\"償却可能額 $18,000\"] --&gt; B[\"定額法&lt;br/&gt;毎年 $3,600\"] --&gt; E[\"累計 $18,000\"]\n A --&gt; C[\"級数法&lt;br/&gt;初年度 $6,000\"] --&gt; E\n A --&gt; D[\"200%定率法&lt;br/&gt;初年度 $8,000\"] --&gt; E\n classDef blue fill:#dce8f5,stroke:#89a9cc,color:#294c75\n classDef amber fill:#f3e3cc,stroke:#c4a16e,color:#694c28\n classDef green fill:#dcece3,stroke:#88b29c,color:#285c46\n class A blue\n class B,C,D amber\n class E green\n\n\n\n\n\n\n\n\n1.4 Units-of-production method（UOP、生産高比例法）\n推定総生産高100,000個、当期生産高25,000個なら、償却費は \\(18,000\\times25,000/100,000=4,500\\)。経過時間より稼働量が資産の消耗を適切に表す場合に適している。"
+    "text": "1 減価償却の4方法\n\n\n\n\n\n\n\n\n方法\n年間償却額の基本式\n特徴\n\n\n\n\nStraight-line method（SL、定額法）\n(Cost − Salvage value) / Useful life\n毎期同額\n\n\nSum-of-the-year’s digits method（SYD、級数法）\n(Cost − Salvage value) × 残存年数 / 延べ年数\n初期の償却額が大きい\n\n\nAccelerated method（加速度償却法、定率法）\n期首帳簿価額 × 償却率\n初期の償却額が大きい\n\n\nUnits-of-production method（UOP、生産高比例法）\n償却可能額 × 当期生産高 / 推定総生産高\n使用量に連動\n\n\n\nここでCostは取得価額、Salvage valueは残存価額、Useful lifeは耐用年数。いずれも最終的な帳簿価額が残存価額を下回らないようにする。\n\n1.1 定額法と級数法\n取得価額 $20,000、残存価額 $2,000、耐用年数5年とする。\n\\[SL=\\frac{20,000-2,000}{5}=3,600\\]\n級数法の延べ年数は \\(5+4+3+2+1=15\\)。1年目は \\(18,000\\times5/15=6,000\\)、2年目は \\(18,000\\times4/15=4,800\\)。\n\n\n1.2 Accelerated method（加速度償却法、定率法）\n200%定率法（Double-declining balance, DDB）の償却率は定額法の償却率の2倍となる。\n\\[DDB\\ rate=\\frac{1}{5}\\times200\\%=40\\%\\]\n\\[DDB\\ Depreciation=\\min(期首帳簿価額\\times40\\%,期首帳簿価額-残存価額)\\]\n償却額を計算する際に残存価額を最初から控除しない点が重要。ただし、帳簿価額が残存価額を下回ることはない。\n\n\n\n年度\n期首帳簿価額\n減価償却費\n期末帳簿価額\n\n\n\n\n1\n20,000\n8,000\n12,000\n\n\n2\n12,000\n4,800\n7,200\n\n\n3\n7,200\n2,880\n4,320\n\n\n4\n4,320\n1,728\n2,592\n\n\n5\n2,592\n592\n2,000\n\n\n合計\n\n18,000\n\n\n\n\n5年目は通常の40%計算では約1,037となるが、残存価額までの592に制限する。\n\n\n1.3 Units-of-production method（UOP、生産高比例法）\n推定総生産高100,000個、当期生産高25,000個なら、償却費は \\(18,000\\times25,000/100,000=4,500\\)。経過時間より稼働量が資産の消耗を適切に表す場合に適している。"
   },
   {
-    "objectID": "fixed-assets-depreciation-3-10.html#減価償却方法の違いによる影響図表3-28",
-    "href": "fixed-assets-depreciation-3-10.html#減価償却方法の違いによる影響図表3-28",
+    "objectID": "fixed-assets-depreciation-3-10.html#減価償却方法の違いによる影響",
+    "href": "fixed-assets-depreciation-3-10.html#減価償却方法の違いによる影響",
     "title": "3-10 固定資産 ― その2（減価償却）",
-    "section": "2 減価償却方法の違いによる影響（図表3-28）",
-    "text": "2 減価償却方法の違いによる影響（図表3-28）\n取得直後の数年間を比較する（その他の条件一定）。\n\n\n\n項目\n定額法\n加速度償却法\n\n\n\n\n減価償却費\n小\n大\n\n\n当期利益\n大\n小\n\n\n総資産・自己資本\n大\n小\n\n\nROA・ROE\n一般的に大\n一般的に小（比率の分母にも依存）\n\n\n総資産回転率\n小\n大\n\n\n営業キャッシュフロー\n税務償却も同様なら小\n税務償却も同様なら大\n\n\n\n\n2.1 なぜ加速度償却法でCFOが増える場合があるのか\n減価償却費自体は非現金費用である。CFOに差が生じるのは、税務上の減価償却額も増え、現金納税額が減る場合である。\n償却前利益10,000、税率30%、税務上の償却と会計上の償却が一致すると仮定する。\n\n\n\n項目\n定額法\n200%定率法（初年度）\n\n\n\n\n償却前利益\n10,000\n10,000\n\n\n減価償却費\n3,600\n8,000\n\n\n税引前利益\n6,400\n2,000\n\n\n現金納税額\n1,920\n600\n\n\n当期利益\n4,480\n1,400\n\n\nCFO（他の調整なし）\n8,080\n9,400\n\n\n\n会計上の償却方法だけを変更し税務上の償却を変えない場合、通常は現金納税額もCFOも変化しない。税効果会計による調整が必要になる場合がある。"
+    "section": "2 減価償却方法の違いによる影響",
+    "text": "2 減価償却方法の違いによる影響\n取得直後の数年間を比較する（その他の条件一定）。\n\n\n\n項目\n定額法\n加速度償却法\n\n\n\n\n減価償却費\n小\n大\n\n\n当期利益\n大\n小\n\n\n総資産・自己資本\n大\n小\n\n\nROA・ROE\n一般的に大\n一般的に小（比率の分母にも依存）\n\n\n総資産回転率\n小\n大\n\n\n営業キャッシュフロー\n税務償却も同様なら小\n税務償却も同様なら大\n\n\n\n\n2.1 なぜ加速度償却法でCFOが増える場合があるのか\n減価償却費自体は非現金費用である。CFOに差が生じるのは、税務上の減価償却額も増え、現金納税額が減る場合である。\n償却前利益10,000、税率30%、税務上の償却と会計上の償却が一致すると仮定する。\n\n\n\n項目\n定額法\n200%定率法（初年度）\n\n\n\n\n償却前利益\n10,000\n10,000\n\n\n減価償却費\n3,600\n8,000\n\n\n税引前利益\n6,400\n2,000\n\n\n現金納税額\n1,920\n600\n\n\n当期利益\n4,480\n1,400\n\n\nCFO（他の調整なし）\n8,080\n9,400\n\n\n\n会計上の償却方法だけを変更し税務上の償却を変えない場合、通常は現金納税額もCFOも変化しない。税効果会計による調整が必要になる場合がある。"
   },
   {
     "objectID": "fixed-assets-depreciation-3-10.html#財務分析への応用",
@@ -203,158 +126,179 @@
     "text": "3 財務分析への応用\n耐用年数の長期化や残存価額の引上げは毎期の償却費を低下させ、EBITを押し上げ得るが、通常はEBITDAに直接影響しない。設備投資額、資産の経年、更新投資の必要性を併せて確認する。耐用年数や残存価額の見積り変更は原則として将来に向けて反映する。"
   },
   {
-    "objectID": "fixed-assets-depreciation-3-10.html#理解度チェック",
-    "href": "fixed-assets-depreciation-3-10.html#理解度チェック",
-    "title": "3-10 固定資産 ― その2（減価償却）",
-    "section": "4 理解度チェック",
-    "text": "4 理解度チェック\n\n取得価額100、残存価額10、耐用年数5年の定額法の年間償却額は？\n同条件で200%定率法の初年度償却額は？\n会計上の償却費だけが増加した場合、CFOは必ず増加するか。\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\n18。\n40。\n増加しない。税務上の償却や現金納税額の変化が重要。"
-  },
-  {
-    "objectID": "fixed-assets-depreciation-3-10.html#参考資料",
-    "href": "fixed-assets-depreciation-3-10.html#参考資料",
-    "title": "3-10 固定資産 ― その2（減価償却）",
-    "section": "5 参考資料",
-    "text": "5 参考資料\n\n勉強会参考資料 3-10（pp.228–231）、図表3-28。"
-  },
-  {
     "objectID": "financial-statements-3-1.html",
     "href": "financial-statements-3-1.html",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
     "section": "",
-    "text": "本稿は勉強会参考資料「3-1 財務諸表」（pp.188–192の該当部分）に沿った補足教材である。参考書の論点を起点に、仕訳、具体例、アナリストの着眼点を追加する。金額例は説明用の仮定であり、税金等は省略する。"
+    "text": "要素\n英語\n意味\n例\n\n\n\n\n資産\nAsset\n過去の事象の結果として企業が支配する現在の経済的資源\n現金、設備、売掛金\n\n\n負債\nLiability\n過去の事象の結果として経済的資源を移転する現在の義務\n買掛金、借入金\n\n\n資本\nEquity\n資産から負債を控除した残余持分\n資本金、利益剰余金\n\n\n収益（広義）\nIncome\n出資以外の資産増加・負債減少による資本の増加\n売上高、売却益\n\n\n費用\nExpense\n株主への分配以外の資産減少・負債増加による資本の減少\n売上原価、給与\n\n\n\nIncome は通常の活動から生じる Revenue より広い概念である。資産は物理的な所有物に限らず、経済的便益を生み出す可能性のある権利も含む。\n\n\n\nIFRS 15と米国ASC 606は共通の基本モデルを採用する。顧客への財・サービスの移転を、企業が受け取ると見込む対価に対応させて収益として認識する。\n\n\n\n\n\nflowchart LR\n    A[1 契約の識別] --&gt; B[2 履行義務の識別] --&gt; C[3 取引価格の特定] --&gt; D[4 価格の配分] --&gt; E[5 収益認識]\n    classDef s fill:#e1eaf5,stroke:#8ca4c0,color:#253c55\n    classDef m fill:#f8e9d6,stroke:#c6a171,color:#62451f\n    classDef e fill:#dcefe5,stroke:#79a992,color:#244e3e\n    class A,B s\n    class C,D m\n    class E e\n\n\n\n\n\n\n\n\n当事者の承認、権利・支払条件の識別、経済的実質、対価の回収可能性などを確認する。契約書があるだけで売上が発生するわけではない。\n\n\n\n履行義務（Performance obligation）は顧客に区別できる財・サービス等を移転する約束である。顧客が単独または利用可能な他の資源と組み合わせて便益を得られ、契約上も他の約束から区別できるかを検討する。\n機器販売と保守サービスは独立した履行義務となり得る。一方、建設工事の設計・施工が高度に統合されている場合には一つの履行義務となり得る。\n\n\n\n固定対価のほか、値引き、リベート、成果報酬等の変動対価を考慮する。期待値または最頻値のうち適切な方法で見積もり、重大な収益の戻入れが生じない可能性が非常に高い範囲で含める（IFRS 15）。\n\n\n\n原則として独立販売価格（Stand-alone selling price）の比率で配分する。機器の独立販売価格が100、年間保守が50、セット契約額が120の場合：\n\n\n\n履行義務\n独立販売価格\n配分後の取引価格\n\n\n\n\n機器\n100\n80\n\n\n保守\n50\n40\n\n\n合計\n150\n120\n\n\n\n機器への配分額は \\(120\\times100/150=80\\)。保守への配分額は40となる。特定の履行義務への割引配分等の例外は省略する。\n\n\n\n機器は支配が移転した時点で80、保守は均等に提供されるなら毎月 \\(40/12\\) を認識する。\n一定期間にわたる収益認識は、顧客が便益を同時に受け取る、顧客が形成中の資産を支配する、または資産に代替用途がなく履行済部分への強制可能な支払請求権がある、という要件のいずれかを満たす場合に適用する。\n\n\n\n進捗測定\n内容\n例\n\n\n\n\nOutput method\n顧客に移転した成果を測定\n完成数量、達成済工程\n\n\nInput method\n履行に投入した資源を測定\n発生原価、作業時間\n\n\n\n契約額300、見積総原価240、進捗を適切に表す発生原価120なら、原価比例法の進捗率は50%、累計売上は150となる。見積総原価が300に増加すると進捗率40%、累計売上120となる。見積りの変化は収益にも影響し得る。\n\n\n\n\n参考書p.191の仕訳を、請求・入金との関係から整理する。\n\n\n\n\n\n\n\n\n勘定\n英語\n意味\n\n\n\n\n契約資産\nContract asset\n履行済みだが、対価への権利に時間の経過以外の条件が残る\n\n\n売掛金\nAccounts receivable\n対価への無条件の権利。支払期日までの時間経過のみが必要\n\n\n契約負債\nContract liability\n対価を受領済み、または支払期限が到来しているが履行義務が残る\n\n\n\n\n\n\n\n\n\n\nflowchart LR\n    A[履行・収益認識] --&gt; B[契約資産] --&gt; C[無条件の請求権] --&gt; D[売掛金] --&gt; E[現金回収]\n    classDef a fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef b fill:#dcefe5,stroke:#78a991,color:#254e40\n    class B,D a\n    class E b\n\n\n\n\n\n\n\n\n\nタイミング\n借方\n貸方\n\n\n\n\n履行済部分の収益認識\n契約資産 180,000\n売上高 180,000\n\n\n無条件の請求権が確定\n売掛金 180,000\n契約資産 180,000\n\n\n入金\n現金 180,000\n売掛金 180,000\n\n\n\n\n\n\n年間サービス代金50,000を前受けし、サービスを均等に提供する例。\n\n\n\nタイミング\n借方\n貸方\n\n\n\n\n前受時\n現金 50,000\n契約負債 50,000\n\n\n半年経過時の累計収益認識\n契約負債 25,000\n売上高 25,000\n\n\n\n\n\n\n\n\n\nノートアナリストの着眼点\n\n\n\n契約資産の増加は売上成長や契約条件による場合もあるが、請求条件、見積り、回収リスクを確認したい。契約負債は先行入金による資金面の利点を示し得るが、将来の履行義務も残る。残高増加をそのまま新規受注や現金入金とみなすことはできない。\n\n\n\n\n\n\n参考書は費用収益対応、発生時の費用認識、資産計上の三つを挙げる。費用収益対応は有用な考え方だが、対応させるためだけに資産の定義を満たさない支出を繰り延べることはできない。\n\n\n\n処理\n例\n認識時点\n\n\n\n\n収益と対応する費用\n売上原価\n商品販売時\n\n\n発生時の費用認識\n給与・電気代\nサービスを受けた期間\n\n\n資産計上と期間配分\n設備購入\n使用に応じ減価償却\n\n\n\n\n\n現金100を支出し、耐用年数5年、残存価額ゼロの設備を期首に取得した場合（定額法）。即時費用処理は比較のための仮想ケースであり、任意に選択できるわけではない。\n\n\n\n初年度への影響\n即時費用処理（仮想）\n資産計上\n\n\n\n\n費用\n100\n20\n\n\n期末設備簿価\n0\n80\n\n\n利益への影響\n−100\n−20\n\n\n現金増減\n−100\n−100\n\n\n\n資産計上は支出を消すのではなく、費用認識の時期を変える。初年度の利益やEBITDAが高く見えても、現金支出は生じている。\n参考書にある販売手数料も、IFRS 15では契約獲得の増分コストで回収が見込まれる場合、原則資産計上し、関連サービス等の移転に対応して償却する。償却期間が1年以内なら即時費用処理を認める実務上の便法がある。\n\n\n\n\n\n\n\n\n\n\n\n\n資料\n主な内容\n分析上の使い方\n\n\n\n\nForm 10-K\n年次報告、監査済財務諸表、事業・リスク、MD&A\n年次業績、会計方針、債務の注記\n\n\nAnnual Report\n株主向け年次報告\n経営戦略、業績の概観\n\n\nForm 10-Q\n四半期報告、未監査の中間財務諸表\n直近業績、流動性。通常は監査人のレビュー対象\n\n\nProxy Statement\n株主が議決権行使のために必要な情報（株主総会議案、役員報酬）\n経営陣のインセンティブ、ガバナンス\n\n\nRegistration Statement\n証券募集・登録に関する情報（S-1等）\n資本構成、資金使途、リスク\n\n\n\n上記のうち、US SECへの提出義務がある資料は、①Form 10-Kと、②Proxy Statementの二つ。\n例えば、United Rentalsの場合だと、\n①Form 10-K（Annual Report内）\n②Proxy Statement\n\n\n\n監査は財務諸表に重要な虚偽表示がないことについて合理的保証を得るための手続であり、財務諸表の正確性について絶対的な保証をするものではない。\n米国では、SOX法（Sarbanes-Oxley Act）に基づいて、企業の内部統制システムの有効性について意見を表明する。\n\n\n\n\n\n\n\n\n意見\n英語\n意味\n\n\n\n\n無限定適正意見\nUnqualified / Unmodified Opinion\n重要な点において適正に表示されている\n\n\n限定意見\nQualified Opinion\n特定の重要な事項を除けば適正\n（e.g., 一部分のみ会計基準を満たしていない場合）\n\n\n不適正意見\nAdverse Opinion\n虚偽表示の影響が重要かつ広範で全体として適正でない\n\n\n意見差控え\nDisclaimer of Opinion\n十分な証拠を得られず、潜在的影響が重要かつ広範である等のため意見を表明できない\n\n\n\n\n\n\n\n\nflowchart LR\n    A[重要な監査上の問題] --&gt; B{問題の性質}\n    B --&gt;|虚偽表示| C{影響が広範か}\n    B --&gt;|証拠不足| D{潜在的影響が広範か}\n    C --&gt;|はい| E[不適正意見]\n    D --&gt;|はい| F[意見不表明]\n    C --&gt;|いいえ| G[限定付適正意見]\n    D --&gt;|いいえ| G\n    classDef n fill:#e1eaf5,stroke:#8ca4c0,color:#253c55\n    classDef w fill:#f8e9d6,stroke:#c6a171,color:#62451f\n    classDef s fill:#f4deda,stroke:#c78b80,color:#73382e\n    class A,B,C,D n\n    class G w\n    class E,F s\n\n\n\n\n\n\n無限定適正意見でも継続企業の前提に関する記載や重要な監査事項（KAM/CAM）が存在し得る。\n例えば、\n\n\n\n\n\n\n\n\n\n\n\n項目\nUS GAAP\nIFRS\n\n\n\n\n基準設定主体\nFASB\n（Financial Accounting Standards Board）\nIASB\n（International Accounting Standards Board）\n\n\n基本的特徴\n比較的詳細な規定（Rules）\n比較的原則重視（Principles）\n\n\n支払利息のCF区分\n営業キャッシュフロー\n営業キャッシュフローまたは財務キャッシュフロー\n\n\n在庫評価\nFIFO、LIFO、平均原価法等\nFIFO、加重平均法等（LIFO不可）\n\n\n開発費\n原則費用処理\nIAS 38の要件を満たす開発費は資産計上\n\n\n棚卸資産評価損の戻入れ\n原則不可\n要件を満たせば当初評価損の範囲内で戻入れ\n\n\n\n\n\n\n\n勉強会参考資料「第3章 会計・財務分析」3-1 財務諸表、pp.188–192（添付画像。書名・版は未確認）。\nIFRS Foundation: IFRS 15 Revenue from Contracts with Customers\nAASB: AASB 15（IFRS 15対応、特に第9、22–38、50–59、91–94、105–108項）\nPCAOB: AS 3101 / AS 3105\nKPMG: Inventory accounting: IFRS Accounting Standards vs US GAAP\nIFRS Foundation: IFRS 18 Presentation and Disclosure in Financial Statements"
   },
   {
     "objectID": "financial-statements-3-1.html#財務諸表の構成要素",
     "href": "financial-statements-3-1.html#財務諸表の構成要素",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "1 財務諸表の構成要素",
-    "text": "1 財務諸表の構成要素\n\n\n\n\n\n\n\n\n\n要素\n英語\n意味\n例\n\n\n\n\n資産\nAsset\n過去の事象の結果として企業が支配する現在の経済的資源\n現金、設備、売掛金\n\n\n負債\nLiability\n過去の事象の結果として経済的資源を移転する現在の義務\n買掛金、借入金\n\n\n資本\nEquity\n資産から負債を控除した残余持分\n資本金、利益剰余金\n\n\n収益（広義）\nIncome\n出資以外の資産増加・負債減少による資本の増加\n売上高、売却益\n\n\n費用\nExpense\n株主への分配以外の資産減少・負債増加による資本の減少\n売上原価、給与\n\n\n\nIncome は通常の活動から生じる Revenue より広い概念である。資産は物理的な所有物に限らず、経済的便益を生み出す可能性のある権利も含む。\n\\[\nAssets = Liabilities + Equity\n\\]\n現金100を借り入れると資産と負債が100ずつ増えるが、収益は発生しない。株主から100の出資を受けても収益にはならない。\n\n1.1 財務三表の関係（補足）\n\n\n\n\n\nflowchart LR\n    A[期首 BS] --&gt; B[期末 BS]\n    P[PL：期間損益] --&gt; R[利益剰余金の変動] --&gt; B\n    C[CF：現金収支] --&gt; H[現金残高の変動] --&gt; B\n    classDef bs fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40\n    class A,B bs\n    class P,R pl\n    class C,H cf\n\n\n\n\n\n\nBSは一時点の残高（ストック）、PLとCFは一定期間の変動（フロー）を示す。利益剰余金には配当等、現金残高には為替換算等も影響する。\n原価60の商品を100で掛け売りした場合、売掛金が100増え、在庫が60減る。利益は40増えるが、販売時点の現金増減はゼロである。発生主義による利益と現金収支は一致しない。"
+    "section": "",
+    "text": "要素\n英語\n意味\n例\n\n\n\n\n資産\nAsset\n過去の事象の結果として企業が支配する現在の経済的資源\n現金、設備、売掛金\n\n\n負債\nLiability\n過去の事象の結果として経済的資源を移転する現在の義務\n買掛金、借入金\n\n\n資本\nEquity\n資産から負債を控除した残余持分\n資本金、利益剰余金\n\n\n収益（広義）\nIncome\n出資以外の資産増加・負債減少による資本の増加\n売上高、売却益\n\n\n費用\nExpense\n株主への分配以外の資産減少・負債増加による資本の減少\n売上原価、給与\n\n\n\nIncome は通常の活動から生じる Revenue より広い概念である。資産は物理的な所有物に限らず、経済的便益を生み出す可能性のある権利も含む。"
   },
   {
     "objectID": "financial-statements-3-1.html#収益認識revenue-recognition",
     "href": "financial-statements-3-1.html#収益認識revenue-recognition",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "2 収益認識（Revenue recognition）",
-    "text": "2 収益認識（Revenue recognition）\nIFRS 15と米国ASC 606は共通の基本モデルを採用する。顧客への財・サービスの移転を、企業が受け取ると見込む対価に対応させて収益として認識する。\n\n\n\n\n\nflowchart LR\n    A[1 契約の識別] --&gt; B[2 履行義務の識別] --&gt; C[3 取引価格の特定] --&gt; D[4 価格の配分] --&gt; E[5 収益認識]\n    classDef s fill:#e1eaf5,stroke:#8ca4c0,color:#253c55\n    classDef m fill:#f8e9d6,stroke:#c6a171,color:#62451f\n    classDef e fill:#dcefe5,stroke:#79a992,color:#244e3e\n    class A,B s\n    class C,D m\n    class E e\n\n\n\n\n\n\n\n2.1 Step 1：契約の識別\n当事者の承認、権利・支払条件の識別、経済的実質、対価の回収可能性などを確認する。契約書があるだけで売上が発生するわけではない。\n\n\n2.2 Step 2：履行義務の識別\n履行義務（Performance obligation）は顧客に区別できる財・サービス等を移転する約束である。顧客が単独または利用可能な他の資源と組み合わせて便益を得られ、契約上も他の約束から区別できるかを検討する。\n機器販売と保守サービスは独立した履行義務となり得る。一方、建設工事の設計・施工が高度に統合されている場合には一つの履行義務となり得る。\n\n\n2.3 Step 3：取引価格の特定\n固定対価のほか、値引き、リベート、成果報酬等の変動対価を考慮する。期待値または最頻値のうち適切な方法で見積もり、重大な収益の戻入れが生じない可能性が非常に高い範囲で含める（IFRS 15）。\n\n\n2.4 Step 4：履行義務への配分\n原則として独立販売価格（Stand-alone selling price）の比率で配分する。機器の独立販売価格が100、年間保守が50、セット契約額が120の場合：\n\n\n\n履行義務\n独立販売価格\n配分後の取引価格\n\n\n\n\n機器\n100\n80\n\n\n保守\n50\n40\n\n\n合計\n150\n120\n\n\n\n機器への配分額は \\(120\\times100/150=80\\)。保守への配分額は40となる。特定の履行義務への割引配分等の例外は省略する。\n\n\n2.5 Step 5：履行義務の充足と収益認識\n機器は支配が移転した時点で80、保守は均等に提供されるなら毎月 \\(40/12\\) を認識する。\n一定期間にわたる収益認識は、顧客が便益を同時に受け取る、顧客が形成中の資産を支配する、または資産に代替用途がなく履行済部分への強制可能な支払請求権がある、という要件のいずれかを満たす場合に適用する。\n\n\n\n進捗測定\n内容\n例\n\n\n\n\nOutput method\n顧客に移転した成果を測定\n完成数量、達成済工程\n\n\nInput method\n履行に投入した資源を測定\n発生原価、作業時間\n\n\n\n契約額300、見積総原価240、進捗を適切に表す発生原価120なら、原価比例法の進捗率は50%、累計売上は150となる。見積総原価が300に増加すると進捗率40%、累計売上120となる。見積りの変化は収益にも影響し得る。"
+    "section": "",
+    "text": "IFRS 15と米国ASC 606は共通の基本モデルを採用する。顧客への財・サービスの移転を、企業が受け取ると見込む対価に対応させて収益として認識する。\n\n\n\n\n\nflowchart LR\n    A[1 契約の識別] --&gt; B[2 履行義務の識別] --&gt; C[3 取引価格の特定] --&gt; D[4 価格の配分] --&gt; E[5 収益認識]\n    classDef s fill:#e1eaf5,stroke:#8ca4c0,color:#253c55\n    classDef m fill:#f8e9d6,stroke:#c6a171,color:#62451f\n    classDef e fill:#dcefe5,stroke:#79a992,color:#244e3e\n    class A,B s\n    class C,D m\n    class E e\n\n\n\n\n\n\n\n\n当事者の承認、権利・支払条件の識別、経済的実質、対価の回収可能性などを確認する。契約書があるだけで売上が発生するわけではない。\n\n\n\n履行義務（Performance obligation）は顧客に区別できる財・サービス等を移転する約束である。顧客が単独または利用可能な他の資源と組み合わせて便益を得られ、契約上も他の約束から区別できるかを検討する。\n機器販売と保守サービスは独立した履行義務となり得る。一方、建設工事の設計・施工が高度に統合されている場合には一つの履行義務となり得る。\n\n\n\n固定対価のほか、値引き、リベート、成果報酬等の変動対価を考慮する。期待値または最頻値のうち適切な方法で見積もり、重大な収益の戻入れが生じない可能性が非常に高い範囲で含める（IFRS 15）。\n\n\n\n原則として独立販売価格（Stand-alone selling price）の比率で配分する。機器の独立販売価格が100、年間保守が50、セット契約額が120の場合：\n\n\n\n履行義務\n独立販売価格\n配分後の取引価格\n\n\n\n\n機器\n100\n80\n\n\n保守\n50\n40\n\n\n合計\n150\n120\n\n\n\n機器への配分額は \\(120\\times100/150=80\\)。保守への配分額は40となる。特定の履行義務への割引配分等の例外は省略する。\n\n\n\n機器は支配が移転した時点で80、保守は均等に提供されるなら毎月 \\(40/12\\) を認識する。\n一定期間にわたる収益認識は、顧客が便益を同時に受け取る、顧客が形成中の資産を支配する、または資産に代替用途がなく履行済部分への強制可能な支払請求権がある、という要件のいずれかを満たす場合に適用する。\n\n\n\n進捗測定\n内容\n例\n\n\n\n\nOutput method\n顧客に移転した成果を測定\n完成数量、達成済工程\n\n\nInput method\n履行に投入した資源を測定\n発生原価、作業時間\n\n\n\n契約額300、見積総原価240、進捗を適切に表す発生原価120なら、原価比例法の進捗率は50%、累計売上は150となる。見積総原価が300に増加すると進捗率40%、累計売上120となる。見積りの変化は収益にも影響し得る。"
   },
   {
     "objectID": "financial-statements-3-1.html#契約資産契約負債",
     "href": "financial-statements-3-1.html#契約資産契約負債",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "3 契約資産・契約負債",
-    "text": "3 契約資産・契約負債\n参考書p.191の仕訳を、請求・入金との関係から整理する。\n\n\n\n\n\n\n\n\n勘定\n英語\n意味\n\n\n\n\n契約資産\nContract asset\n履行済みだが、対価への権利に時間の経過以外の条件が残る\n\n\n売掛金\nAccounts receivable\n対価への無条件の権利。支払期日までの時間経過のみが必要\n\n\n契約負債\nContract liability\n対価を受領済み、または支払期限が到来しているが履行義務が残る\n\n\n\n\n3.1 履行が請求権の確定に先行する場合\n\n\n\n\n\nflowchart LR\n    A[履行・収益認識] --&gt; B[契約資産] --&gt; C[無条件の請求権] --&gt; D[売掛金] --&gt; E[現金回収]\n    classDef a fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef b fill:#dcefe5,stroke:#78a991,color:#254e40\n    class B,D a\n    class E b\n\n\n\n\n\n\n\n\n\nタイミング\n借方\n貸方\n\n\n\n\n履行済部分の収益認識\n契約資産 180,000\n売上高 180,000\n\n\n無条件の請求権が確定\n売掛金 180,000\n契約資産 180,000\n\n\n入金\n現金 180,000\n売掛金 180,000\n\n\n\n\n\n3.2 入金が履行に先行する場合\n年間サービス代金50,000を前受けし、サービスを均等に提供する例。\n\n\n\nタイミング\n借方\n貸方\n\n\n\n\n前受時\n現金 50,000\n契約負債 50,000\n\n\n半年経過時の累計収益認識\n契約負債 25,000\n売上高 25,000\n\n\n\n\n\n\n\n\n\nノートアナリストの着眼点\n\n\n\n契約資産の増加は売上成長や契約条件による場合もあるが、請求条件、見積り、回収リスクを確認したい。契約負債は先行入金による資金面の利点を示し得るが、将来の履行義務も残る。残高増加をそのまま新規受注や現金入金とみなすことはできない。"
+    "section": "",
+    "text": "参考書p.191の仕訳を、請求・入金との関係から整理する。\n\n\n\n\n\n\n\n\n勘定\n英語\n意味\n\n\n\n\n契約資産\nContract asset\n履行済みだが、対価への権利に時間の経過以外の条件が残る\n\n\n売掛金\nAccounts receivable\n対価への無条件の権利。支払期日までの時間経過のみが必要\n\n\n契約負債\nContract liability\n対価を受領済み、または支払期限が到来しているが履行義務が残る\n\n\n\n\n\n\n\n\n\n\nflowchart LR\n    A[履行・収益認識] --&gt; B[契約資産] --&gt; C[無条件の請求権] --&gt; D[売掛金] --&gt; E[現金回収]\n    classDef a fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef b fill:#dcefe5,stroke:#78a991,color:#254e40\n    class B,D a\n    class E b\n\n\n\n\n\n\n\n\n\nタイミング\n借方\n貸方\n\n\n\n\n履行済部分の収益認識\n契約資産 180,000\n売上高 180,000\n\n\n無条件の請求権が確定\n売掛金 180,000\n契約資産 180,000\n\n\n入金\n現金 180,000\n売掛金 180,000\n\n\n\n\n\n\n年間サービス代金50,000を前受けし、サービスを均等に提供する例。\n\n\n\nタイミング\n借方\n貸方\n\n\n\n\n前受時\n現金 50,000\n契約負債 50,000\n\n\n半年経過時の累計収益認識\n契約負債 25,000\n売上高 25,000\n\n\n\n\n\n\n\n\n\nノートアナリストの着眼点\n\n\n\n契約資産の増加は売上成長や契約条件による場合もあるが、請求条件、見積り、回収リスクを確認したい。契約負債は先行入金による資金面の利点を示し得るが、将来の履行義務も残る。残高増加をそのまま新規受注や現金入金とみなすことはできない。"
   },
   {
     "objectID": "financial-statements-3-1.html#費用認識expense-recognition",
     "href": "financial-statements-3-1.html#費用認識expense-recognition",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "4 費用認識（Expense recognition）",
-    "text": "4 費用認識（Expense recognition）\n参考書は費用収益対応、発生時の費用認識、資産計上の三つを挙げる。費用収益対応は有用な考え方だが、対応させるためだけに資産の定義を満たさない支出を繰り延べることはできない。\n\n\n\n処理\n例\n認識時点\n\n\n\n\n収益と対応する費用\n売上原価\n商品販売時\n\n\n発生時の費用認識\n給与・電気代\nサービスを受けた期間\n\n\n資産計上と期間配分\n設備購入\n使用に応じ減価償却\n\n\n\n\n4.1 費用処理と資産計上の違い\n現金100を支出し、耐用年数5年、残存価額ゼロの設備を期首に取得した場合（定額法）。即時費用処理は比較のための仮想ケースであり、任意に選択できるわけではない。\n\n\n\n初年度への影響\n即時費用処理（仮想）\n資産計上\n\n\n\n\n費用\n100\n20\n\n\n期末設備簿価\n0\n80\n\n\n利益への影響\n−100\n−20\n\n\n現金増減\n−100\n−100\n\n\n\n資産計上は支出を消すのではなく、費用認識の時期を変える。初年度の利益やEBITDAが高く見えても、現金支出は生じている。\n参考書にある販売手数料も、IFRS 15では契約獲得の増分コストで回収が見込まれる場合、原則資産計上し、関連サービス等の移転に対応して償却する。償却期間が1年以内なら即時費用処理を認める実務上の便法がある。"
+    "section": "",
+    "text": "参考書は費用収益対応、発生時の費用認識、資産計上の三つを挙げる。費用収益対応は有用な考え方だが、対応させるためだけに資産の定義を満たさない支出を繰り延べることはできない。\n\n\n\n処理\n例\n認識時点\n\n\n\n\n収益と対応する費用\n売上原価\n商品販売時\n\n\n発生時の費用認識\n給与・電気代\nサービスを受けた期間\n\n\n資産計上と期間配分\n設備購入\n使用に応じ減価償却\n\n\n\n\n\n現金100を支出し、耐用年数5年、残存価額ゼロの設備を期首に取得した場合（定額法）。即時費用処理は比較のための仮想ケースであり、任意に選択できるわけではない。\n\n\n\n初年度への影響\n即時費用処理（仮想）\n資産計上\n\n\n\n\n費用\n100\n20\n\n\n期末設備簿価\n0\n80\n\n\n利益への影響\n−100\n−20\n\n\n現金増減\n−100\n−100\n\n\n\n資産計上は支出を消すのではなく、費用認識の時期を変える。初年度の利益やEBITDAが高く見えても、現金支出は生じている。\n参考書にある販売手数料も、IFRS 15では契約獲得の増分コストで回収が見込まれる場合、原則資産計上し、関連サービス等の移転に対応して償却する。償却期間が1年以内なら即時費用処理を認める実務上の便法がある。"
   },
   {
     "objectID": "financial-statements-3-1.html#各種報告書",
     "href": "financial-statements-3-1.html#各種報告書",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "5 各種報告書",
-    "text": "5 各種報告書\n\n\n\n\n\n\n\n\n資料\n主な内容\n分析上の使い方\n\n\n\n\nForm 10-K\n年次報告、監査済財務諸表、事業・リスク、MD&A\n年次業績、会計方針、債務の注記\n\n\nAnnual Report\n株主向け年次報告\n経営戦略、業績の概観\n\n\nForm 10-Q\n四半期報告、未監査の中間財務諸表\n直近業績、流動性。通常は監査人のレビュー対象\n\n\nProxy Statement\n株主総会議案、役員報酬\n経営陣のインセンティブ、ガバナンス\n\n\nRegistration Statement\n証券募集・登録に関する情報（S-1等）\n資本構成、資金使途、リスク\n\n\n\n米国国内発行体を想定した整理である。外国民間発行体では20-F、6-K等が用いられる場合がある。Annual Reportと10-Kは常に別の文書というわけではない。"
+    "section": "",
+    "text": "資料\n主な内容\n分析上の使い方\n\n\n\n\nForm 10-K\n年次報告、監査済財務諸表、事業・リスク、MD&A\n年次業績、会計方針、債務の注記\n\n\nAnnual Report\n株主向け年次報告\n経営戦略、業績の概観\n\n\nForm 10-Q\n四半期報告、未監査の中間財務諸表\n直近業績、流動性。通常は監査人のレビュー対象\n\n\nProxy Statement\n株主が議決権行使のために必要な情報（株主総会議案、役員報酬）\n経営陣のインセンティブ、ガバナンス\n\n\nRegistration Statement\n証券募集・登録に関する情報（S-1等）\n資本構成、資金使途、リスク\n\n\n\n上記のうち、US SECへの提出義務がある資料は、①Form 10-Kと、②Proxy Statementの二つ。\n例えば、United Rentalsの場合だと、\n①Form 10-K（Annual Report内）\n②Proxy Statement"
   },
   {
     "objectID": "financial-statements-3-1.html#監査報告書auditors-report",
     "href": "financial-statements-3-1.html#監査報告書auditors-report",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "6 監査報告書（Auditor’s report）",
-    "text": "6 監査報告書（Auditor’s report）\n監査は財務諸表に重要な虚偽表示がないことについて合理的保証を得るための手続であり、企業の健全性や支払能力を保証するものではない。\n\n\n\n\n\n\n\n\n意見\n英語\n意味\n\n\n\n\n無限定適正意見\nUnqualified / Unmodified opinion\n重要な点において適正に表示されている\n\n\n限定付適正意見\nQualified opinion\n特定の重要な事項を除けば適正\n\n\n不適正意見\nAdverse opinion\n虚偽表示の影響が重要かつ広範で全体として適正でない\n\n\n意見不表明\nDisclaimer of opinion\n十分な証拠を得られず、潜在的影響が重要かつ広範である等のため意見を表明できない\n\n\n\n\n\n\n\n\nflowchart LR\n    A[重要な監査上の問題] --&gt; B{問題の性質}\n    B --&gt;|虚偽表示| C{影響が広範か}\n    B --&gt;|証拠不足| D{潜在的影響が広範か}\n    C --&gt;|はい| E[不適正意見]\n    D --&gt;|はい| F[意見不表明]\n    C --&gt;|いいえ| G[限定付適正意見]\n    D --&gt;|いいえ| G\n    classDef n fill:#e1eaf5,stroke:#8ca4c0,color:#253c55\n    classDef w fill:#f8e9d6,stroke:#c6a171,color:#62451f\n    classDef s fill:#f4deda,stroke:#c78b80,color:#73382e\n    class A,B,C,D n\n    class G w\n    class E,F s\n\n\n\n\n\n\n上図は重要な問題がある場合の一般的な整理（ISA型の説明）であり、各国の監査基準の詳細は異なる。参考書の例題では会計原則からの特定の逸脱に対して Qualified opinion が正答だが、影響が広範なら不適正意見となり得る。Modified opinion は限定付・不適正・意見不表明を含む総称として使われるため、Qualified opinion と完全な同義語ではない。\n無限定適正意見でも継続企業の前提に関する記載や重要な監査事項（KAM/CAM）が存在し得る。クレジット分析では流動性や借換えリスクにも着目する。"
+    "section": "",
+    "text": "監査は財務諸表に重要な虚偽表示がないことについて合理的保証を得るための手続であり、財務諸表の正確性について絶対的な保証をするものではない。\n米国では、SOX法（Sarbanes-Oxley Act）に基づいて、企業の内部統制システムの有効性について意見を表明する。\n\n\n\n\n\n\n\n\n意見\n英語\n意味\n\n\n\n\n無限定適正意見\nUnqualified / Unmodified Opinion\n重要な点において適正に表示されている\n\n\n限定意見\nQualified Opinion\n特定の重要な事項を除けば適正\n（e.g., 一部分のみ会計基準を満たしていない場合）\n\n\n不適正意見\nAdverse Opinion\n虚偽表示の影響が重要かつ広範で全体として適正でない\n\n\n意見差控え\nDisclaimer of Opinion\n十分な証拠を得られず、潜在的影響が重要かつ広範である等のため意見を表明できない\n\n\n\n\n\n\n\n\nflowchart LR\n    A[重要な監査上の問題] --&gt; B{問題の性質}\n    B --&gt;|虚偽表示| C{影響が広範か}\n    B --&gt;|証拠不足| D{潜在的影響が広範か}\n    C --&gt;|はい| E[不適正意見]\n    D --&gt;|はい| F[意見不表明]\n    C --&gt;|いいえ| G[限定付適正意見]\n    D --&gt;|いいえ| G\n    classDef n fill:#e1eaf5,stroke:#8ca4c0,color:#253c55\n    classDef w fill:#f8e9d6,stroke:#c6a171,color:#62451f\n    classDef s fill:#f4deda,stroke:#c78b80,color:#73382e\n    class A,B,C,D n\n    class G w\n    class E,F s\n\n\n\n\n\n\n無限定適正意見でも継続企業の前提に関する記載や重要な監査事項（KAM/CAM）が存在し得る。\n例えば、"
   },
   {
     "objectID": "financial-statements-3-1.html#ifrsとus-gaapの比較",
     "href": "financial-statements-3-1.html#ifrsとus-gaapの比較",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "7 IFRSとUS GAAPの比較",
-    "text": "7 IFRSとUS GAAPの比較\n参考書pp.189–190の比較表を基に、一般的な非金融企業を想定して整理する。\n\n\n\n\n\n\n\n\n項目\nUS GAAP\nIFRS（IFRS 18適用前）\n\n\n\n\n基準設定主体\nFASB\nIASB\n\n\n基本的特徴\n比較的詳細な規定\n比較的原則重視\n\n\n支払利息のCF区分\n営業（一般的な支払利息）\n営業または財務\n\n\n在庫評価\nFIFO、LIFO、平均原価法等\nFIFO、加重平均法等（LIFO不可）\n\n\n開発費\n原則費用処理（ソフトウェア等の例外あり）\nIAS 38の要件を満たす開発費は資産計上\n\n\n棚卸資産評価損の戻入れ\n原則不可\n要件を満たせば当初評価損の範囲内で戻入れ\n\n\n\n「ルールベース／原則ベース」は相対的な特徴であり、どちらにも原則と詳細規定がある。IFRSでも研究費は原則費用処理であり、開発費とは区別する。\n\n\n\n\n\n\n重要基準改正の補足\n\n\n\nIFRS 18は2027年1月1日以後開始する年次報告期間から適用される（早期適用可）。関連するIAS 7改正により、特定の主要事業活動を持たない企業では支払利息・支払配当は財務CF、受取利息・受取配当は投資CFに分類される。金融機関等には別途規定がある。参考書の比較表はIFRS 18適用前の整理として読む。\n\n\n開発支出を資産計上する企業と費用処理する企業では、同じ支出でも営業利益、EBITDA、資産残高が異なり得る。在庫評価方法の違いはグロスマージンや運転資本にも影響する。企業比較では会計方針・注記を確認し、必要に応じて調整する。"
-  },
-  {
-    "objectID": "financial-statements-3-1.html#理解度チェック",
-    "href": "financial-statements-3-1.html#理解度チェック",
-    "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "8 理解度チェック",
-    "text": "8 理解度チェック\n\n借入金100を受け取った場合、資産・負債・収益はどう変化するか。\n年間保守料120を一括で受け取り、3か月間均等にサービスを提供した場合、累計売上高と契約負債はいくらか。\n契約資産と売掛金の本質的な違いは何か。\n開発支出を資産計上した企業の初年度利益が高い場合、現金創出力も高いと判断できるか。\n無限定適正意見は債務返済能力を保証するか。\n\n\n\n\n\n\n\nヒント解答・解説\n\n\n\n\n\n\n資産＋100、負債＋100、収益ゼロ。\n累計売上高30、契約負債90。\n対価への権利に時間の経過以外の条件が残るかどうか。\nできない。費用認識の時期と現金支出を区別する必要がある。\n保証しない。監査意見は財務諸表の適正表示に関するものである。"
+    "section": "",
+    "text": "項目\nUS GAAP\nIFRS\n\n\n\n\n基準設定主体\nFASB\n（Financial Accounting Standards Board）\nIASB\n（International Accounting Standards Board）\n\n\n基本的特徴\n比較的詳細な規定（Rules）\n比較的原則重視（Principles）\n\n\n支払利息のCF区分\n営業キャッシュフロー\n営業キャッシュフローまたは財務キャッシュフロー\n\n\n在庫評価\nFIFO、LIFO、平均原価法等\nFIFO、加重平均法等（LIFO不可）\n\n\n開発費\n原則費用処理\nIAS 38の要件を満たす開発費は資産計上\n\n\n棚卸資産評価損の戻入れ\n原則不可\n要件を満たせば当初評価損の範囲内で戻入れ"
   },
   {
     "objectID": "financial-statements-3-1.html#参考資料",
     "href": "financial-statements-3-1.html#参考資料",
     "title": "3-1 財務諸表 ― 財務分析の出発点",
-    "section": "9 参考資料",
-    "text": "9 参考資料\n\n勉強会参考資料「第3章 会計・財務分析」3-1 財務諸表、pp.188–192（添付画像。書名・版は未確認）。\nIFRS Foundation: IFRS 15 Revenue from Contracts with Customers\nAASB: AASB 15（IFRS 15対応、特に第9、22–38、50–59、91–94、105–108項）\nPCAOB: AS 3101 / AS 3105\nKPMG: Inventory accounting: IFRS Accounting Standards vs US GAAP\nIFRS Foundation: IFRS 18 Presentation and Disclosure in Financial Statements"
+    "section": "",
+    "text": "勉強会参考資料「第3章 会計・財務分析」3-1 財務諸表、pp.188–192（添付画像。書名・版は未確認）。\nIFRS Foundation: IFRS 15 Revenue from Contracts with Customers\nAASB: AASB 15（IFRS 15対応、特に第9、22–38、50–59、91–94、105–108項）\nPCAOB: AS 3101 / AS 3105\nKPMG: Inventory accounting: IFRS Accounting Standards vs US GAAP\nIFRS Foundation: IFRS 18 Presentation and Disclosure in Financial Statements"
   },
   {
     "objectID": "cash-flows-3-4.html",
     "href": "cash-flows-3-4.html",
     "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
     "section": "",
-    "text": "参考資料の3-4（pp.198–203）に沿って、キャッシュフローの分類と、発生主義で作成されたPL・BSから現金収支を求める考え方を整理する。"
+    "text": "キャッシュフロー計算書は、一定期間に企業がどのように現金を獲得し、何に使用したかを示す。PLが収益と費用の発生を記録するのに対し、CFは現金収支を記録する。\n\n\n\n\n\n\n\n\n区分\n英語\n主な内容\n\n\n\n\n営業キャッシュフロー\nCash Flow from Operations（CFO）\n売上代金の回収、仕入代金・給与・税金の支払い\n\n\n投資キャッシュフロー\nCash Flow from Investing（CFI）\n固定資産の購入・売却、企業買収等\n\n\n財務キャッシュフロー\nCash Flow from Financing（CFF）\n借入・社債発行、借入返済、株式発行、自己株買取、配当\n\n\n\n\\[\n\\text{Change in the cash account}=CFO+CFI+CFF\n\\]\n\\[\n\\text{Ending cash balance}=\\text{Beginning cash}+\\text{Change in the cash account}\n\\]"
   },
   {
     "objectID": "cash-flows-3-4.html#statement-of-cash-flowsキャッシュフロー計算書",
     "href": "cash-flows-3-4.html#statement-of-cash-flowsキャッシュフロー計算書",
     "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
-    "section": "1 Statement of Cash Flows（キャッシュフロー計算書）",
-    "text": "1 Statement of Cash Flows（キャッシュフロー計算書）\nキャッシュフロー計算書は、一定期間に企業がどのように現金を獲得し、何に使用したかを示す。PLが収益と費用の発生を記録するのに対し、CFは現金収支を記録する。\n\n\n\n\n\n\n\n\n区分\n英語\n主な内容\n\n\n\n\n営業キャッシュフロー\nCash Flow from Operations（CFO）\n売上代金の回収、仕入代金・給与・税金の支払い\n\n\n投資キャッシュフロー\nCash Flow from Investing（CFI）\n固定資産の購入・売却、企業買収等\n\n\n財務キャッシュフロー\nCash Flow from Financing（CFF）\n借入・社債発行、借入返済、株式発行、自己株買取、配当\n\n\n\n\\[\n\\text{Ending cash balance}=\\text{Beginning cash}+CFO+CFI+CFF\n\\]\n為替換算による影響等は上式では省略している。実際の財務諸表では現金及び現金同等物の範囲にも注意する。\n\n\n\n\n\nflowchart LR\n    A[期首現金 50] --&gt; B[営業 CF +100] --&gt; C[投資 CF ▲70] --&gt; D[財務 CF +20] --&gt; E[期末現金 100]\n    classDef cash fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef op fill:#dcefe5,stroke:#78a991,color:#254e40\n    classDef inv fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef fin fill:#e9e0f2,stroke:#a58bbd,color:#513d69\n    class A,E cash\n    class B op\n    class C inv\n    class D fin\n\n\n\n\n\n\n現金が増加していても、営業活動から現金を獲得したとは限らない。借入による現金増加はCFFであり、企業の本業の収益力を示すものではない。"
+    "section": "",
+    "text": "キャッシュフロー計算書は、一定期間に企業がどのように現金を獲得し、何に使用したかを示す。PLが収益と費用の発生を記録するのに対し、CFは現金収支を記録する。\n\n\n\n\n\n\n\n\n区分\n英語\n主な内容\n\n\n\n\n営業キャッシュフロー\nCash Flow from Operations（CFO）\n売上代金の回収、仕入代金・給与・税金の支払い\n\n\n投資キャッシュフロー\nCash Flow from Investing（CFI）\n固定資産の購入・売却、企業買収等\n\n\n財務キャッシュフロー\nCash Flow from Financing（CFF）\n借入・社債発行、借入返済、株式発行、自己株買取、配当\n\n\n\n\\[\n\\text{Change in the cash account}=CFO+CFI+CFF\n\\]\n\\[\n\\text{Ending cash balance}=\\text{Beginning cash}+\\text{Change in the cash account}\n\\]"
   },
   {
     "objectID": "cash-flows-3-4.html#営業キャッシュフローcfo",
     "href": "cash-flows-3-4.html#営業キャッシュフローcfo",
     "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
     "section": "2 営業キャッシュフロー（CFO）",
-    "text": "2 営業キャッシュフロー（CFO）\n\n2.1 当期利益からCFOへの調整\n間接法（Indirect method）では、当期利益を出発点として、現金収支を伴わない損益、投資・財務活動に関係する損益、運転資金の増減を調整する。\n\n\n\n\n\n\n\n\n項目\nCFOへの調整\n理由\n\n\n\n\n当期利益\n出発点\n発生主義による利益\n\n\nNon-cash expense（減価償却ほか）\n＋\n当期の現金支出を伴わない費用\n\n\nCapital gain（売却益）\n▲\n固定資産の売却収入はCFIに計上\n\n\nCapital loss（売却損）\n＋\n同上\n\n\nWorking capital（運転資金増減）\n±\n収益・費用の認識と現金収支の時期の差\n\n\n\n\n\n2.2 減価償却費を加算する理由\n設備100を現金で購入し、5年間で定額償却する場合、購入時にCFIが100減少する。その後の減価償却費20は毎年PLに計上されるが、その時点で新たな現金支出は生じない。\n\n\n\n取引\nPLへの影響\nCFOへの影響\nCFIへの影響\n\n\n\n\n設備購入\n0\n0\n▲100\n\n\n年間減価償却\n▲20\n0\n0\n\n\n\n税効果を除く。間接法では当期利益に含まれる減価償却費20を加算して、現金支出を伴わない費用の影響を取り消す。減価償却そのものが現金を生むわけではない。\n\n\n2.3 運転資金（Working capital）の増減\nここでは現金や有利子負債を除く営業関連の資産・負債を考える。例えば売掛金・在庫・買掛金に限定すれば、営業運転資金は次式で表せる。\n\\[\nWC=AR+Inventory-AP\n\\]\n\\[\n\\text{CFOへの調整}=-\\Delta AR-\\Delta Inventory+\\Delta AP\n\\]\n\n\n\n勘定科目\n増加時のCFO調整\n減少時のCFO調整\n理由\n\n\n\n\n売掛金（Accounts receivable）\n▲\n＋\n売上と回収の差\n\n\n在庫（Inventory）\n▲\n＋\n仕入と売上原価の差\n\n\n買掛金（Accounts payable）\n＋\n▲\n仕入と支払いの差\n\n\n未払賃金・未払税金等\n＋\n▲\n費用計上と支払いの差\n\n\n\n例えば原価60の商品を100で掛け売りしたとき、利益は40増加するが、販売時点の現金収支はゼロである。\n\n\n\n借方（Debit）\n貸方（Credit）\n\n\n\n\n売掛金 100\n売上高 100\n\n\n売上原価 60\n在庫 60\n\n\n\n間接法では当期利益40から売掛金増加100を差し引き、在庫減少60を加算するため、CFOは0となる。商品購入時の現金支出は別の取引として扱う。\n\n\n\n\n\nflowchart LR\n    A[当期利益 40] --&gt; B[売掛金増加 ▲100] --&gt; C[在庫減少 +60] --&gt; D[CFO 0]\n    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef adj fill:#e2eaf4,stroke:#839fbe,color:#294662\n    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40\n    class A pl\n    class B,C adj\n    class D cf\n\n\n\n\n\n\n売掛金や在庫が増加する理由には売上成長と回収遅延・過剰在庫の両方がある。CFOの悪化を分析する際は、残高の増加率を売上高や売上原価の伸びと比較する必要がある。\n\n\n2.4 キャッシュフロー分類におけるU.S.GAAPとIFRSの差（利息・配当金）\n図表3-8の整理（IFRS 18適用前）。\n\n\n\n項目\nU.S.GAAP\nIFRS\n\n\n\n\n受取利息・受取配当金\n営業C/F\n営業C/F or 投資C/F\n\n\n支払利息\n営業C/F\n営業C/F or 財務C/F\n\n\n支払配当金\n財務C/F\n営業C/F or 財務C/F\n\n\n\n例えば支払利息控除前のCFOが100、支払利息20の場合、営業CFに分類すればCFOは80、財務CFに分類すればCFOは100となる。現金収支の合計は変わらないため、企業間比較では分類を揃える必要がある。\n\n\n\n\n\n\nノートIFRS 18による変更（補足）\n\n\n\n2027年1月1日以降開始する事業年度から適用されるIFRS 18（早期適用可）に伴い、IAS 7も改正される。一般的な事業会社では受取利息・受取配当金は投資CF、支払利息・支払配当金は財務CFとなる。また間接法の出発点は営業利益となる。特定の主要事業活動を有する企業には別の取扱いがある。上表は適用前の基準に基づく。"
+    "text": "2 営業キャッシュフロー（CFO）\n\n2.1 当期利益からCFOへの調整\n間接法（Indirect method）では、当期利益を出発点として、現金収支を伴わない損益、投資・財務活動に関係する損益、運転資金の増減を調整する。\n・減価償却費 間接法では、現金支出を伴わない費用である減価償却費を足し戻す。 ←例えば、設備100を現金で購入し、5年間で定額償却する場合、購入時にCFIが100減少する。その後の減価償却費20は毎年PLに計上されるが、その時点で新たなキャッシュアウトは発生しないため、足し戻し。\n\n\n2.2 運転資金（Working capital）の増減\n\\[\nWC=AR+Inventory-AP\n\\]\n\\[\n\\text{CFOへの調整}=-\\Delta AR-\\Delta Inventory+\\Delta AP\n\\]\n\n\n\n勘定科目\n増加時のCFO調整\n減少時のCFO調整\n理由\n\n\n\n\n売掛金（Accounts receivable）\n▲\n＋\n売上と回収の差\n\n\n在庫（Inventory）\n▲\n＋\n仕入と売上原価の差\n\n\n買掛金（Accounts payable）\n＋\n▲\n仕入と支払いの差\n\n\n未払賃金・未払税金等\n＋\n▲\n費用計上と支払いの差\n\n\n\n売掛金や在庫が増加する理由には売上成長と売掛回収の遅延や過剰在庫の両面がある。CFOの悪化を分析する際は、高成長等のポジティブな要因かどうかを見極める必要がある。また、卸売の企業はキャッシュコンバージョンサイクルをWorking Capitalの増減とともに確認する必要がある。\n\n\n2.3 キャッシュフロー分類におけるU.S.GAAPとIFRSの差（利息・配当金）\n図表3-8の整理（IFRS 18適用前）。\n\n\n\n項目\nU.S.GAAP\nIFRS\n\n\n\n\n受取利息・受取配当金\n営業C/F\n営業C/F or 投資C/F\n\n\n支払利息\n営業C/F\n営業C/F or 財務C/F\n\n\n支払配当金\n財務C/F\n営業C/F or 財務C/F\n\n\n\n例えば支払利息控除前のCFOが100、支払利息20の場合、営業CFに分類すればCFOは80、財務CFに分類すればCFOは100となる。現金収支の合計は変わらないため、企業間比較では分類を揃える必要がある。"
   },
   {
     "objectID": "cash-flows-3-4.html#投資キャッシュフローcfi",
     "href": "cash-flows-3-4.html#投資キャッシュフローcfi",
     "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
     "section": "3 投資キャッシュフロー（CFI）",
-    "text": "3 投資キャッシュフロー（CFI）\n\n＋ Sale’s proceeds from fixed assets（資産売却）\n▲ Acquisition of fixed assets（固定資産購入）\n\n固定資産を売却したとき、PLには売却価額と帳簿価額の差額が売却損益として計上される。一方、CFIには実際に受け取った売却代金の全額が計上される。\n例えば、帳簿価額70の設備を100で現金売却した場合の仕訳は以下のとおり（税金等を除く）。\n\n\n\n借方\n貸方\n\n\n\n\n現金 100\n固定資産 70\n\n\n\n固定資産売却益 30\n\n\n\n\n\n\n\n\nflowchart LR\n    A[固定資産売却代金 100] --&gt; B[帳簿価額 70]\n    A --&gt; C[売却益 30]\n    C --&gt; D[PL 当期利益に +30]\n    D --&gt; E[間接法 CFOで ▲30]\n    A --&gt; F[CFIに +100]\n    classDef asset fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef pl fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef cf fill:#dcefe5,stroke:#78a991,color:#254e40\n    class A,B asset\n    class C,D pl\n    class E,F cf\n\n\n\n\n\n\n売却益30をCFOから除外するのは、売却代金100をCFIに計上するためであり、売却益が存在しなかったという意味ではない。\nCFIがマイナスであっても、それだけで悪いとは判断できない。維持更新投資と成長投資では将来のCFへの意味が異なる。"
+    "text": "3 投資キャッシュフロー（CFI）\n＋ Sale’s proceeds from fixed assets（資産売却） - Acquisition of fixed assets（固定資産購入）\n固定資産を売却したとき、PLには売却価額と帳簿価額の差額が売却損益として計上される。一方、CFIは実際に受け取った売却代金の全額が計上される。\nNZAMでは、投資キャッシュフローはCapExと事業買収・売却に分け、CapExはMaintenance CapExとGrowth CapExに分けて考えることが多い。ストレスシナリオを想定した際に、Growth CapExは削ることができるとの想定。"
   },
   {
     "objectID": "cash-flows-3-4.html#財務キャッシュフローcff",
     "href": "cash-flows-3-4.html#財務キャッシュフローcff",
     "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
     "section": "4 財務キャッシュフロー（CFF）",
-    "text": "4 財務キャッシュフロー（CFF）\n\n\n\nキャッシュイン\nキャッシュアウト\n\n\n\n\n借入・社債発行\n借入返済\n\n\n株式発行\n自己株買取\n\n\n\n現金配当\n\n\n\n借入で100の現金を受け取っても収益は発生しない。また、借入元本100を返済しても費用は発生しない。いずれも現金と負債の増減としてBSに反映される。\n元本返済と支払利息を区別することが重要である。前者は負債の減少であり、後者は資金調達に伴う費用である。なお、株式を対価とする買収や現金支出を伴わないリース開始などの非資金取引は、当初のCFには計上されない。"
+    "text": "4 財務キャッシュフロー（CFF）\n\n\n\nキャッシュイン\nキャッシュアウト\n\n\n\n\n借入・社債発行\n借入返済\n\n\n株式発行\n自己株買取\n\n\n\n現金配当\n\n\n\n財務キャッシュフローでは、企業（あるいはPEスポンサー）の財務政策の積極性を確認。また、プロジェクション作成時には配当は毎年据え置きもしくは業績連動で増加する仮定を置き、自社株買いはストレス時に停止する仮定を置くことが多い。"
   },
   {
     "objectID": "cash-flows-3-4.html#直接法direct-methodと間接法indirect-method",
     "href": "cash-flows-3-4.html#直接法direct-methodと間接法indirect-method",
     "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
     "section": "5 直接法（Direct method）と間接法（Indirect method）",
-    "text": "5 直接法（Direct method）と間接法（Indirect method）\n直接法は売上債権の現金回収や仕入債務の現金支払いなどを個別に集計する。間接法は利益を起点として、非現金費用や運転資金の増減等を調整する。同じ分類・範囲を前提とすれば、両者で求められるCFOは一致する。\n\n5.1 売上債権の現金回収（図表3-10）\n\n\n\n売上債権の増加要因\n売上債権の減少・期末残高\n\n\n\n\n期首売上債権\n売上債権の現金回収\n\n\n売上高\n期末売上債権\n\n\n\n\\[\n\\text{現金回収}=\\text{売上高}-\\Delta\\text{売上債権}\n\\]\n売上高100,000、売上債権増加1,000の場合、現金回収は99,000。売上として計上された金額のうち1,000はまだ回収されていない。\n\n\n5.2 在庫増減と仕入額の関係（図表3-11）\n\n\n\n在庫の増加要因\n在庫の減少・期末残高\n\n\n\n\n期首在庫\n売上原価\n\n\n仕入高\n期末在庫\n\n\n\n\\[\n\\text{仕入高}=\\text{売上原価}+\\Delta\\text{在庫}\n\\]\n売上原価40,000、在庫減少2,000の場合、仕入高は38,000。売上原価の一部は過年度に仕入れた在庫で賄われているため、当期仕入高は売上原価より小さい。\n\n\n5.3 仕入債務の現金支払い（図表3-12）\n\n\n\n仕入債務の減少・期末残高\n仕入債務の増加要因\n\n\n\n\n仕入債務の現金支払い\n期首仕入債務\n\n\n期末仕入債務\n仕入高\n\n\n\n\\[\n\\text{現金支払い}=\\text{仕入高}-\\Delta\\text{仕入債務}\n\\]\n仕入高38,000、仕入債務増加4,000の場合、現金支払いは34,000。\n\n\n\n\n\nflowchart LR\n    A[売上原価 40,000] --&gt;|在庫減少 2,000| B[仕入高 38,000]\n    B --&gt;|仕入債務増加 4,000| C[現金支払い 34,000]\n    classDef a fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef b fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef c fill:#dcefe5,stroke:#78a991,color:#254e40\n    class A a\n    class B b\n    class C c\n\n\n\n\n\n\nこれらの式は売掛金の貸倒れ、為替換算、買収による残高変動等を除いた単純化したケースである。実務ではBSの前期比だけで現金収支を正確に逆算できるとは限らない。\n\n\n5.4 直接法による営業キャッシュフローの例（図表3-9）\n単位：ドル。参考資料の数値を用いる。\n\n\n\n項目\n計算\n現金収支\n\n\n\n\n売上債権の現金回収\n100,000 − 1,000\n99,000\n\n\n仕入債務の現金支払い\n▲40,000 ＋ 2,000 ＋ 4,000\n▲34,000\n\n\n賃金現金支払い\n▲5,000 − 3,500\n▲8,500\n\n\n金利現金支払い\n▲1,000 ＋ 500\n▲500\n\n\n税金現金支払い\n▲20,000 ＋ 1,000 ＋ 5,000\n▲14,000\n\n\n営業キャッシュフロー\n\n42,000\n\n\n\n税金費用には繰延税金費用が含まれるため、この例では繰延税金負債増加5,000も加算して現金支払額を求めている。"
+    "text": "5 直接法（Direct method）と間接法（Indirect method）\n・直接法は売上債権の現金回収や仕入債務の現金支払いなどを個別に集計する。 ・間接法は当期純利益を起点として、非現金費用や運転資金の増減等を調整する。\nCFOは両者で一致するはず。\n\n5.1 直接法による営業キャッシュフローの例（図表3-9）\n単位：ドル。参考資料の数値を用いる。\n\n\n\n項目\n計算\n現金収支\n\n\n\n\n売上債権の現金回収\n100,000 − 1,000\n99,000\n\n\n仕入債務の現金支払い\n▲40,000 ＋ 2,000 ＋ 4,000\n▲34,000\n\n\n賃金現金支払い\n▲5,000 − 3,500\n▲8,500\n\n\n金利現金支払い\n▲1,000 ＋ 500\n▲500\n\n\n税金現金支払い\n▲20,000 ＋ 1,000 ＋ 5,000\n▲14,000\n\n\n営業キャッシュフロー\n\n42,000\n\n\n\n税金費用には繰延税金費用が含まれるため、この例では繰延税金負債増加5,000も加算して現金支払額を求めている。"
   },
   {
-    "objectID": "cash-flows-3-4.html#補足同じ取引を直接法間接法で計算する",
-    "href": "cash-flows-3-4.html#補足同じ取引を直接法間接法で計算する",
+    "objectID": "cash-flows-3-4.html#同じ取引を直接法間接法で計算する",
+    "href": "cash-flows-3-4.html#同じ取引を直接法間接法で計算する",
     "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
-    "section": "6 補足：同じ取引を直接法・間接法で計算する",
-    "text": "6 補足：同じ取引を直接法・間接法で計算する\n以下は両方式の関係を理解するための追加例。単位は任意、税金等は省略する。\n\n\n\nPL\n金額\nBSの増減\n金額\n\n\n\n\n売上高\n100\n売掛金増加\n15\n\n\n売上原価\n▲60\n在庫増加\n5\n\n\n賃金\n▲10\n買掛金増加\n8\n\n\n減価償却費\n▲10\n\n\n\n\n当期利益\n20\n\n\n\n\n\n\n\n\n直接法\n金額\n間接法\n金額\n\n\n\n\n現金回収（100−15）\n85\n当期利益\n20\n\n\n仕入支払い（60＋5−8）\n▲57\n減価償却費\n10\n\n\n賃金支払い\n▲10\n売掛金増加\n▲15\n\n\n\n\n在庫増加\n▲5\n\n\n\n\n買掛金増加\n8\n\n\nCFO\n18\nCFO\n18\n\n\n\n直接法では減価償却費が現金支出に含まれず、間接法では当期利益に加算して取り消される。運転資金の調整も両方式で実質的に同じことを行っている。"
+    "section": "6 同じ取引を直接法・間接法で計算する",
+    "text": "6 同じ取引を直接法・間接法で計算する\n以下は両方式の関係を理解するための追加例。単位は任意、税金等は省略する。\n\n\n\nPL\n金額\nBSの増減\n金額\n\n\n\n\n売上高\n100\n売掛金増加\n15\n\n\n売上原価\n▲60\n在庫増加\n5\n\n\n賃金\n▲10\n買掛金増加\n8\n\n\n減価償却費\n▲10\n\n\n\n\n当期利益\n20\n\n\n\n\n\n\n\n\n直接法\n金額\n間接法\n金額\n\n\n\n\n現金回収（100−15）\n85\n当期利益\n20\n\n\n仕入支払い（60＋5−8）\n▲57\n減価償却費\n10\n\n\n賃金支払い\n▲10\n売掛金増加\n▲15\n\n\n\n\n在庫増加\n▲5\n\n\n\n\n買掛金増加\n8\n\n\nCFO\n18\nCFO\n18\n\n\n\n直接法では減価償却費が現金支出に含まれず、間接法では当期利益に加算して取り消される。運転資金の調整も両方式で実質的に同じことを行っている。"
   },
   {
-    "objectID": "cash-flows-3-4.html#財務分析への応用",
-    "href": "cash-flows-3-4.html#財務分析への応用",
-    "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
-    "section": "7 財務分析への応用",
-    "text": "7 財務分析への応用\n\n\n\n\n\n\n\nCFの動き\n確認したいこと\n\n\n\n\n利益増加・CFO減少\n売掛金・在庫の増加、利益の現金化\n\n\nCFO増加・買掛金急増\n支払条件の変更、支払遅延、サプライヤーファイナンス\n\n\nCFIの大幅なマイナス\n維持更新投資、成長投資、買収の内訳\n\n\nCFFの大幅なプラス\n外部調達への依存、借換え、新規資金調達\n\n\n\nクレジット分析では、CFOから設備投資や利払い等を控除した後に、債務返済に充当できる現金がどれだけ残るかが重要になる。次節3-5ではFCFFとFCFEを扱う。"
+    "objectID": "accounting-entries-3-2.html",
+    "href": "accounting-entries-3-2.html",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "",
+    "text": "参考資料の3-2（pp.192–194）に対応する。仕訳は取引を記録する手段であると同時に、BSとPLから現金収支を推定するための基礎でもある。以下の計算例は独自に設定したものである。"
   },
   {
-    "objectID": "cash-flows-3-4.html#理解度チェック",
-    "href": "cash-flows-3-4.html#理解度チェック",
-    "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
-    "section": "8 理解度チェック",
-    "text": "8 理解度チェック\n\n減価償却費を間接法で加算するのはなぜか。\n売上高300,000、売掛金が20,000減少した場合、現金回収額はいくらか（参考資料p.202–203）。\n売上原価60、在庫増加10、買掛金減少5の場合、仕入先への現金支払額はいくらか。\n帳簿価額80の設備を100で現金売却した場合、売却益に対する間接法のCFO調整額とCFIはいくらか。\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\n当期の現金支出を伴わない費用を取り消すため。\n320,000。過年度の売上債権も回収している。\n75（60＋10＋5）。\nCFO調整▲20、CFI＋100（税効果を除く）。"
+    "objectID": "accounting-entries-3-2.html#assets-liabilities-equity",
+    "href": "accounting-entries-3-2.html#assets-liabilities-equity",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "1 Assets = Liabilities + Equity",
+    "text": "1 Assets = Liabilities + Equity\n\\[\nAssets=Liabilities+Equity\n\\]\n資産は企業が支配する経済的資源、負債と資本はその資産に対する請求権を表す。借入による資金調達では資産と負債が増え、出資による資金調達では資産と資本が増える。どちらも収入（Revenue）ではない。\n\n\n\n取引\n資産\n負債\n資本\n\n\n\n\n現金100を出資\n+100\n—\n+100\n\n\n銀行から60を借入\n+60\n+60\n—\n\n\n現金40で設備購入\n増減なし（内訳が変化）\n—\n—\n\n\n借入元本20を返済\n▲20\n▲20\n—"
   },
   {
-    "objectID": "cash-flows-3-4.html#参考資料",
-    "href": "cash-flows-3-4.html#参考資料",
-    "title": "3-4 キャッシュフロー ― 利益と現金収支の関係",
-    "section": "9 参考資料",
-    "text": "9 参考資料\n\n勉強会参考資料「3-4 キャッシュフロー」pp.198–203、図表3-8～3-12。\nIFRS Foundation – IAS 7 Statement of Cash Flows\nIFRS Foundation – IFRS 18 Project Summary"
+    "objectID": "accounting-entries-3-2.html#借方debitと貸方credit",
+    "href": "accounting-entries-3-2.html#借方debitと貸方credit",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "2 借方（Debit）と貸方（Credit）",
+    "text": "2 借方（Debit）と貸方（Credit）\n借方と貸方はそれぞれ勘定の左側・右側を意味し、現金の流入・流出を意味するわけではない。\n\n\n\n勘定の種類\n借方（Debit）\n貸方（Credit）\n\n\n\n\n資産（Assets）\n増加\n減少\n\n\n負債（Liabilities）\n減少\n増加\n\n\n資本（Equity）\n減少\n増加\n\n\n収入（Revenue）\n減少\n増加\n\n\n費用（Expenses）\n増加\n減少\n\n\n\n収入は利益を通じて資本を増加させ、費用は資本を減少させる。この関係を理解すれば、収入と費用の記入方向も貸借対照表の構造から理解できる。\n\n2.1 主な勘定科目\n\n\n\n英語\n日本語\n区分\n\n\n\n\nCash\n現金\n資産\n\n\nAccounts receivable（A/R）\n売掛金\n資産\n\n\nInventory\n在庫\n資産\n\n\nPlant and equipment\n建物機械\n資産\n\n\nAccounts payable（A/P）\n買掛金\n負債\n\n\nBonds\n社債\n負債\n\n\nRetained earnings\n未処分利益（利益剰余金）\n資本\n\n\nSales\n売上\n収入\n\n\nCost of goods sold（COGS）\n売上原価\n費用"
+  },
+  {
+    "objectID": "accounting-entries-3-2.html#仕訳で会計事象を把握する",
+    "href": "accounting-entries-3-2.html#仕訳で会計事象を把握する",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "3 仕訳で会計事象を把握する",
+    "text": "3 仕訳で会計事象を把握する\n商品を80で掛仕入し、120で掛売上するケースを考える。以下では継続記録法を使用する。税金等は省略。\n\n\n\n取引\n借方\n貸方\n\n\n\n\n掛仕入\n在庫 80\n買掛金 80\n\n\n掛売上\n売掛金 120\n売上 120\n\n\n販売した商品の原価振替\n売上原価 80\n在庫 80\n\n\n売上代金回収\n現金 120\n売掛金 120\n\n\n仕入代金支払\n買掛金 80\n現金 80\n\n\n\n仕入（Purchase）勘定を使用する期末一括法では仕入時に仕入を借方に記録し、期末に在庫と売上原価を整理する。継続記録法とは記録のタイミングが異なるが、適切に処理すれば同じ期末在庫と売上原価になる。\n\n\n\n\n\nflowchart LR\n    A[掛仕入] --&gt; B[在庫 80] --&gt; C[売上原価 80]\n    A --&gt; D[買掛金 80] --&gt; E[現金支払 80]\n    F[掛売上] --&gt; G[売掛金 120] --&gt; H[現金回収 120]\n    F --&gt; I[売上 120]\n    classDef asset fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef liability fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef profit fill:#e9e0f2,stroke:#a58bbd,color:#513d69\n    classDef cash fill:#dcefe5,stroke:#78a991,color:#254e40\n    class B,G asset\n    class D liability\n    class C,I profit\n    class E,H cash\n\n\n\n\n\n\n掛売上の時点で利益40が発生するが、現金は動かない。現金回収時に売上を再計上しないのは、すでに収入を認識しているためである。"
+  },
+  {
+    "objectID": "accounting-entries-3-2.html#在庫売掛金買掛金の増減をボックスで把握する",
+    "href": "accounting-entries-3-2.html#在庫売掛金買掛金の増減をボックスで把握する",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "4 在庫・売掛金・買掛金の増減をボックスで把握する",
+    "text": "4 在庫・売掛金・買掛金の増減をボックスで把握する\n\n4.1 在庫（Inventory）\n在庫の増加額は仕入と売上原価の差額である。期首・期末残高が分かれば、PLの売上原価から仕入を逆算できる。\n\n\n\n増加側\n減少側・残高\n\n\n\n\n期首在庫 200\n売上原価 800\n\n\n仕入 900\n期末在庫 300\n\n\n合計 1,100\n合計 1,100\n\n\n\n\\[\nPurchase=COGS+Ending\\ Inventory-Beginning\\ Inventory\n\\]\n在庫が100増加した場合、仕入は売上原価より100大きい。まだ販売していない商品にも資金を投じているからである。\n\n\n4.2 売掛金（Accounts receivable）\n\n\n\n増加側\n減少側・残高\n\n\n\n\n期首売掛金 150\n現金回収 1,130\n\n\n掛売上 1,200\n期末売掛金 220\n\n\n合計 1,350\n合計 1,350\n\n\n\n\\[\nCash\\ collections=Sales-\\Delta AR\n\\]\n\n\n4.3 買掛金（Accounts payable）\n\n\n\n減少側・残高\n増加側\n\n\n\n\n現金支払 940\n期首買掛金 140\n\n\n期末買掛金 100\n掛仕入 900\n\n\n合計 1,040\n合計 1,040\n\n\n\n\\[\nCash\\ payments=Purchase-\\Delta AP\n\\]\n買掛金が40減少した場合、当期仕入だけでなく過去の仕入代金も純額で40支払っているため、現金支払は仕入より40大きい。\nここで \\(\\Delta\\) は期末残高から期首残高を引いた値とする。上記は全取引を掛取引とし、貸倒れ・返品・為替換算・企業買収等による残高変動がない場合の簡略式である。"
+  },
+  {
+    "objectID": "accounting-entries-3-2.html#計算例仕入先に支払った現金",
+    "href": "accounting-entries-3-2.html#計算例仕入先に支払った現金",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "5 計算例：仕入先に支払った現金",
+    "text": "5 計算例：仕入先に支払った現金\n参考資料p.193–194と同じ解法を、独自の数値で確認する。\n\n\n\n項目\n期首\n期末\n\n\n\n\n在庫\n200\n300\n\n\n買掛金\n140\n100\n\n\n\n当期の売上原価は800とする。\n\n\n\n\n\nflowchart LR\n    A[売上原価 800] --&gt; B[在庫増加 100を加算] --&gt; C[仕入 900] --&gt; D[買掛金減少 40を加算] --&gt; E[現金支払 940]\n    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820\n    classDef result fill:#dcefe5,stroke:#78a991,color:#254e40\n    class A,C base\n    class B,D adj\n    class E result\n\n\n\n\n\n\n\\[\nCash\\ payments=COGS+\\Delta Inventory-\\Delta AP\n\\]\n\\[\n=800+(300-200)-(100-140)=940\n\\]\n売上原価800は販売した商品の取得原価であり、仕入代金の現金支払額ではない。ここが3-4の直接法・間接法につながる。"
+  },
+  {
+    "objectID": "accounting-entries-3-2.html#財務分析への応用",
+    "href": "accounting-entries-3-2.html#財務分析への応用",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "6 財務分析への応用",
+    "text": "6 財務分析への応用\n売掛金・在庫の増加は、売上成長による正常な資金需要の場合もあれば、回収遅延や過剰在庫の場合もある。買掛金の増加も取引拡大の結果とは限らず、支払条件の延長や資金繰り悪化を反映することがある。残高だけではなく売上高・売上原価・回転日数と合わせて確認する。"
+  },
+  {
+    "objectID": "accounting-entries-3-2.html#理解度チェック",
+    "href": "accounting-entries-3-2.html#理解度チェック",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "7 理解度チェック",
+    "text": "7 理解度チェック\n\n原価60の商品を100で掛売上したとき、利益と現金の増加額はそれぞれいくらか。\n売上原価500、在庫増加50、買掛金増加30の場合、仕入先への現金支払額はいくらか。\n売上1,000、売掛金減少80の場合、現金回収額はいくらか（他の残高変動なし）。\n\n\n\n\n\n\n\nノート解答・解説\n\n\n\n\n\n\n利益40、現金増加0。掛売上では売掛金が増加する。\n500 + 50 − 30 = 520。在庫増加分を仕入に加算し、未払いの増加分を控除する。\n1,080。過年度に認識した売掛金の回収が純額で80発生している。"
+  },
+  {
+    "objectID": "accounting-entries-3-2.html#参考資料",
+    "href": "accounting-entries-3-2.html#参考資料",
+    "title": "3-2 会計処理（仕訳） ― 勘定残高と現金収支",
+    "section": "8 参考資料",
+    "text": "8 参考資料\n\n学習用参考資料 3-2（pp.192–194、図表3-4）。書誌情報は手元の参考書を参照。"
   },
   {
     "objectID": "earnings-per-share-3-6.html",
@@ -364,18 +308,18 @@
     "text": "1株当たり利益（Earnings per share, EPS）は普通株主に帰属する利益を1株単位で示す指標である。企業全体の利益が増えていても、株式数がそれ以上に増加すればEPSは低下する。"
   },
   {
-    "objectID": "earnings-per-share-3-6.html#基本1株当り利益basic-eps",
-    "href": "earnings-per-share-3-6.html#基本1株当り利益basic-eps",
+    "objectID": "earnings-per-share-3-6.html#基本1株当たり利益basic-eps",
+    "href": "earnings-per-share-3-6.html#基本1株当たり利益basic-eps",
     "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "1 基本1株当り利益（Basic EPS）",
-    "text": "1 基本1株当り利益（Basic EPS）\n\\[\nBasic\\ EPS=\\frac{当期利益-優先配当}{加重平均株式数}\n\\]\n連結財務諸表では親会社の普通株主に帰属する利益を用いる。優先配当を控除するのは普通株主に帰属する利益だけを測るためであり、普通株式への配当は控除しない。累積型優先株式では当期に帰属する優先配当を考慮する。\n\n1.1 加重平均（発行済流通）株式数\n利益は期間のフローであるため、期末株式数ではなく、各株式が流通していた期間を反映する。自己株式（Treasury shares）は含めない。\n\n\n\n取引\n加重平均株式数への反映\n\n\n\n\n増資\n発行時点以降の期間で加重\n\n\n自己株買戻し\n取得時点以降の期間で控除\n\n\n株式配当（Stock dividend）\n期首に実施したものとして遡及調整\n\n\n株式分割（Stock splits）\n期首に実施したものとして遡及調整\n\n\n\n株式分割は資金調達ではなく、既存の持分を細分化する行為である。例えば2分割では株式数は2倍となるが企業全体の利益は変わらない。比較年度のEPSも同じ株式単位に調整する必要がある。\n\n\n1.2 図表3-16の計算例（p.211）\n期首500万株、3月末に8%の株式配当、6月末に100万株の増資を実施。\n\n\n\n期間\n分割・株式配当調整後の株式数\n期間割合\n加重株式数\n\n\n\n\n1～6月\n5,400,000\n6/12\n2,700,000\n\n\n7～12月\n6,400,000\n6/12\n3,200,000\n\n\n合計\n\n\n5,900,000\n\n\n\n\\[5,000,000\\times1.08+1,000,000\\times\\frac{6}{12}=5,900,000\\]"
+    "section": "1 基本1株当たり利益（Basic EPS）",
+    "text": "1 基本1株当たり利益（Basic EPS）\n\\[\nBasic\\ EPS=\\frac{当期利益-優先配当}{加重平均株式数}\n\\]\n連結財務諸表では親会社の普通株主に帰属する利益を用いる。優先配当を控除するのは普通株主に帰属する利益だけを測るためであり、普通株式への配当は控除しない。\n\n1.1 加重平均株式数\n自己株式（Treasury shares）は含めない。\n\n\n\n取引\n加重平均株式数への反映\n\n\n\n\n増資\n発行時点以降の期間で加重\n\n\n自己株買戻し\n取得時点以降の期間で控除\n\n\n株式配当（Stock dividend）\n期首に実施したものとして遡及調整\n\n\n株式分割（Stock splits）\n期首に実施したものとして遡及調整\n\n\n\n例題を参照。増資、自社株買いは均すイメージ。\n株式分割は資金調達ではなく、既存の持分を細分化する行為。例えば2分割では株式数は2倍となるが企業全体の利益は変わらない。比較年度のEPSも同じ株式単位に調整する必要がある。"
   },
   {
-    "objectID": "earnings-per-share-3-6.html#希薄後1株当り利益diluted-eps",
-    "href": "earnings-per-share-3-6.html#希薄後1株当り利益diluted-eps",
+    "objectID": "earnings-per-share-3-6.html#希薄後1株当たり利益diluted-eps",
+    "href": "earnings-per-share-3-6.html#希薄後1株当たり利益diluted-eps",
     "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "2 希薄後1株当り利益（Diluted EPS）",
-    "text": "2 希薄後1株当り利益（Diluted EPS）\n転換社債、転換権付優先株、ストックオプション等が普通株式に転換されると、既存株主の1株当り利益が低下する可能性がある。Diluted EPSはこの潜在的な希薄化を反映する指標である。\n\n\n\n証券\n分子の調整\n分母の調整\n\n\n\n\nストックオプション・ワラント\n原則なし\n自己株式法による純増株式数\n\n\n転換権付優先株\n転換により不要になる優先配当\n転換で増える株式数\n\n\n転換社債\n転換により不要になる税引後支払金利\n転換で増える株式数\n\n\n\n潜在株式が存在しない単純な資本構成（Simple capital structure）では両EPSは一致する。潜在株式が存在しても逆希薄化なら除外する。"
+    "section": "2 希薄後1株当たり利益（Diluted EPS）",
+    "text": "2 希薄後1株当たり利益（Diluted EPS）\n転換社債、転換権付優先株、ストックオプション等が普通株式に転換されると、既存株主の1株当り利益が低下する可能性がある。Diluted EPSはこの潜在的な希薄化を反映する指標である。\n\n\n\n証券\n分子の調整\n分母の調整\n\n\n\n\nストックオプション・ワラント\n原則なし\n自己株式法による純増株式数\n\n\n転換権付優先株\n転換により不要になる優先配当\n転換で増える株式数\n\n\n転換社債\n転換により不要になる税引後支払金利\n転換で増える株式数\n\n\n\n上記のものが存在しない単純な資本構成（Simple capital structure）ではBasic EPSとDiluted EPSは一致する。"
   },
   {
     "objectID": "earnings-per-share-3-6.html#treasury-stock-method自己株式法",
@@ -392,32 +336,11 @@
     "text": "4 If converted method（仮転換法）\n転換社債が期首（期中発行なら発行時）に普通株式へ転換されたと仮定する。負債が消滅するため支払金利も不要になるが、金利の節税効果も消える。そのため分子には税調整後の金利を加算する。\n計算例\n当期利益 $100,000、加重平均株式数10,000株。7月1日に額面 $100、クーポン7%の転換社債を2,000本発行。1本につき5株へ転換可能、税率40%。\n\\[\\begin{aligned}\n金利調整&=100\\times2,000\\times7\\%\\times\\frac{6}{12}\\times(1-0.4)=4,200\\\\\n株式数調整&=5\\times2,000\\times\\frac{6}{12}=5,000\\\\\nDiluted\\ EPS&=\\frac{100,000+4,200}{10,000+5,000}\\simeq6.95\n\\end{aligned}\\]\nBasic EPSは $10。株式への転換で利益が増える効果より株式数の増加の方が大きいため、分母が膨らみ、EPSは低下する。"
   },
   {
-    "objectID": "earnings-per-share-3-6.html#逆希薄化anti-dilution",
-    "href": "earnings-per-share-3-6.html#逆希薄化anti-dilution",
+    "objectID": "earnings-per-share-3-6.html#クレジット分析での利用",
+    "href": "earnings-per-share-3-6.html#クレジット分析での利用",
     "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "5 逆希薄化（Anti-dilution）",
-    "text": "5 逆希薄化（Anti-dilution）\n転換を仮定したEPSが増加する場合、その証券は希薄化計算から除外する。複数の潜在株式がある場合は希薄化効果の大きい順に検討する（継続事業利益を基準とする）。\n\n5.1 例題2（pp.214–215）\n普通株式200,000株、純益 $250,000、額面 $1,000・7%の転換社債2,000本（各25株へ転換）、税率40%。\n\n\n\n項目\n計算結果\n\n\n\n\nBasic EPS\n$1.25\n\n\nnumerator impact（税引後金利）\n$84,000\n\n\ndenominator impact（増加株式数）\n50,000株\n\n\n仮転換後EPS\n$1.336\n\n\n開示するDiluted EPS\n$1.25\n\n\n\n増分利益を増分株式数で割ると $1.68 であり、Basic EPS $1.25 より大きい。よって逆希薄化となる。"
-  },
-  {
-    "objectID": "earnings-per-share-3-6.html#財務分析への応用",
-    "href": "earnings-per-share-3-6.html#財務分析への応用",
-    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "5 財務分析への応用",
-    "text": "5 財務分析への応用\nEPS増加の要因は純利益増加と株式数減少に分解できる。自己株買戻しによるEPS改善が事業の収益力改善を伴っているとは限らない。転換社債は転換されれば債務が減る一方、株主には希薄化が生じる。クレジット分析では転換条件、現金決済条項、満期時の返済資金も確認する。"
-  },
-  {
-    "objectID": "earnings-per-share-3-6.html#理解度チェック",
-    "href": "earnings-per-share-3-6.html#理解度チェック",
-    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "7 理解度チェック",
-    "text": "7 理解度チェック\n\n期首100万株、10月初に20万株発行した場合の加重平均株式数は？\n株式分割を期首に遡及する理由は？\n平均株価 $30、行使価格 $15、オプション4,000株の純増株式数は？\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\n105万株。\n株式の計量単位の変更であり、資金調達による増加ではないため。\n2,000株。"
-  },
-  {
-    "objectID": "earnings-per-share-3-6.html#参考資料",
-    "href": "earnings-per-share-3-6.html#参考資料",
-    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "8 参考資料",
-    "text": "8 参考資料\n\n勉強会参考資料 3-6（pp.210–215）、図表3-16。"
+    "section": "5 クレジット分析での利用",
+    "text": "5 クレジット分析での利用\nデット投資家目線では、EPSの低下を受けた株価の下落はエクイティクッションの縮小につながる点でネガティブ。ただし、中核的な指標ではない。"
   },
   {
     "objectID": "fixed-assets-capitalization-3-9.html",
@@ -431,42 +354,21 @@
     "href": "fixed-assets-capitalization-3-9.html#取得費用",
     "title": "3-9 固定資産 ― その1（費用の資産計上）",
     "section": "1 取得費用",
-    "text": "1 取得費用\n取得コスト（Acquisition cost）には、購入代価だけでなく、資産を意図した用途で使用可能な状態にするための直接関連費用を含める。\n\n\n\n\n\n\n\n項目\n原則的な処理\n\n\n\n\n購入代価（Purchase price）\n資産計上\n\n\n還付されない販売税（Sales tax）\n資産計上\n\n\n仲介手数料（Finder’s fee）\n取得に直接関連する場合は資産計上\n\n\n据付・引取運賃\n資産計上\n\n\n建物の取壊し費用（Cost of razing old building）\n土地取得・整備に直接関連する場合など、事実関係に応じて判断\n\n\n操業開始後の通常の修繕費\n費用処理\n\n\n\n取得原価に含めるかは、支出が資産を使用可能な状態にするために必要であるかを基準に考える。通常の維持修繕と、能力の増強や耐用年数の延長をもたらす支出も区別する。"
-  },
-  {
-    "objectID": "fixed-assets-capitalization-3-9.html#支払利息の資産計上条件",
-    "href": "fixed-assets-capitalization-3-9.html#支払利息の資産計上条件",
-    "title": "3-9 固定資産 ― その1（費用の資産計上）",
-    "section": "2 支払利息の資産計上条件",
-    "text": "2 支払利息の資産計上条件\n一定の期間を要する自社使用資産の建設や、販売・賃貸を目的とした特別仕様の資産の製造では、適格な借入コストを取得原価に含める。U.S.GAAPとIFRSの双方に利息資産計上の規定があるが、対象資産や算定方法の細部は異なる。\n建設期間中の利息を資産計上する理由は、資産を使用可能な状態にするために必要な資金調達コストも取得コストの一部と捉えるためである。完成後の通常の支払利息は原則として費用となる。"
+    "text": "1 取得費用\n取得コスト（Acquisition cost）には、購入代価だけでなく、資産を意図した用途で使用可能な状態にするための直接関連費用を含める。\n\n\n\n\n\n\n\n項目\n原則的な処理\n\n\n\n\n購入代価（Purchase price）\n資産計上\n\n\n還付されない販売税（Sales tax）\n資産計上\n\n\n仲介手数料（Finder’s fee）\n取得に直接関連する場合は資産計上\n\n\n据付・引取運賃\n資産計上\n\n\n建物の取壊し費用（Cost of razing old building）\n土地取得・整備に直接関連する場合など、事実関係に応じて判断\n\n\n操業開始後の通常の修繕費\n費用処理\n\n\n\n取得原価に含めるかは、支出が資産を使用可能な状態にするために必要であるかを基準に考える。 ## 支払利息の資産計上条件\n一定の期間を要する自社使用資産の建設や、販売・賃貸を目的とした特別仕様の資産の製造では、適格な借入コストを取得原価に含める。U.S.GAAPとIFRSの双方に利息資産計上の規定があるが、対象資産や算定方法の細部は異なる。\n建設期間中の利息を資産計上する理由は、資産を使用可能な状態にするために必要な資金調達コストも取得コストの一部と捉えるためであり、完成後の通常の支払利息は原則として費用となる。"
   },
   {
     "objectID": "fixed-assets-capitalization-3-9.html#支払利息の資産計上額",
     "href": "fixed-assets-capitalization-3-9.html#支払利息の資産計上額",
     "title": "3-9 固定資産 ― その1（費用の資産計上）",
-    "section": "3 支払利息の資産計上額",
-    "text": "3 支払利息の資産計上額\n教科書の計算手順（p.225）は、主としてU.S.GAAPの回避可能利息の計算を理解するための枠組みとして整理する。\n\n平均累積支出額（Average accumulated expenditures）を算出。\n紐付き借入（Special borrowings）を特定。\nその他借入に対応する支出額を特定。\n紐付き借入に適用する利率で金利を計算。\nその他借入について加重平均利率を適用。\n合計額を実際に発生した利息と比較し、上限を適用。\n\n\n3.1 補足計算例\n建設期間1年、1月初に400、7月初に600を支出。紐付き借入500（年利6%）、その他借入1,000（年利8%）が通年存在すると仮定する。\n\\[平均累積支出額=400\\times1+600\\times\\frac{6}{12}=700\\]\n\\[回避可能利息=500\\times6\\%+200\\times8\\%=46\\]\n実際の利息は110（30＋80）であるため、資産計上額は46、費用処理額は64。\nIFRSのIAS 23では特定目的借入の実際の借入コストから一時運用収益を控除する方法などがあり、上記の計算を機械的に適用しない。"
+    "section": "2 支払利息の資産計上額",
+    "text": "2 支払利息の資産計上額\n\n平均累積支出額（Average accumulated expenditures）を算出。\n紐付き借入（Special borrowings）を特定。\nその他借入に対応する支出額を特定。\n紐付き借入に適用する利率で金利を計算。\nその他借入について加重平均利率を適用。\n合計額を実際に発生した利息と比較し、上限を適用。\n\n\n2.1 補足計算例\n建設期間1年、1月初に400、7月初に600を支出。紐付き借入500（年利6%）、その他借入1,000（年利8%）が通年存在すると仮定する。\n\\[平均累積支出額=400\\times1+600\\times\\frac{6}{12}=700\\]\n\\[資産計上金利=500\\times6\\%+200\\times8\\%=46\\]\n実際の利息は110（30＋80）であるため、資産計上額は46、費用処理額は64。"
   },
   {
-    "objectID": "fixed-assets-capitalization-3-9.html#費用の資産計上に伴う影響図表3-27",
-    "href": "fixed-assets-capitalization-3-9.html#費用の資産計上に伴う影響図表3-27",
+    "objectID": "fixed-assets-capitalization-3-9.html#費用の資産計上に伴う影響",
+    "href": "fixed-assets-capitalization-3-9.html#費用の資産計上に伴う影響",
     "title": "3-9 固定資産 ― その1（費用の資産計上）",
-    "section": "4 費用の資産計上に伴う影響（図表3-27）",
-    "text": "4 費用の資産計上に伴う影響（図表3-27）\n100の支出を直ちに費用処理する場合と、固定資産に計上して5年定額償却する場合を比較する。残存価額ゼロ、期首取得、税金なしと仮定する。\n\n\n\n項目\n資産計上\n費用処理\n\n\n\n\n初年度費用\n20\n100\n\n\n2～5年目の年間費用\n20\n0\n\n\n初年度末の資産残高\n80\n0\n\n\n5年間の累積費用\n100\n100\n\n\n初年度CFOへの影響\n0\n▲100\n\n\n初年度CFIへの影響\n▲100\n0\n\n\n初年度現金増減\n▲100\n▲100\n\n\n\n上表のCF分類は通常の固定資産取得支出を想定したもの。資産計上した利息そのもののCF分類は別途適用基準を確認する。\n\n\n\n\n\nflowchart LR\n A[\"支出100\"] --&gt; B[\"費用処理\"] --&gt; C[\"初年度に費用100\"]\n A --&gt; D[\"資産計上\"] --&gt; E[\"毎年減価償却20 × 5年\"]\n classDef blue fill:#dce8f5,stroke:#89a9cc,color:#294c75\n classDef amber fill:#f3e3cc,stroke:#c4a16e,color:#694c28\n classDef green fill:#dcece3,stroke:#88b29c,color:#285c46\n class A blue\n class B,C amber\n class D,E green\n\n\n\n\n\n\n\n4.1 財務比率への影響\n\n\n\n指標\n資産計上した場合の初年度の一般的な方向（費用処理との比較）\n\n\n\n\n当期利益・資本・総資産\n大きい\n\n\nDebt/Equity、Debt/Assets\n低い（債務額一定）\n\n\n総資産回転率\n低い（売上一定）\n\n\nROA、ROE\n改善する場合が多いが、分母・分子の変化次第\n\n\nEBIT/Interest expense\n利息資産計上により改善し得る\n\n\n\n後年度には減価償却費が発生するため、費用処理した場合より当期利益は低くなる（他の条件一定）。資産・資本の残高差は償却とともに縮小する。\n利息を資産計上するとPL上の支払金利が小さくなるため、Interest coverageが実際の利払い能力より良好に見えることがある。現金利払額や資産計上利息も確認する。"
-  },
-  {
-    "objectID": "fixed-assets-capitalization-3-9.html#理解度チェック",
-    "href": "fixed-assets-capitalization-3-9.html#理解度チェック",
-    "title": "3-9 固定資産 ― その1（費用の資産計上）",
-    "section": "5 理解度チェック",
-    "text": "5 理解度チェック\n\n取得した機械の据付費用は通常、費用処理か資産計上か。\n同一支出を資産計上した会社の初年度の総資産回転率は、費用処理した会社よりどうなるか。\n資産計上により現金支出自体は減るか。\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\n資産計上。\n売上が同じなら低くなる。\n減らない。税効果を除けば支出額は同じ。"
-  },
-  {
-    "objectID": "fixed-assets-capitalization-3-9.html#参考資料",
-    "href": "fixed-assets-capitalization-3-9.html#参考資料",
-    "title": "3-9 固定資産 ― その1（費用の資産計上）",
-    "section": "6 参考資料",
-    "text": "6 参考資料\n\n勉強会参考資料 3-9（pp.224–228）、図表3-27。"
+    "section": "3 費用の資産計上に伴う影響",
+    "text": "3 費用の資産計上に伴う影響\n100の支出を直ちに費用処理する場合と、固定資産に計上して5年定額償却する場合を比較する。残存価額ゼロと仮定する。\n\n\n\n項目\n資産計上\n費用処理\n\n\n\n\n初年度費用\n20\n100\n\n\n2～5年目の年間費用\n20\n0\n\n\n初年度末の資産残高\n80\n0\n\n\n5年間の累積費用\n100\n100\n\n\n初年度CFOへの影響\n0\n▲100\n\n\n初年度CFIへの影響\n▲100\n0\n\n\n初年度現金増減\n▲100\n▲100\n\n\n\n上表のCF分類は通常の固定資産取得支出を想定したもの。資産計上した利息そのもののCF分類は別途適用基準を確認する。\n\n3.1 財務比率への影響\n\n\n\n指標\n資産計上した場合の初年度の一般的な方向（費用処理との比較）\n\n\n\n\n当期利益・資本・総資産\n大きい\n\n\nDebt/Equity、Debt/Assets\n低い（債務額一定）\n\n\n総資産回転率\n低い（売上一定）\n\n\nROA、ROE\n改善する場合が多いが、分母・分子の変化次第\n\n\nEBIT/Interest expense\n利息資産計上により改善し得る\n\n\n\n後年度には減価償却費が発生するため、費用処理した場合より当期利益は低くなる（他の条件一定）。資産・資本の残高差は償却とともに縮小する。\n利息を資産計上するとPL上の支払金利が小さくなるため、Interest coverageが実際の利払い能力より良好に見えることがある。現金利払額や資産計上利息も確認する。"
   },
   {
     "objectID": "fixed-assets-impairment-3-11.html",
@@ -511,32 +413,60 @@
     "text": "5 財務分析への応用\n減損損失は非現金費用であるため、通常、間接法CFOの計算では加算調整される。しかし、将来CFの下方修正を反映する可能性があるので、非現金であることを理由に信用力への影響を無視してはならない。減損後は償却費が低下し、将来利益や資産回転率が改善して見えることにも注意する。"
   },
   {
-    "objectID": "fixed-assets-impairment-3-11.html#理解度チェック",
-    "href": "fixed-assets-impairment-3-11.html#理解度チェック",
-    "title": "3-11 固定資産 ― その3（減損と再評価）",
+    "objectID": "income-statement-3-3.html",
+    "href": "income-statement-3-3.html",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
+    "section": "",
+    "text": "参考資料の3-3（pp.194–197）に対応する。PLは過去の業績を示すが、当期利益のすべてが将来も続くとは限らない。利益の構成を分解し、将来の業績予測に使える部分を見極めることが重要である。以下の数値・図解は独自の例である。"
+  },
+  {
+    "objectID": "income-statement-3-3.html#損益計算書の構造ifrsu.s.gaap",
+    "href": "income-statement-3-3.html#損益計算書の構造ifrsu.s.gaap",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
+    "section": "1 損益計算書の構造（IFRS・U.S.GAAP）",
+    "text": "1 損益計算書の構造（IFRS・U.S.GAAP）\n参考資料の図表3-6・3-7に対応する簡略例。現行基準に合わせ、特別損益や会計方針変更の累積影響額を独立した当期利益項目として置いていない。\n\n\n\n\n\n\n\n\n項目\n日本語\n金額\n\n\n\n\nRevenue\n収入\n1,000\n\n\nCost of goods sold / Cost of sales\n売上原価\n(600)\n\n\nGross profit\n売上総利益\n400\n\n\nSelling, general and administrative expenses\n一般管理販売費\n(220)\n\n\nOperating profit\n営業利益\n180\n\n\nInterest expense\n支払利息\n(30)\n\n\nOther income\nその他の損益（固定資産売却益と仮定）\n20\n\n\nIncome before tax\n税引前利益\n170\n\n\nProvision for income taxes\n税金\n(51)\n\n\nIncome from continuing operations\n継続部門の当期利益\n119\n\n\nDiscontinued operations, net of tax\n非継続部門損益（税引後）\n(14)\n\n\nNet income\n当期利益\n105\n\n\n\n税率30%、非支配持分なしと仮定。売却益の表示区分は取引の性質と適用基準によるため、この表は一般的な説明用の一例である。\n\n\n\n\n\nflowchart LR\n    A[収入 1000] --&gt; B[売上総利益 400] --&gt; C[営業利益 180] --&gt; D[税引前利益 170] --&gt; E[継続部門利益 119] --&gt; F[当期利益 105]\n    classDef op fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef cont fill:#dcefe5,stroke:#78a991,color:#254e40\n    classDef net fill:#e9e0f2,stroke:#a58bbd,color:#513d69\n    class A,B,C,D op\n    class E cont\n    class F net\n\n\n\n\n\n\n継続部門利益は今後も存続する事業の利益を把握する出発点となるが、一過性の売却益等が含まれる場合もある。継続部門利益と正常収益力は同義ではない。"
+  },
+  {
+    "objectID": "income-statement-3-3.html#non-recurring-items非経常損益項目",
+    "href": "income-statement-3-3.html#non-recurring-items非経常損益項目",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
+    "section": "2 Non-recurring items（非経常損益項目）",
+    "text": "2 Non-recurring items（非経常損益項目）\n参考資料では次の二つの性質に着目している。\n\nUnusual nature（異常な性質）：通常の事業活動との関連性が乏しい取引。\nInfrequency (or Nonrecurring) of occurrence（発生が非経常的）：繰り返し発生する可能性が低い取引。\n\n例えば、工場の売却益、自然災害による損失、大規模なリストラクチャリング費用などが分析対象になり得る。ただし、非経常的かどうかは企業の事業実態による。毎年工場を閉鎖している企業のリストラクチャリング費用を無条件に一過性として除外するのは適切ではない。\n\n2.1 報告利益と正常収益力\n\n\n\n項目\nA社\nB社\n\n\n\n\n通常の営業活動による利益\n100\n150\n\n\n一時的な損益\n+50\n▲20\n\n\n報告された税引前利益（他の損益なし）\n150\n130\n\n\n\n報告利益ではA社が上回るが、一時的な損益を除くとB社の利益が大きい。業績予測やバリュエーションでは、調整の合理性を確認したうえで持続可能な利益を推定する。\n一過性であっても実際に発生した現金支出を無視できるわけではない。例えばリストラクチャリング費用を調整後EBITDAから除外しても、退職金や工場閉鎖費用の支払いは債務返済原資を減少させる。\n\n\n\n\n\n\n重要Extraordinary item（特別損益）に関する基準上の補足\n\n\n\n参考資料p.196には、U.S.GAAPで異常かつ非経常的な損益をExtraordinary itemとして区分する説明がある。しかしFASBはASU 2015-01により、この独立した表示区分を廃止した。現在はIFRS・U.S.GAAPともにExtraordinary itemを独立した区分として表示しない。重要な異常・非経常的項目の個別表示や注記は別途あり得る。また、非経常的という理由だけで必ず営業外損益に分類されるわけではない。"
+  },
+  {
+    "objectID": "income-statement-3-3.html#discontinued-operation非継続部門損益",
+    "href": "income-statement-3-3.html#discontinued-operation非継続部門損益",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
+    "section": "3 Discontinued operation（非継続部門損益）",
+    "text": "3 Discontinued operation（非継続部門損益）\n事業の売却や廃止により、将来の企業の事業構成が大きく変化する場合には、過去の全社利益をそのまま将来の予測に使用できない。\nIFRS 5では、処分済みまたは売却目的保有に分類された構成単位で、独立した主要な事業分野・地域等に該当するものを非継続事業として扱う。U.S.GAAP（ASC 205-20）では、企業の事業活動や財務成績に重大な影響を及ぼす戦略的転換に該当する処分等が対象となる。単なる固定資産売却や小規模な事業撤退がすべて該当するわけではない。\n\n3.1 継続部門と非継続部門の比較\n事業Bを売却した企業を想定する。金額は税引後であり、売却損益を含まない簡略例とする。\n\n\n\n項目\n前期\n当期\n\n\n\n\n継続部門（事業A）の利益\n100\n110\n\n\n非継続部門（事業B）の利益\n40\n10\n\n\n当期利益\n140\n120\n\n\n\n全社利益は14.3%減少したが、継続部門の利益は10%増加している。事業売却の影響を分離しなければ、本業の改善を見落とすことになる。\n\n\n\n\n\nflowchart LR\n    A[全社利益] --&gt; B[継続部門利益] --&gt; D[将来利益予測の出発点]\n    A --&gt; C[非継続部門損益] --&gt; E[売却損益や残存債務を別途評価]\n    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef cont fill:#dcefe5,stroke:#78a991,color:#254e40\n    classDef disc fill:#f8e8d5,stroke:#c49a64,color:#684820\n    class A base\n    class B,D cont\n    class C,E disc\n\n\n\n\n\n\n非継続部門損益には、対象事業の営業損益と処分に伴う損益等が含まれ、PLでは税引後で区分表示される。比較期間のPLも継続部門と非継続部門に区分し直す。これは過去の取引を取り消すことではなく、表示の比較可能性を高めるためである。\nクレジット分析では、売却後のEBITDAだけでなく、売却代金が借入返済に充当されるのか、保証や年金債務などが残るのかも確認する必要がある。"
+  },
+  {
+    "objectID": "income-statement-3-3.html#accounting-change会計方針の変更",
+    "href": "income-statement-3-3.html#accounting-change会計方針の変更",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
+    "section": "4 Accounting change（会計方針の変更）",
+    "text": "4 Accounting change（会計方針の変更）\n参考資料の図表3-5に対応する三つの区分を整理する。\n\n\n\n\n\n\n\n\n区分\n原則的な処理（IFRS）\n例\n\n\n\n\n会計方針の変更（Change in accounting policy）\n遡及適用（Retrospective application）\n在庫原価の算定方法の変更\n\n\n会計上の見積りの変更（Change in accounting estimate）\n当年度および将来の期間にわたって処理（Prospective application）\n固定資産の耐用年数の変更\n\n\n誤謬の修正（Correction of errors）\n遡及的に修正再表示（Retrospective restatement）\n過年度の重要な売上計上誤り\n\n\n\n会計方針の変更と重要な誤謬の修正では、実務上不可能な場合等に例外がある。新基準に経過措置がある場合はその規定に従う。\n\n4.1 会計方針の変更：なぜ遡及適用するのか\n在庫原価の算定方法を適切な理由により変更し、前期利益が旧方針で100、新方針で120となるケースを想定する。当期利益は新方針で132とする。\n\n\n\n比較方法\n前期\n当期\n利益増加率\n\n\n\n\n旧方針の前期利益と比較\n100\n132\n32%\n\n\n新方針に統一して比較\n120\n132\n10%\n\n\n\n遡及適用によって、会計処理の違いによる増減と、事業活動による増減を区別できる。表示する比較期間より前の累積影響は、必要に応じて最も早い比較期間の期首資本（通常は利益剰余金等）を調整する。\n\n\n4.2 会計上の見積りの変更：なぜ将来に向けて処理するのか\n取得価額100、残存価額ゼロ、耐用年数5年の設備を2年間使用した後、新しい情報により残存耐用年数を3年から4年に変更したとする。\n\n変更時点の帳簿価額：100 − 20 × 2 = 60\n変更後の年間減価償却費：60 ÷ 4 = 15\n\n過去の見積りが当時入手可能な情報に基づく合理的なものであれば、過去の減価償却費20を修正する必要はない。新しい情報は変更後の期間に反映する。\n\n\n4.3 誤謬の修正：見積り変更との違い\n過年度に請求書を受領していたにもかかわらず重要な費用を計上し忘れた場合、当時利用可能だった情報を正しく使用していない。これは新情報による見積り変更とは異なり、原則として過年度の比較情報を修正再表示する。\n\n\n\n\n\nflowchart LR\n    A[会計処理に変更が発生] --&gt; B{変更の性質}\n    B --&gt; C[会計方針の変更] --&gt; F[原則 遡及適用]\n    B --&gt; D[新情報による見積り変更] --&gt; G[当期と必要に応じ将来]\n    B --&gt; E[過年度の重要な誤謬] --&gt; H[原則 遡及修正]\n    classDef past fill:#dce8f5,stroke:#7896b7,color:#233d58\n    classDef future fill:#dcefe5,stroke:#78a991,color:#254e40\n    class C,E,F,H past\n    class D,G future\n\n\n\n\n\n\n\n\n\n\n\n\n重要U.S.GAAPの会計方針変更に関する補足\n\n\n\n参考資料p.197では会計方針変更の累積影響額を継続部門利益と当期利益の間に表示する説明がある。現行のASC 250では会計原則の変更は原則として遡及適用であり、当該累積影響額を通常の当期PLの独立項目として計上する方法ではない。個別基準の経過措置や実務上不可能な場合等は別途考慮する。"
+  },
+  {
+    "objectID": "income-statement-3-3.html#財務分析への応用",
+    "href": "income-statement-3-3.html#財務分析への応用",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
+    "section": "5 財務分析への応用",
+    "text": "5 財務分析への応用\n利益の比較では、まず継続部門と非継続部門を分け、次に継続部門の中の非経常損益を検討し、最後に会計方針や見積りの変更による影響を確認する。調整後利益は分析のための指標であり、会計基準上の利益に置き換わるものではない。"
+  },
+  {
+    "objectID": "income-statement-3-3.html#理解度チェック",
+    "href": "income-statement-3-3.html#理解度チェック",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
     "section": "6 理解度チェック",
-    "text": "6 理解度チェック\n\nIFRSの回収可能価額は使用価値と処分コスト控除後公正価値の高い方か、低い方か。\n帳簿価額120、使用価値90、処分コスト控除後公正価値100の減損額は？\n減損損失の計上時に同額の現金支出が発生するか。\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\n高い方。\n20。\n発生しない。ただし背景にある将来CFの悪化は重要。"
+    "text": "6 理解度チェック\n\n主要事業の売却で非継続部門に分類された事業の損益は、将来の継続部門利益予測にそのまま含めるべきか。\n新しい技術情報を得たため固定資産の残存耐用年数を変更した場合、過去の減価償却費を修正するか。\n自社が毎年度計上するリストラクチャリング費用を、常に一過性として調整後EBITDAから除外してよいか。\n\n\n\n\n\n\n\nノート解答・解説\n\n\n\n\n\n\n原則含めない。ただし売却後の残存費用・債務等は別途検討する。\n原則修正しない。新しい情報による見積りの変更は変更時点以降の期間に反映する。\n一律には除外できない。発生頻度と事業の実態を考慮する。"
   },
   {
-    "objectID": "fixed-assets-impairment-3-11.html#参考資料",
-    "href": "fixed-assets-impairment-3-11.html#参考資料",
-    "title": "3-11 固定資産 ― その3（減損と再評価）",
+    "objectID": "income-statement-3-3.html#参考資料",
+    "href": "income-statement-3-3.html#参考資料",
+    "title": "3-3 損益計算書（非経常損益・非継続部門）",
     "section": "7 参考資料",
-    "text": "7 参考資料\n\n勉強会参考資料 3-11（pp.231–235）、図表3-29～3-31。"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "財務分析 勉強会",
-    "section": "",
-    "text": "3-1 財務諸表 ― 財務分析の出発点\n3-4 キャッシュフロー ― 利益と現金収支の関係\n3-5 フリー・キャッシュフロー ― FCFFとFCFE\n3-6 1株当り利益 ― Basic EPSとDiluted EPS\n3-7 在庫の評価方法 ― その1（FIFOとLIFO）\n3-8 在庫の評価方法 ― その2（低価法）\n3-9 固定資産 ― その1（費用の資産計上）\n3-10 固定資産 ― その2（減価償却）\n3-11 固定資産 ― その3（減損と再評価）\n3-12 無形資産"
-  },
-  {
-    "objectID": "index.html#第3章-会計財務分析",
-    "href": "index.html#第3章-会計財務分析",
-    "title": "財務分析 勉強会",
-    "section": "",
-    "text": "3-1 財務諸表 ― 財務分析の出発点\n3-4 キャッシュフロー ― 利益と現金収支の関係\n3-5 フリー・キャッシュフロー ― FCFFとFCFE\n3-6 1株当り利益 ― Basic EPSとDiluted EPS\n3-7 在庫の評価方法 ― その1（FIFOとLIFO）\n3-8 在庫の評価方法 ― その2（低価法）\n3-9 固定資産 ― その1（費用の資産計上）\n3-10 固定資産 ― その2（減価償却）\n3-11 固定資産 ― その3（減損と再評価）\n3-12 無形資産"
+    "text": "7 参考資料\n\n学習用参考資料 3-3（pp.194–197、図表3-5～3-7）。書誌情報は手元の参考書を参照。\nIFRS Foundation — IAS 8\nIFRS Foundation — IFRS 5\nFASB — Accounting Standards Codification（ASC 250、205-20）\nSEC EDGAR — ASU 2015-01およびASU 2014-08に関する開示例"
   },
   {
     "objectID": "inventory-fifo-lifo-3-7.html",
@@ -553,11 +483,11 @@
     "text": "1 FIFOとLIFO\n\nFirst-in first-out（FIFO、先入先出法）：古い取得原価から売上原価に振り替える。\nLast-in first-out（LIFO、後入先出法）：新しい取得原価から売上原価に振り替える。IFRSでは認められない。\nWeighted average cost（加重平均価格法）：取得原価を数量で加重平均する。\n\n\\[Beg.\\ Inventory+Purchase-End.\\ Inventory=COGS\\]\n販売可能な在庫原価の総額は同じであるため、期末在庫を高く評価すれば売上原価（COGS）は低くなる。\n\n\n\n\n\nflowchart LR\n A[\"古い在庫&lt;br/&gt;100個 × $10\"] --&gt; B[\"FIFO：COGS $1,000\"]\n C[\"新しい在庫&lt;br/&gt;100個 × $14\"] --&gt; D[\"FIFO：期末在庫 $1,400\"]\n A --&gt; E[\"LIFO：期末在庫 $1,000\"]\n C --&gt; F[\"LIFO：COGS $1,400\"]\n classDef old fill:#f3e3cc,stroke:#c4a16e,color:#694c28\n classDef new fill:#dce8f5,stroke:#89a9cc,color:#294c75\n classDef cost fill:#e9dce0,stroke:#bd929d,color:#713e4b\n classDef stock fill:#dcece3,stroke:#88b29c,color:#285c46\n class A old\n class C new\n class B,F cost\n class D,E stock\n\n\n\n\n\n\n\n1.1 同一の取引を3つの方法で比較\n上図の在庫200個のうち100個を1個 $20で販売したとする（仕入後に販売、期間加重平均）。\n\n\n\n項目\nFIFO\nLIFO\n加重平均価格法\n\n\n\n\n売上高\n2,000\n2,000\n2,000\n\n\n売上原価\n1,000\n1,400\n1,200\n\n\n期末在庫\n1,400\n1,000\n1,200\n\n\n売上総利益\n1,000\n600\n800\n\n\nグロスマージン\n50%\n30%\n40%"
   },
   {
-    "objectID": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異図表3-173-21",
-    "href": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異図表3-173-21",
+    "objectID": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異",
+    "href": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異",
     "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
-    "section": "2 FIFOとLIFOの差異（図表3-17、3-21）",
-    "text": "2 FIFOとLIFOの差異（図表3-17、3-21）\n仕入価格が継続的に上昇し、古いLIFO在庫を取り崩さない場合の一般的な比較。\n\n\n\n\n\n\n\n\n\n評価方法\n売上原価（インフレ時）\n期末在庫（インフレ時）\n利益水準\n\n\n\n\nFIFO（U.S.GAAP, IFRS）\n昔の購入価格（低い）\n最近の購入価格（高い）\n高い\n\n\nLIFO（U.S.GAAP only）\n最近の購入価格（高い）\n昔の購入価格（低い）\n低い\n\n\nWeighted average cost\n平均価格（中間）\n平均価格（中間）\n中間\n\n\n\nLIFOは最近の原価を売上に対応させるため、インフレ時の利益は現在の仕入コストに近い。一方、BSには古い取得原価が残るため、在庫の現在価値から乖離し得る。税務上もLIFOを用いれば、利益の低下によって税金が少なくなる可能性がある。税効果がなければ原価配分だけで現金収支は変わらない。"
+    "section": "2 FIFOとLIFOの差異",
+    "text": "2 FIFOとLIFOの差異\n仕入価格が継続的に上昇し、古いLIFO在庫を取り崩さない場合の一般的な比較。\n\n\n\n\n\n\n\n\n\n評価方法\n売上原価（インフレ時）\n期末在庫（インフレ時）\n利益水準\n\n\n\n\nFIFO（U.S.GAAP, IFRS）\n昔の購入価格（低い）\n最近の購入価格（高い）\n高い\n\n\nLIFO（U.S.GAAP only）\n最近の購入価格（高い）\n昔の購入価格（低い）\n低い\n\n\nWeighted average cost\n平均価格（中間）\n平均価格（中間）\n中間\n\n\n\nLIFOは最近の原価を売上に対応させるため、インフレ時の利益は現在の仕入コストに近い。一方、BSには古い取得原価が残るため、在庫の現在価値から乖離し得る。税務上もLIFOを用いれば、利益の低下によって税金が少なくなる可能性がある。税効果がなければ原価配分だけで現金収支は変わらない。"
   },
   {
     "objectID": "inventory-fifo-lifo-3-7.html#lifo-reserve",
@@ -565,69 +495,6 @@
     "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
     "section": "3 LIFO Reserve",
     "text": "3 LIFO Reserve\n異なる在庫評価方法を採用する企業を比較するため、LIFO Reserve（FIFO等とLIFOによる在庫評価額の差額）を利用する。FIFOとの差額として開示されている場合、次の調整が可能である（ただ、在庫の評価法の比較まで決算書で開示してくれている発行体は見たことがありません．．．）\n\\[\\begin{aligned}\nInventory_{FIFO}&=Inventory_{LIFO}+LIFO\\ Reserve\\\\\nCOGS_{FIFO}&=COGS_{LIFO}-\\Delta LIFO\\ Reserve\n\\end{aligned}\\]"
-  },
-  {
-    "objectID": "inventory-fifo-lifo-3-7.html#lifo-liquidationpp.217219",
-    "href": "inventory-fifo-lifo-3-7.html#lifo-liquidationpp.217219",
-    "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
-    "section": "4 LIFO Liquidation（pp.217–219）",
-    "text": "4 LIFO Liquidation（pp.217–219）\n購入数量が販売数量を下回ると、古いLIFO在庫の層が売上原価に流入する。インフレ下では現在の仕入価格より低い原価が認識され、利益が一時的に改善する。\n\n4.1 図表3-22の計算例\n\n\n\n購入年\n個数\n購入単価\n在庫金額\n\n\n\n\n2024\n240\n$10\n$2,400\n\n\n2025\n280\n$11\n$3,080\n\n\n2026\n280\n$12\n$3,360\n\n\n2027年期首\n800\n\n$8,840\n\n\n\n2027年は仕入ゼロ、560個を販売。現在の仕入単価は $14 とする。\n\\[COGS=280\\times12+280\\times11=6,440\\]\n\\[End.\\ Inventory=240\\times10=2,400\\]\n\n\n\n項目\n通常どおり560個を補充した場合\nLiquidation発生\n\n\n\n\n売上原価\n7,840\n6,440\n\n\n粗利益の差\n—\n+1,400\n\n\n\n\n\n\n\n\nflowchart LR\n A[\"販売560個&lt;br/&gt;仕入ゼロ\"] --&gt; B[\"古い在庫層を取崩し\"] --&gt; C[\"COGS低下&lt;br/&gt;$1,400\"] --&gt; D[\"一時的な利益増加\"]\n classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568\n classDef amber fill:#f4e7d4,stroke:#c5a16c,color:#70522c\n class A,B blue\n class C,D amber\n\n\n\n\n\n\n\n\n4.2 財務分析上の着眼点\n利益率の改善が価格決定力や生産効率の改善ではなく、古い在庫原価の取崩しに起因する可能性がある。LIFO Reserveの減少は手掛かりだが、価格下落等でも減少するため、それだけでLiquidationと断定しない。在庫数量、注記の利益影響額、翌期の補充コストも確認する。"
-  },
-  {
-    "objectID": "inventory-fifo-lifo-3-7.html#理解度チェック",
-    "href": "inventory-fifo-lifo-3-7.html#理解度チェック",
-    "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
-    "section": "5 理解度チェック",
-    "text": "5 理解度チェック\n\nインフレ下で通常、期末在庫が高くなるのはFIFOとLIFOのどちらか。\nLIFO Reserveが20増加した場合、FIFO換算のCOGSはLIFOよりいくら低いか。\nLIFO Liquidationによる利益増加を恒常的と考えてよいか。\n\n\n\n\n\n\n\nヒント解答\n\n\n\n\n\n\nFIFO。\n20。\n原則として否。古い低原価在庫の取崩しは継続できるとは限らない。"
-  },
-  {
-    "objectID": "inventory-fifo-lifo-3-7.html#参考資料",
-    "href": "inventory-fifo-lifo-3-7.html#参考資料",
-    "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
-    "section": "6 参考資料",
-    "text": "6 参考資料\n\n勉強会参考資料 3-7（pp.215–220）、図表3-17～3-23。"
-  },
-  {
-    "objectID": "earnings-per-share-3-6.html#基本1株当たり利益basic-eps",
-    "href": "earnings-per-share-3-6.html#基本1株当たり利益basic-eps",
-    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "1 基本1株当たり利益（Basic EPS）",
-    "text": "1 基本1株当たり利益（Basic EPS）\n\\[\nBasic\\ EPS=\\frac{当期利益-優先配当}{加重平均株式数}\n\\]\n連結財務諸表では親会社の普通株主に帰属する利益を用いる。優先配当を控除するのは普通株主に帰属する利益だけを測るためであり、普通株式への配当は控除しない。\n\n1.1 加重平均株式数\n自己株式（Treasury shares）は含めない。\n\n\n\n取引\n加重平均株式数への反映\n\n\n\n\n増資\n発行時点以降の期間で加重\n\n\n自己株買戻し\n取得時点以降の期間で控除\n\n\n株式配当（Stock dividend）\n期首に実施したものとして遡及調整\n\n\n株式分割（Stock splits）\n期首に実施したものとして遡及調整\n\n\n\n例題を参照。増資、自社株買いは均すイメージ。\n株式分割は資金調達ではなく、既存の持分を細分化する行為。例えば2分割では株式数は2倍となるが企業全体の利益は変わらない。比較年度のEPSも同じ株式単位に調整する必要がある。"
-  },
-  {
-    "objectID": "earnings-per-share-3-6.html#希薄後1株当たり利益diluted-eps",
-    "href": "earnings-per-share-3-6.html#希薄後1株当たり利益diluted-eps",
-    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "2 希薄後1株当たり利益（Diluted EPS）",
-    "text": "2 希薄後1株当たり利益（Diluted EPS）\n転換社債、転換権付優先株、ストックオプション等が普通株式に転換されると、既存株主の1株当り利益が低下する可能性がある。Diluted EPSはこの潜在的な希薄化を反映する指標である。\n\n\n\n証券\n分子の調整\n分母の調整\n\n\n\n\nストックオプション・ワラント\n原則なし\n自己株式法による純増株式数\n\n\n転換権付優先株\n転換により不要になる優先配当\n転換で増える株式数\n\n\n転換社債\n転換により不要になる税引後支払金利\n転換で増える株式数\n\n\n\n上記のものが存在しない単純な資本構成（Simple capital structure）ではBasic EPSとDiluted EPSは一致する。"
-  },
-  {
-    "objectID": "earnings-per-share-3-6.html#クレジット分析での利用",
-    "href": "earnings-per-share-3-6.html#クレジット分析での利用",
-    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "5 クレジット分析での利用",
-    "text": "5 クレジット分析での利用\nデット投資家目線では、EPSの低下を受けた株価の下落はエクイティクッションの縮小につながる点でネガティブ。ただし、中核的な指標ではない。"
-  },
-  {
-    "objectID": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定",
-    "href": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定",
-    "title": "3-8 在庫の評価方法 ― その2（低価法）",
-    "section": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定",
-    "text": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定\n\n上限：NRV\n再調達価格（Current replacement cost）\n下限：NRV − Normal profit margin（通常の利益額）\n\n上限は販売によって実際に回収できる金額を示しており、過剰な資産計上を防止。一方、下限は、在庫の過度な評価切り下げによって翌期の過大な利益計上を防止している。\n\\[Market=\\operatorname{median}(NRV,Replacement\\ cost,NRV-Normal\\ profit)\\]\n\\[在庫評価額=\\min(Cost,Market)\\]\n\n\n\n\n\nflowchart LR\n A[\"再調達価格\"] --&gt; B{\"NRVを超える？\"}\n B -- Yes --&gt; C[\"上限：NRV\"]\n B -- No --&gt; D{\"NRV−通常利益を下回る？\"}\n D -- Yes --&gt; E[\"下限：NRV−通常利益\"]\n D -- No --&gt; F[\"再調達価格\"]\n C --&gt; G[\"取得原価と比較し低い方\"]\n E --&gt; G\n F --&gt; G\n classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568\n classDef green fill:#dceee5,stroke:#83b39d,color:#285d46\n class A,B,D blue\n class C,E,F,G green"
-  },
-  {
-    "objectID": "inventory-lower-of-cost-3-8.html#計算例",
-    "href": "inventory-lower-of-cost-3-8.html#計算例",
-    "title": "3-8 在庫の評価方法 ― その2（低価法）",
-    "section": "5 計算例",
-    "text": "5 計算例\n\n\n\n項目\n金額\n\n\n\n\nHistorical cost\n$210\n\n\nEstimated selling price\n$225\n\n\nEstimated selling cost\n$22\n\n\nNRV\n$203\n\n\nReplacement cost\n$197\n\n\nNormal profit margin（利益額）\n$12\n\n\n\nIFRSでは \\(\\min(210,203)=203\\) となり、評価損は $7。翌期NRVが $213 に回復すると帳簿価額は $210、戻し入れは $7 となる。\n補足として同じ数値をU.S.GAAPのLIFOに当てはめると、下限は \\(203-12=191\\)。再調達価格197は上下限内なのでMarketは197、評価損は13となる。翌期の戻し入れは原則として認められない。\n\n\n\n時点\nIFRS\nU.S.GAAP（FIFO）\nU.S.GAAP（LIFO、補足計算）\n\n\n\n\n取得時\n210\n210\n210\n\n\n評価減後\n203\n203\n197\n\n\n翌期NRV回復後\n210\n203\n197\n\n\n\n同じ在庫を継続保有し、追加の評価減がない場合。"
-  },
-  {
-    "objectID": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異",
-    "href": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異",
-    "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
-    "section": "2 FIFOとLIFOの差異",
-    "text": "2 FIFOとLIFOの差異\n仕入価格が継続的に上昇し、古いLIFO在庫を取り崩さない場合の一般的な比較。\n\n\n\n\n\n\n\n\n\n評価方法\n売上原価（インフレ時）\n期末在庫（インフレ時）\n利益水準\n\n\n\n\nFIFO（U.S.GAAP, IFRS）\n昔の購入価格（低い）\n最近の購入価格（高い）\n高い\n\n\nLIFO（U.S.GAAP only）\n最近の購入価格（高い）\n昔の購入価格（低い）\n低い\n\n\nWeighted average cost\n平均価格（中間）\n平均価格（中間）\n中間\n\n\n\nLIFOは最近の原価を売上に対応させるため、インフレ時の利益は現在の仕入コストに近い。一方、BSには古い取得原価が残るため、在庫の現在価値から乖離し得る。税務上もLIFOを用いれば、利益の低下によって税金が少なくなる可能性がある。税効果がなければ原価配分だけで現金収支は変わらない。"
   },
   {
     "objectID": "inventory-fifo-lifo-3-7.html#lifo-liquidation",
