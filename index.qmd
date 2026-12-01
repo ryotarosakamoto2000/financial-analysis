@@ -1,5 +1,9 @@
 ---
-title: "財務分析 勉強会"
+title: "2026年度 CFA勉強会"
+date: "2026-12-01"
+date-format: "YYYY-MM-DD"
+author: "Sakamoto Ryotaro"
+author-title: "Last edit"
 format:
   html:
     toc: false
@@ -9,6 +13,8 @@ format:
 ## 第3章 会計・財務分析
 
 - [3-1 財務諸表 ― 財務分析の出発点](financial-statements-3-1.qmd)
+- [3-2 会計処理（仕訳）](accounting-entries-3-2.qmd)
+- [3-3 損益計算書（非経常損益・非継続部門）](income-statement-3-3.qmd)
 - [3-4 キャッシュフロー ― 利益と現金収支の関係](cash-flows-3-4.qmd)
 - [3-5 フリー・キャッシュフロー ― FCFFとFCFE](free-cash-flow-3-5.qmd)
 - [3-6 1株当り利益 ― Basic EPSとDiluted EPS](earnings-per-share-3-6.qmd)
