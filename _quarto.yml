@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "財務分析 勉強会"
+  title: "2026年度 CFA勉強会"
   navbar:
     left:
       - href: index.qmd

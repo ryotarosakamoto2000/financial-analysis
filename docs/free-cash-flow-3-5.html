@@ -8,7 +8,7 @@
 
 <meta name="description" content="FCFF・FCFEの計算、税引後支払金利、WACCと企業価値評価">
 
-<title>3-5 フリー・キャッシュフロー ― FCFFとFCFE – 財務分析 勉強会</title>
+<title>3-5 フリー・キャッシュフロー ― FCFFとFCFE – 2026年度 CFA勉強会</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -118,7 +118,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">財務分析 勉強会</span>
+    <span class="navbar-title">2026年度 CFA勉強会</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="サーチ"></div>
@@ -151,8 +151,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#ディスカウントキャッシュフローによる価値評価" id="toc-ディスカウントキャッシュフローによる価値評価" class="nav-link" data-scroll-target="#ディスカウントキャッシュフローによる価値評価"><span class="header-section-number">1.1</span> ディスカウント・キャッシュフローによる価値評価</a></li>
   <li><a href="#free-cash-flow-to-equityfcfe" id="toc-free-cash-flow-to-equityfcfe" class="nav-link" data-scroll-target="#free-cash-flow-to-equityfcfe"><span class="header-section-number">1.2</span> Free Cash Flow to Equity（FCFE）</a></li>
-  <li><a href="#例題財務諸表からfcfffcfeを計算する" id="toc-例題財務諸表からfcfffcfeを計算する" class="nav-link" data-scroll-target="#例題財務諸表からfcfffcfeを計算する"><span class="header-section-number">1.3</span> 例題：財務諸表からFCFF・FCFEを計算する</a></li>
-  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">1.4</span> 財務分析への応用</a></li>
+  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">1.3</span> 財務分析への応用</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -316,7 +315,7 @@ NI+Int(1-t)=56+20\times(1-0.3)=70
 <p><span class="math display">\[
 EBIT(1-t)=100\times(1-0.3)=70
 \]</span></p>
-<p>したがって、税引後支払金利を加算することで、資本構成に依存しない税引後営業利益（NOPAT：Net Operating Profit After Tax）に戻すことができる。これは図表3-14の考え方に対応する。</p>
+<p>したがって、税引後支払金利を加算することで、資本構成に依存しない税引後営業利益（NOPAT：Net Operating Profit After Tax）に戻すことができる。</p>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
@@ -345,7 +344,7 @@ V=\sum_{t=1}^{\infty}\frac{CF_t}{(1+\text{discount rate})^t}
 \]</span></p>
 <section id="fcffとwacc" class="level3" data-number="1.1.1">
 <h3 data-number="1.1.1" class="anchored" data-anchor-id="fcffとwacc"><span class="header-section-number">1.1.1</span> FCFFとWACC</h3>
-<p>FCFFはDebt投資家とEquity投資家の双方に帰属するため、割引率には両者の要求収益率を加重平均したWACC（Weighted Average Cost of Capital：加重平均資本コスト）を用いる。</p>
+<p>FCFFはデット投資家とエクイティ投資家の双方に帰属するため、割引率には両者の要求収益率を加重平均したWACC（Weighted Average Cost of Capital：加重平均資本コスト）を用いる。要求収益率が高ければ、投資家が現在支払ってもよい金額が小さくなっていくという構図。</p>
 <p><span class="math display">\[
 V_A=\sum_{t=1}^{\infty}\frac{FCFF_t}{(1+WACC)^t}
 \]</span></p>
@@ -380,7 +379,7 @@ WACC=W_dr_d(1-t)+W_er_e
 </table>
 <p><span class="math inline">\(W_d+W_e=1\)</span>。</p>
 <p>通常、構成比率は時価ベースの資本構成を用いる。</p>
-<p>例えば、負債比率40%、株主資本比率60%、負債コスト5%、株主資本コスト10%、税率30%の場合、WACCは7.4%となる。</p>
+<p>例えば、負債比率40%、株主資本比率60%、負債コスト5%、株主資本コスト10%、税率30%の場合、WACCは7.4%と求められる。</p>
 <p><span class="math display">\[
 WACC=0.4\times0.05\times(1-0.3)+0.6\times0.10=7.4\%
 \]</span></p>
@@ -423,7 +422,6 @@ V_A=\frac{FCFF_1}{WACC-g}
 </tbody>
 </table>
 <p>割引率と成長率のわずかな変化でも評価額は大きく変わる。実務では明示的な予測期間を設け、その後の価値（Terminal Value）を推定することが多い。</p>
-<p>FCFFから求めた事業価値（Enterprise Value）に余剰現金等の非事業用資産を加え、債務の時価等を控除することで株主価値を求める。単純化すれば、EVからネット有利子負債を控除する考え方である。</p>
 </section>
 </section>
 <section id="free-cash-flow-to-equityfcfe" class="level2" data-number="1.2">
@@ -463,7 +461,6 @@ FCFE &amp;= FCFF-Int(1-t)-\text{Debt Repayment}+\text{New Borrowing}\\
 <section id="なぜ新規借入を加算するのか" class="level3" data-number="1.2.1">
 <h3 data-number="1.2.1" class="anchored" data-anchor-id="なぜ新規借入を加算するのか"><span class="header-section-number">1.2.1</span> なぜ新規借入を加算するのか</h3>
 <p>FCFEでは、株主に帰属する現金の余力を計算するため、借入による資金流入も考慮する。例えば、設備投資後の現金が50で、新規借入30、元本返済10の場合、FCFEは70となる。</p>
-<p>一方、借入の増加は本業のキャッシュフロー創出力が改善したことを意味しない。将来の利払い・返済負担も増加するため、FCFEの増加をそのまま信用力の改善と判断することはできない。</p>
 <p>FCFEは実際の配当金ではなく、株主に分配可能なキャッシュフローの概念である。実際に分配できる額は、契約上の制限、必要な手元流動性等にも左右される。</p>
 </section>
 <section id="fcfeによる株主価値評価" class="level3" data-number="1.2.2">
@@ -472,200 +469,16 @@ FCFE &amp;= FCFF-Int(1-t)-\text{Debt Repayment}+\text{New Borrowing}\\
 <p><span class="math display">\[
 V_E=\sum_{t=1}^{\infty}\frac{FCFE_t}{(1+r_e)^t}
 \]</span></p>
-<p>定率成長を仮定した場合は次のとおり。</p>
+<p>定率成長を仮定した場合は、初項<span class="math inline">\(\frac{FCFE_1}{1+r_e}\)</span>、公比<span class="math inline">\(\frac{1+g}{1+r_e}\)</span>の等比数列とみなせるため、無限等比級数の輪の公式から以下のようになる。</p>
 <p><span class="math display">\[
 V_E=\frac{FCFE_1}{r_e-g}
 \]</span></p>
-<p>参考資料p.206の定率成長式の左辺は <span class="math inline">\(V_A\)</span> と記載されているが、ここでは直前の説明に合わせ、株主価値を示す <span class="math inline">\(V_E\)</span> と表記する。</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>比較項目</th>
-<th>FCFF</th>
-<th>FCFE</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>帰属先</td>
-<td>Debt投資家＋Equity投資家</td>
-<td>Equity投資家</td>
-</tr>
-<tr class="even">
-<td>支払金利</td>
-<td>税引後金利の影響を除く</td>
-<td>考慮する</td>
-</tr>
-<tr class="odd">
-<td>ネット借入</td>
-<td>考慮しない</td>
-<td>考慮する</td>
-</tr>
-<tr class="even">
-<td>割引率</td>
-<td>WACC</td>
-<td>株主資本コスト</td>
-</tr>
-<tr class="odd">
-<td>評価対象</td>
-<td>事業価値</td>
-<td>株主価値</td>
-</tr>
-</tbody>
-</table>
 </section>
 </section>
-<section id="例題財務諸表からfcfffcfeを計算する" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="例題財務諸表からfcfffcfeを計算する"><span class="header-section-number">1.3</span> 例題：財務諸表からFCFF・FCFEを計算する</h2>
-<p>参考資料pp.207–210の例題。税率40%。金額単位はドル。</p>
-<section id="step-1.-cfo営業キャッシュフロー" class="level3" data-number="1.3.1">
-<h3 data-number="1.3.1" class="anchored" data-anchor-id="step-1.-cfo営業キャッシュフロー"><span class="header-section-number">1.3.1</span> Step 1. CFO（営業キャッシュフロー）</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>項目</th>
-<th style="text-align: right;">金額</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Net income（純益）</td>
-<td style="text-align: right;">74,000</td>
-</tr>
-<tr class="even">
-<td>Gain from sale of land（土地売却益）</td>
-<td style="text-align: right;">▲20,000</td>
-</tr>
-<tr class="odd">
-<td>Depreciation（減価償却）</td>
-<td style="text-align: right;">14,000</td>
-</tr>
-<tr class="even">
-<td>小計</td>
-<td style="text-align: right;">68,000</td>
-</tr>
-<tr class="odd">
-<td>売掛金増</td>
-<td style="text-align: right;">▲2,000</td>
-</tr>
-<tr class="even">
-<td>在庫減</td>
-<td style="text-align: right;">4,000</td>
-</tr>
-<tr class="odd">
-<td>買掛金増</td>
-<td style="text-align: right;">8,000</td>
-</tr>
-<tr class="even">
-<td>未払賃金減</td>
-<td style="text-align: right;">▲7,000</td>
-</tr>
-<tr class="odd">
-<td>未払金利増</td>
-<td style="text-align: right;">1,000</td>
-</tr>
-<tr class="even">
-<td>未払税金増</td>
-<td style="text-align: right;">2,000</td>
-</tr>
-<tr class="odd">
-<td>繰延税金増</td>
-<td style="text-align: right;">10,000</td>
-</tr>
-<tr class="even">
-<td>CFO</td>
-<td style="text-align: right;">84,000</td>
-</tr>
-</tbody>
-</table>
-<p>土地売却益はCFIに関係するため、間接法のCFOでは控除する。繰延税金負債の増加は、この例では当期の現金納税を伴わない税金費用の調整として扱われている。</p>
-</section>
-<section id="step-2.-fc-invネット固定資産投資" class="level3" data-number="1.3.2">
-<h3 data-number="1.3.2" class="anchored" data-anchor-id="step-2.-fc-invネット固定資産投資"><span class="header-section-number">1.3.2</span> Step 2. FC Inv（ネット固定資産投資）</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>項目</th>
-<th style="text-align: right;">2024</th>
-<th style="text-align: right;">2025</th>
-<th style="text-align: right;">増減</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>土地</td>
-<td style="text-align: right;">80,000</td>
-<td style="text-align: right;">70,000</td>
-<td style="text-align: right;">▲10,000</td>
-</tr>
-<tr class="even">
-<td>建物機械（総額）</td>
-<td style="text-align: right;">120,000</td>
-<td style="text-align: right;">170,000</td>
-<td style="text-align: right;">50,000</td>
-</tr>
-<tr class="odd">
-<td>減価償却累積額</td>
-<td style="text-align: right;">18,000</td>
-<td style="text-align: right;">32,000</td>
-<td style="text-align: right;">14,000</td>
-</tr>
-<tr class="even">
-<td>建物機械（純額）</td>
-<td style="text-align: right;">102,000</td>
-<td style="text-align: right;">138,000</td>
-<td style="text-align: right;">36,000</td>
-</tr>
-</tbody>
-</table>
-<p>例題では建物機械の総額増加50,000を設備購入額とし、土地の帳簿価額減少10,000と売却益20,000から売却収入30,000を求める。</p>
-<p><span class="math display">\[
-FCInv=50,000-(10,000+20,000)=20,000
-\]</span></p>
-<p>固定資産の純額増加36,000をそのまま設備投資額としてはならない。純額には減価償却が反映されているためである。なお、実際の企業では取得・売却・為替換算・企業結合等も残高に影響するため、CF計算書や注記を確認する。</p>
-</section>
-<section id="step-3.-fcffとfcfe" class="level3" data-number="1.3.3">
-<h3 data-number="1.3.3" class="anchored" data-anchor-id="step-3.-fcffとfcfe"><span class="header-section-number">1.3.3</span> Step 3. FCFFとFCFE</h3>
-<p>支払金利2,000、社債残高20,000から30,000への増加（ネット借入10,000）を使用する。</p>
-<p><span class="math display">\[
-FCFF=84,000+2,000(1-0.4)-20,000=65,200
-\]</span></p>
-<p><span class="math display">\[
-FCFE=84,000-20,000+10,000=74,000
-\]</span></p>
-<p>FCFFからも同じ結果が得られる。</p>
-<p><span class="math display">\[
-FCFE=65,200-1,200+10,000=74,000
-\]</span></p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-    A[CFO 84,000] --&gt; B[FC Inv ▲20,000] --&gt; C[64,000]
-    C --&gt; D[税引後金利 +1,200] --&gt; E[FCFF 65,200]
-    C --&gt; F[ネット借入 +10,000] --&gt; G[FCFE 74,000]
-    classDef base fill:#dce8f5,stroke:#7896b7,color:#233d58
-    classDef adj fill:#f8e8d5,stroke:#c49a64,color:#684820
-    classDef firm fill:#dcefe5,stroke:#78a991,color:#254e40
-    classDef eq fill:#e9e0f2,stroke:#a58bbd,color:#513d69
-    class A,C base
-    class B,D,F adj
-    class E firm
-    class G eq
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</section>
-</section>
-<section id="財務分析への応用" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">1.4</span> 財務分析への応用</h2>
-<section id="fcffと一般的なfcfの違い" class="level3" data-number="1.4.1">
-<h3 data-number="1.4.1" class="anchored" data-anchor-id="fcffと一般的なfcfの違い"><span class="header-section-number">1.4.1</span> FCFFと一般的なFCFの違い</h3>
+<section id="財務分析への応用" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">1.3</span> 財務分析への応用</h2>
+<section id="fcffと一般的なfcfの違い" class="level3" data-number="1.3.1">
+<h3 data-number="1.3.1" class="anchored" data-anchor-id="fcffと一般的なfcfの違い"><span class="header-section-number">1.3.1</span> FCFFと一般的なFCFの違い</h3>
 <p>企業の決算資料では、Free Cash FlowをCFOからCapexを控除した金額として開示することが多い。このFCFは、支払金利がCFOに含まれる場合、利払い後・元本返済前のキャッシュフローであり、FCFFやFCFEと必ずしも一致しない。</p>
 <table class="caption-top table">
 <thead>

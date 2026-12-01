@@ -8,7 +8,7 @@
 
 <meta name="description" content="借方・貸方、在庫・売掛金・買掛金の増減と仕入代金の計算">
 
-<title>3-2 会計処理（仕訳） ― 勘定残高と現金収支 – 財務分析 勉強会</title>
+<title>3-2 会計処理（仕訳） ― 勘定残高と現金収支 – 2026年度 CFA勉強会</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -118,7 +118,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">財務分析 勉強会</span>
+    <span class="navbar-title">2026年度 CFA勉強会</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="サーチ"></div>
@@ -149,12 +149,9 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#assets-liabilities-equity" id="toc-assets-liabilities-equity" class="nav-link active" data-scroll-target="#assets-liabilities-equity"><span class="header-section-number">1</span> Assets = Liabilities + Equity</a></li>
   <li><a href="#借方debitと貸方credit" id="toc-借方debitと貸方credit" class="nav-link" data-scroll-target="#借方debitと貸方credit"><span class="header-section-number">2</span> 借方（Debit）と貸方（Credit）</a></li>
-  <li><a href="#仕訳で会計事象を把握する" id="toc-仕訳で会計事象を把握する" class="nav-link" data-scroll-target="#仕訳で会計事象を把握する"><span class="header-section-number">3</span> 仕訳で会計事象を把握する</a></li>
-  <li><a href="#在庫売掛金買掛金の増減をボックスで把握する" id="toc-在庫売掛金買掛金の増減をボックスで把握する" class="nav-link" data-scroll-target="#在庫売掛金買掛金の増減をボックスで把握する"><span class="header-section-number">4</span> 在庫・売掛金・買掛金の増減をボックスで把握する</a></li>
-  <li><a href="#計算例仕入先に支払った現金" id="toc-計算例仕入先に支払った現金" class="nav-link" data-scroll-target="#計算例仕入先に支払った現金"><span class="header-section-number">5</span> 計算例：仕入先に支払った現金</a></li>
-  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">6</span> 財務分析への応用</a></li>
-  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">7</span> 理解度チェック</a></li>
-  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">8</span> 参考資料</a></li>
+  <li><a href="#在庫売掛金買掛金の増減をボックスで把握する" id="toc-在庫売掛金買掛金の増減をボックスで把握する" class="nav-link" data-scroll-target="#在庫売掛金買掛金の増減をボックスで把握する"><span class="header-section-number">3</span> 在庫・売掛金・買掛金の増減をボックスで把握する</a></li>
+  <li><a href="#計算例仕入先に支払った現金" id="toc-計算例仕入先に支払った現金" class="nav-link" data-scroll-target="#計算例仕入先に支払った現金"><span class="header-section-number">4</span> 計算例：仕入先に支払った現金</a></li>
+  <li><a href="#財務分析への応用" id="toc-財務分析への応用" class="nav-link" data-scroll-target="#財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</a></li>
   </ul>
 </nav>
     </div>
@@ -185,7 +182,6 @@ window.Quarto = {
 </header>
 
 
-<p>参考資料の3-2（pp.192–194）に対応する。仕訳は取引を記録する手段であると同時に、BSとPLから現金収支を推定するための基礎でもある。以下の計算例は独自に設定したものである。</p>
 <section id="assets-liabilities-equity" class="level2" data-number="1">
 <h2 data-number="1" class="anchored" data-anchor-id="assets-liabilities-equity"><span class="header-section-number">1</span> Assets = Liabilities + Equity</h2>
 <p><span class="math display">\[
@@ -329,76 +325,10 @@ Assets=Liabilities+Equity
 </table>
 </section>
 </section>
-<section id="仕訳で会計事象を把握する" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="仕訳で会計事象を把握する"><span class="header-section-number">3</span> 仕訳で会計事象を把握する</h2>
-<p>商品を80で掛仕入し、120で掛売上するケースを考える。以下では継続記録法を使用する。税金等は省略。</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>取引</th>
-<th>借方</th>
-<th>貸方</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>掛仕入</td>
-<td>在庫 80</td>
-<td>買掛金 80</td>
-</tr>
-<tr class="even">
-<td>掛売上</td>
-<td>売掛金 120</td>
-<td>売上 120</td>
-</tr>
-<tr class="odd">
-<td>販売した商品の原価振替</td>
-<td>売上原価 80</td>
-<td>在庫 80</td>
-</tr>
-<tr class="even">
-<td>売上代金回収</td>
-<td>現金 120</td>
-<td>売掛金 120</td>
-</tr>
-<tr class="odd">
-<td>仕入代金支払</td>
-<td>買掛金 80</td>
-<td>現金 80</td>
-</tr>
-</tbody>
-</table>
-<p>仕入（Purchase）勘定を使用する期末一括法では仕入時に仕入を借方に記録し、期末に在庫と売上原価を整理する。継続記録法とは記録のタイミングが異なるが、適切に処理すれば同じ期末在庫と売上原価になる。</p>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
-    A[掛仕入] --&gt; B[在庫 80] --&gt; C[売上原価 80]
-    A --&gt; D[買掛金 80] --&gt; E[現金支払 80]
-    F[掛売上] --&gt; G[売掛金 120] --&gt; H[現金回収 120]
-    F --&gt; I[売上 120]
-    classDef asset fill:#dce8f5,stroke:#7896b7,color:#233d58
-    classDef liability fill:#f8e8d5,stroke:#c49a64,color:#684820
-    classDef profit fill:#e9e0f2,stroke:#a58bbd,color:#513d69
-    classDef cash fill:#dcefe5,stroke:#78a991,color:#254e40
-    class B,G asset
-    class D liability
-    class C,I profit
-    class E,H cash
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<p>掛売上の時点で利益40が発生するが、現金は動かない。現金回収時に売上を再計上しないのは、すでに収入を認識しているためである。</p>
-</section>
-<section id="在庫売掛金買掛金の増減をボックスで把握する" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="在庫売掛金買掛金の増減をボックスで把握する"><span class="header-section-number">4</span> 在庫・売掛金・買掛金の増減をボックスで把握する</h2>
-<section id="在庫inventory" class="level3" data-number="4.1">
-<h3 data-number="4.1" class="anchored" data-anchor-id="在庫inventory"><span class="header-section-number">4.1</span> 在庫（Inventory）</h3>
+<section id="在庫売掛金買掛金の増減をボックスで把握する" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="在庫売掛金買掛金の増減をボックスで把握する"><span class="header-section-number">3</span> 在庫・売掛金・買掛金の増減をボックスで把握する</h2>
+<section id="在庫inventory" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="在庫inventory"><span class="header-section-number">3.1</span> 在庫（Inventory）</h3>
 <p>在庫の増加額は仕入と売上原価の差額である。期首・期末残高が分かれば、PLの売上原価から仕入を逆算できる。</p>
 <table class="caption-top table">
 <thead>
@@ -425,10 +355,10 @@ Assets=Liabilities+Equity
 <p><span class="math display">\[
 Purchase=COGS+Ending\ Inventory-Beginning\ Inventory
 \]</span></p>
-<p>在庫が100増加した場合、仕入は売上原価より100大きい。まだ販売していない商品にも資金を投じているからである。</p>
+<p>在庫が100増加した場合、仕入は売上原価より100大きい。まだ販売していない商品にも資金を投じているということ。</p>
 </section>
-<section id="売掛金accounts-receivable" class="level3" data-number="4.2">
-<h3 data-number="4.2" class="anchored" data-anchor-id="売掛金accounts-receivable"><span class="header-section-number">4.2</span> 売掛金（Accounts receivable）</h3>
+<section id="売掛金accounts-receivable" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="売掛金accounts-receivable"><span class="header-section-number">3.2</span> 売掛金（Accounts receivable）</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -455,8 +385,8 @@ Purchase=COGS+Ending\ Inventory-Beginning\ Inventory
 Cash\ collections=Sales-\Delta AR
 \]</span></p>
 </section>
-<section id="買掛金accounts-payable" class="level3" data-number="4.3">
-<h3 data-number="4.3" class="anchored" data-anchor-id="買掛金accounts-payable"><span class="header-section-number">4.3</span> 買掛金（Accounts payable）</h3>
+<section id="買掛金accounts-payable" class="level3" data-number="3.3">
+<h3 data-number="3.3" class="anchored" data-anchor-id="買掛金accounts-payable"><span class="header-section-number">3.3</span> 買掛金（Accounts payable）</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -483,12 +413,11 @@ Cash\ collections=Sales-\Delta AR
 Cash\ payments=Purchase-\Delta AP
 \]</span></p>
 <p>買掛金が40減少した場合、当期仕入だけでなく過去の仕入代金も純額で40支払っているため、現金支払は仕入より40大きい。</p>
-<p>ここで <span class="math inline">\(\Delta\)</span> は期末残高から期首残高を引いた値とする。上記は全取引を掛取引とし、貸倒れ・返品・為替換算・企業買収等による残高変動がない場合の簡略式である。</p>
+<p>ここで <span class="math inline">\(\Delta\)</span> は期末残高から期首残高を引いた値とする。上記は全取引を掛取引とし、貸倒れ・返品・為替換算・企業買収等による残高変動がない簡単なケースを想定。</p>
 </section>
 </section>
-<section id="計算例仕入先に支払った現金" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="計算例仕入先に支払った現金"><span class="header-section-number">5</span> 計算例：仕入先に支払った現金</h2>
-<p>参考資料p.193–194と同じ解法を、独自の数値で確認する。</p>
+<section id="計算例仕入先に支払った現金" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="計算例仕入先に支払った現金"><span class="header-section-number">4</span> 計算例：仕入先に支払った現金</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -536,45 +465,11 @@ Cash\ payments=COGS+\Delta Inventory-\Delta AP
 <p><span class="math display">\[
 =800+(300-200)-(100-140)=940
 \]</span></p>
-<p>売上原価800は販売した商品の取得原価であり、仕入代金の現金支払額ではない。ここが3-4の直接法・間接法につながる。</p>
+<p>売上原価800は販売した商品の取得原価であり、仕入代金の現金支払額ではない。</p>
 </section>
-<section id="財務分析への応用" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">6</span> 財務分析への応用</h2>
-<p>売掛金・在庫の増加は、売上成長による正常な資金需要の場合もあれば、回収遅延や過剰在庫の場合もある。買掛金の増加も取引拡大の結果とは限らず、支払条件の延長や資金繰り悪化を反映することがある。残高だけではなく売上高・売上原価・回転日数と合わせて確認する。</p>
-</section>
-<section id="理解度チェック" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">7</span> 理解度チェック</h2>
-<ol type="1">
-<li>原価60の商品を100で掛売上したとき、利益と現金の増加額はそれぞれいくらか。</li>
-<li>売上原価500、在庫増加50、買掛金増加30の場合、仕入先への現金支払額はいくらか。</li>
-<li>売上1,000、売掛金減少80の場合、現金回収額はいくらか（他の残高変動なし）。</li>
-</ol>
-<div class="callout callout-style-default callout-note callout-titled" title="解答・解説">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">ノート</span>解答・解説
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="1">
-<li>利益40、現金増加0。掛売上では売掛金が増加する。</li>
-<li>500 + 50 − 30 = 520。在庫増加分を仕入に加算し、未払いの増加分を控除する。</li>
-<li>1,080。過年度に認識した売掛金の回収が純額で80発生している。</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="参考資料" class="level2" data-number="8">
-<h2 data-number="8" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">8</span> 参考資料</h2>
-<ul>
-<li>学習用参考資料 3-2（pp.192–194、図表3-4）。書誌情報は手元の参考書を参照。</li>
-</ul>
+<section id="財務分析への応用" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="財務分析への応用"><span class="header-section-number">5</span> 財務分析への応用</h2>
+<p>売掛金・在庫の増加は、売上成長による正常な資金需要の場合もあれば、回収遅延や過剰在庫の場合もある。買掛金の増加も取引拡大の結果とは限らず、支払条件の延長や資金繰り悪化を反映することがある。残高だけではなく回転数に異常がないかをチェックすることが重要。</p>
 
 
 </section>
