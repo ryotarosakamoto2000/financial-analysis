@@ -4,7 +4,7 @@
     "href": "inventory-lower-of-cost-3-8.html",
     "title": "3-8 在庫の評価方法 ― その2（低価法）",
     "section": "",
-    "text": "在庫の評価は取得原価の配分だけで完結しない。販売によって回収できる金額が取得原価を下回る場合には、損失を販売時まで先送りせず、在庫の帳簿価額を引き下げる必要がある。"
+    "text": "販売によって回収できる金額が取得原価を下回る場合には、損失を販売時まで先送りせず、在庫の帳簿価額を引き下げる必要がある。"
   },
   {
     "objectID": "inventory-lower-of-cost-3-8.html#低価法",
@@ -18,7 +18,7 @@
     "href": "inventory-lower-of-cost-3-8.html#ifrslower-of-cost-or-nrv",
     "title": "3-8 在庫の評価方法 ― その2（低価法）",
     "section": "2 IFRS（Lower of cost or NRV）",
-    "text": "2 IFRS（Lower of cost or NRV）\n\\[NRV=見積販売価格-見積完成コスト-見積販売コスト\\]\n\\[在庫評価額=\\min(Cost,NRV)\\]\nNRV（Net realizable value、正味実現可能価額）は企業自身が通常の営業過程で回収できる正味金額であり、市場参加者の公正価値とは必ずしも一致しない。\n\n2.1 評価損と戻し入れ（Reversal）\n\n\n\n項目\n借方\n貸方\n\n\n\n\n評価減7\n棚卸資産評価損 7\n在庫 7\n\n\n戻し入れ7\n在庫 7\n棚卸資産評価損の戻し入れ 7\n\n\n\n評価減は現金支出を伴わない。IFRSではNRVが回復したとき、以前の評価減の範囲内で戻し入れる。元の取得原価を超える評価益は計上しない。"
+    "text": "2 IFRS（Lower of cost or NRV）\n\\[NRV=見積販売価格-見積完成コスト-見積販売コスト\\]\n\\[在庫評価額=\\min(Cost,NRV)\\]\nNRV（Net realizable value、正味実現可能価額）は企業自身が通常の営業過程で回収できる正味金額であり、市場参加者の公正価値とは必ずしも一致しない。\n\n2.1 評価損と戻し入れ（Reversal）\n\n\n\n項目\n借方\n貸方\n\n\n\n\n評価減\n棚卸資産評価損 7\n在庫 7\n\n\n戻し入れ\n在庫 7\n棚卸資産評価損の戻し入れ 7\n\n\n\n評価減は現金支出を伴わない。IFRSではNRVが回復したとき、以前の評価減の範囲内で戻し入れる。元の取得原価を超える評価益は計上しない。"
   },
   {
     "objectID": "inventory-lower-of-cost-3-8.html#u.s.gaaplower-of-cost-or-market",
@@ -46,7 +46,7 @@
     "href": "inventory-lower-of-cost-3-8.html#財務分析への応用",
     "title": "3-8 在庫の評価方法 ― その2（低価法）",
     "section": "6 財務分析への応用",
-    "text": "6 財務分析への応用\n評価減は当期利益と資産を減少させるが、それ自体は非現金費用である。翌期に在庫を販売すると低い帳簿価額が原価になるため、利益率が改善して見える場合がある。IFRSでは戻し入れ自体も利益改善要因になる。市況関連企業では数量、販売価格、評価損・戻し入れを分けて分析する。\n農産物・鉱産物等については一定の業界慣行・基準上の例外がある。すべての農産物・鉱産物が無条件に時価評価されるわけではない（IFRSではIAS 2の測定範囲の例外等）。"
+    "text": "6 財務分析への応用\n評価減は当期利益と資産を減少させるが、それ自体は非現金費用である。翌期に在庫を販売すると低い帳簿価額が原価になるため、利益率が改善して見える場合がある。IFRSでは戻し入れ自体も利益改善要因になる。市況関連企業では数量、販売価格、評価損・戻し入れを分けて分析する。"
   },
   {
     "objectID": "inventory-lower-of-cost-3-8.html#理解度チェック",
@@ -361,7 +361,7 @@
     "href": "earnings-per-share-3-6.html",
     "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
     "section": "",
-    "text": "1株当り利益（Earnings per share, EPS）は普通株主に帰属する利益を1株単位で示す指標である。企業全体の利益が増えていても、株式数がそれ以上に増加すればEPSは低下する。"
+    "text": "1株当たり利益（Earnings per share, EPS）は普通株主に帰属する利益を1株単位で示す指標である。企業全体の利益が増えていても、株式数がそれ以上に増加すればEPSは低下する。"
   },
   {
     "objectID": "earnings-per-share-3-6.html#基本1株当り利益basic-eps",
@@ -382,14 +382,14 @@
     "href": "earnings-per-share-3-6.html#treasury-stock-method自己株式法",
     "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
     "section": "3 Treasury stock method（自己株式法）",
-    "text": "3 Treasury stock method（自己株式法）\nオプションの行使により企業は株式を発行する一方、行使価格に相当する現金を受け取る。その現金で平均市場株価により自己株式を買い戻すと仮定して、純増株式数を求める。実際に買戻しを行うという意味ではない。\n\n\n\n\n\nflowchart LR\n A[\"オプション行使&lt;br/&gt;2,000株\"] --&gt; B[\"現金受領&lt;br/&gt;$20,000\"] --&gt; C[\"仮想的な自己株買戻し&lt;br/&gt;1,000株\"] --&gt; D[\"純増株式数&lt;br/&gt;1,000株\"]\n classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568\n classDef green fill:#dceee5,stroke:#83b39d,color:#285d46\n class A,B blue\n class C,D green\n\n\n\n\n\n\n\n3.1 計算例（p.212）\n当期利益 $100,000、加重平均株式数10,000株、オプション2,000株、行使価格 $10、年間平均株価 $20。\n\\[\\begin{aligned}\nBasic\\ EPS&=100,000/10,000=10\\\\\n純増株式数&=2,000-\\frac{2,000\\times10}{20}=1,000\\\\\nDiluted\\ EPS&=\\frac{100,000}{11,000}\\simeq9.09\n\\end{aligned}\\]\n一般式は \\(N(1-K/P)\\)（\\(N\\)：オプション数、\\(K\\)：行使価格、\\(P\\)：平均株価）。期中発行なら期間加重する。株式報酬では未認識報酬費用などの追加調整があり得るが、ここでは単純な現金行使を想定する。\n株価が行使価格以下の場合は通常、希薄化を生じない。平均株価が上昇するほど仮想買戻し株数が少なくなり、希薄化が大きくなる。"
+    "text": "3 Treasury stock method（自己株式法）\nオプションの行使により企業は株式を発行する一方、行使価格に相当する現金を受け取る。その現金で平均市場株価により自己株式を買い戻すと仮定して、株式の増加数を求める。\n\n\n\n\n\nflowchart LR\n A[\"オプション行使&lt;br/&gt;2,000株\"] --&gt; B[\"現金受領&lt;br/&gt;$20,000\"] --&gt; C[\"仮想的な自己株買戻し&lt;br/&gt;1,000株\"] --&gt; D[\"純増株式数&lt;br/&gt;1,000株\"]\n classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568\n classDef green fill:#dceee5,stroke:#83b39d,color:#285d46\n class A,B blue\n class C,D green\n\n\n\n\n\n\n計算例\n当期利益 $100,000、加重平均株式数10,000株、オプション2,000株、行使価格 $10、年間平均株価 $20。\n\\[\\begin{aligned}\nBasic\\ EPS&=100,000/10,000=10\\\\\n純増株式数&=2,000-\\frac{2,000\\times10}{20}=1,000\\\\\nDiluted\\ EPS&=\\frac{100,000}{11,000}\\simeq9.09\n\\end{aligned}\\]\n計算式からわかる通り、株価が行使価格以下の場合は買戻し株数の方が多くなるため、希薄化が生じない。平均株価が上昇するほど仮想買戻し株数が少なくなり、希薄化が大きくなる。"
   },
   {
     "objectID": "earnings-per-share-3-6.html#if-converted-method仮転換法",
     "href": "earnings-per-share-3-6.html#if-converted-method仮転換法",
     "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
     "section": "4 If converted method（仮転換法）",
-    "text": "4 If converted method（仮転換法）\n転換社債が期首（期中発行なら発行時）に普通株式へ転換されたと仮定する。負債が消滅するため支払金利も不要になるが、金利の節税効果も消える。そのため分子には税引後金利を加算する。\n\n4.1 計算例（pp.212–213）\n当期利益 $100,000、加重平均株式数10,000株。7月1日に額面 $100、クーポン7%の転換社債を2,000本発行。1本につき5株へ転換可能、税率40%。\n\\[\\begin{aligned}\n金利調整&=100\\times2,000\\times7\\%\\times\\frac{6}{12}\\times(1-0.4)=4,200\\\\\n株式数調整&=5\\times2,000\\times\\frac{6}{12}=5,000\\\\\nDiluted\\ EPS&=\\frac{100,000+4,200}{10,000+5,000}\\simeq6.95\n\\end{aligned}\\]\nBasic EPSは $10。転換で利益が増える効果より株式数の増加の方が大きいため、EPSは低下する。"
+    "text": "4 If converted method（仮転換法）\n転換社債が期首（期中発行なら発行時）に普通株式へ転換されたと仮定する。負債が消滅するため支払金利も不要になるが、金利の節税効果も消える。そのため分子には税調整後の金利を加算する。\n計算例\n当期利益 $100,000、加重平均株式数10,000株。7月1日に額面 $100、クーポン7%の転換社債を2,000本発行。1本につき5株へ転換可能、税率40%。\n\\[\\begin{aligned}\n金利調整&=100\\times2,000\\times7\\%\\times\\frac{6}{12}\\times(1-0.4)=4,200\\\\\n株式数調整&=5\\times2,000\\times\\frac{6}{12}=5,000\\\\\nDiluted\\ EPS&=\\frac{100,000+4,200}{10,000+5,000}\\simeq6.95\n\\end{aligned}\\]\nBasic EPSは $10。株式への転換で利益が増える効果より株式数の増加の方が大きいため、分母が膨らみ、EPSは低下する。"
   },
   {
     "objectID": "earnings-per-share-3-6.html#逆希薄化anti-dilution",
@@ -402,8 +402,8 @@
     "objectID": "earnings-per-share-3-6.html#財務分析への応用",
     "href": "earnings-per-share-3-6.html#財務分析への応用",
     "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
-    "section": "6 財務分析への応用",
-    "text": "6 財務分析への応用\nEPS増加の要因は純利益増加と株式数減少に分解できる。自己株買戻しによるEPS改善が事業の収益力改善を伴っているとは限らない。転換社債は転換されれば債務が減る一方、株主には希薄化が生じる。クレジット分析では転換条件、現金決済条項、満期時の返済資金も確認する。"
+    "section": "5 財務分析への応用",
+    "text": "5 財務分析への応用\nEPS増加の要因は純利益増加と株式数減少に分解できる。自己株買戻しによるEPS改善が事業の収益力改善を伴っているとは限らない。転換社債は転換されれば債務が減る一方、株主には希薄化が生じる。クレジット分析では転換条件、現金決済条項、満期時の返済資金も確認する。"
   },
   {
     "objectID": "earnings-per-share-3-6.html#理解度チェック",
@@ -564,7 +564,7 @@
     "href": "inventory-fifo-lifo-3-7.html#lifo-reserve",
     "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
     "section": "3 LIFO Reserve",
-    "text": "3 LIFO Reserve\n補足：異なる在庫評価方法を採用する企業を比較するため、LIFO Reserve（FIFO等とLIFOによる在庫評価額の差額）を利用する。FIFOとの差額として開示されている場合、次の調整が可能である。\n\\[\\begin{aligned}\nInventory_{FIFO}&=Inventory_{LIFO}+LIFO\\ Reserve\\\\\nCOGS_{FIFO}&=COGS_{LIFO}-\\Delta LIFO\\ Reserve\n\\end{aligned}\\]\n例えば期首Reserve 100、期末Reserve 150、LIFO COGS 900ならFIFO COGSは850。Reserveの増加50は当期の原価差であり、期末Reserve全額150を控除するわけではない。税率25%なら、単純化したBS調整では在庫＋150、繰延税金負債＋37.5、資本＋112.5となる。"
+    "text": "3 LIFO Reserve\n異なる在庫評価方法を採用する企業を比較するため、LIFO Reserve（FIFO等とLIFOによる在庫評価額の差額）を利用する。FIFOとの差額として開示されている場合、次の調整が可能である（ただ、在庫の評価法の比較まで決算書で開示してくれている発行体は見たことがありません．．．）\n\\[\\begin{aligned}\nInventory_{FIFO}&=Inventory_{LIFO}+LIFO\\ Reserve\\\\\nCOGS_{FIFO}&=COGS_{LIFO}-\\Delta LIFO\\ Reserve\n\\end{aligned}\\]"
   },
   {
     "objectID": "inventory-fifo-lifo-3-7.html#lifo-liquidationpp.217219",
@@ -586,5 +586,61 @@
     "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
     "section": "6 参考資料",
     "text": "6 参考資料\n\n勉強会参考資料 3-7（pp.215–220）、図表3-17～3-23。"
+  },
+  {
+    "objectID": "earnings-per-share-3-6.html#基本1株当たり利益basic-eps",
+    "href": "earnings-per-share-3-6.html#基本1株当たり利益basic-eps",
+    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
+    "section": "1 基本1株当たり利益（Basic EPS）",
+    "text": "1 基本1株当たり利益（Basic EPS）\n\\[\nBasic\\ EPS=\\frac{当期利益-優先配当}{加重平均株式数}\n\\]\n連結財務諸表では親会社の普通株主に帰属する利益を用いる。優先配当を控除するのは普通株主に帰属する利益だけを測るためであり、普通株式への配当は控除しない。\n\n1.1 加重平均株式数\n自己株式（Treasury shares）は含めない。\n\n\n\n取引\n加重平均株式数への反映\n\n\n\n\n増資\n発行時点以降の期間で加重\n\n\n自己株買戻し\n取得時点以降の期間で控除\n\n\n株式配当（Stock dividend）\n期首に実施したものとして遡及調整\n\n\n株式分割（Stock splits）\n期首に実施したものとして遡及調整\n\n\n\n例題を参照。増資、自社株買いは均すイメージ。\n株式分割は資金調達ではなく、既存の持分を細分化する行為。例えば2分割では株式数は2倍となるが企業全体の利益は変わらない。比較年度のEPSも同じ株式単位に調整する必要がある。"
+  },
+  {
+    "objectID": "earnings-per-share-3-6.html#希薄後1株当たり利益diluted-eps",
+    "href": "earnings-per-share-3-6.html#希薄後1株当たり利益diluted-eps",
+    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
+    "section": "2 希薄後1株当たり利益（Diluted EPS）",
+    "text": "2 希薄後1株当たり利益（Diluted EPS）\n転換社債、転換権付優先株、ストックオプション等が普通株式に転換されると、既存株主の1株当り利益が低下する可能性がある。Diluted EPSはこの潜在的な希薄化を反映する指標である。\n\n\n\n証券\n分子の調整\n分母の調整\n\n\n\n\nストックオプション・ワラント\n原則なし\n自己株式法による純増株式数\n\n\n転換権付優先株\n転換により不要になる優先配当\n転換で増える株式数\n\n\n転換社債\n転換により不要になる税引後支払金利\n転換で増える株式数\n\n\n\n上記のものが存在しない単純な資本構成（Simple capital structure）ではBasic EPSとDiluted EPSは一致する。"
+  },
+  {
+    "objectID": "earnings-per-share-3-6.html#クレジット分析での利用",
+    "href": "earnings-per-share-3-6.html#クレジット分析での利用",
+    "title": "3-6 1株当り利益 ― Basic EPSとDiluted EPS",
+    "section": "5 クレジット分析での利用",
+    "text": "5 クレジット分析での利用\nデット投資家目線では、EPSの低下を受けた株価の下落はエクイティクッションの縮小につながる点でネガティブ。ただし、中核的な指標ではない。"
+  },
+  {
+    "objectID": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定",
+    "href": "inventory-lower-of-cost-3-8.html#u.s.gaap-lifo在庫に低価法を適用する際の時価の決定",
+    "title": "3-8 在庫の評価方法 ― その2（低価法）",
+    "section": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定",
+    "text": "4 U.S.GAAP LIFO在庫に低価法を適用する際の時価の決定\n\n上限：NRV\n再調達価格（Current replacement cost）\n下限：NRV − Normal profit margin（通常の利益額）\n\n上限は販売によって実際に回収できる金額を示しており、過剰な資産計上を防止。一方、下限は、在庫の過度な評価切り下げによって翌期の過大な利益計上を防止している。\n\\[Market=\\operatorname{median}(NRV,Replacement\\ cost,NRV-Normal\\ profit)\\]\n\\[在庫評価額=\\min(Cost,Market)\\]\n\n\n\n\n\nflowchart LR\n A[\"再調達価格\"] --&gt; B{\"NRVを超える？\"}\n B -- Yes --&gt; C[\"上限：NRV\"]\n B -- No --&gt; D{\"NRV−通常利益を下回る？\"}\n D -- Yes --&gt; E[\"下限：NRV−通常利益\"]\n D -- No --&gt; F[\"再調達価格\"]\n C --&gt; G[\"取得原価と比較し低い方\"]\n E --&gt; G\n F --&gt; G\n classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568\n classDef green fill:#dceee5,stroke:#83b39d,color:#285d46\n class A,B,D blue\n class C,E,F,G green"
+  },
+  {
+    "objectID": "inventory-lower-of-cost-3-8.html#計算例",
+    "href": "inventory-lower-of-cost-3-8.html#計算例",
+    "title": "3-8 在庫の評価方法 ― その2（低価法）",
+    "section": "5 計算例",
+    "text": "5 計算例\n\n\n\n項目\n金額\n\n\n\n\nHistorical cost\n$210\n\n\nEstimated selling price\n$225\n\n\nEstimated selling cost\n$22\n\n\nNRV\n$203\n\n\nReplacement cost\n$197\n\n\nNormal profit margin（利益額）\n$12\n\n\n\nIFRSでは \\(\\min(210,203)=203\\) となり、評価損は $7。翌期NRVが $213 に回復すると帳簿価額は $210、戻し入れは $7 となる。\n補足として同じ数値をU.S.GAAPのLIFOに当てはめると、下限は \\(203-12=191\\)。再調達価格197は上下限内なのでMarketは197、評価損は13となる。翌期の戻し入れは原則として認められない。\n\n\n\n時点\nIFRS\nU.S.GAAP（FIFO）\nU.S.GAAP（LIFO、補足計算）\n\n\n\n\n取得時\n210\n210\n210\n\n\n評価減後\n203\n203\n197\n\n\n翌期NRV回復後\n210\n203\n197\n\n\n\n同じ在庫を継続保有し、追加の評価減がない場合。"
+  },
+  {
+    "objectID": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異",
+    "href": "inventory-fifo-lifo-3-7.html#fifoとlifoの差異",
+    "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
+    "section": "2 FIFOとLIFOの差異",
+    "text": "2 FIFOとLIFOの差異\n仕入価格が継続的に上昇し、古いLIFO在庫を取り崩さない場合の一般的な比較。\n\n\n\n\n\n\n\n\n\n評価方法\n売上原価（インフレ時）\n期末在庫（インフレ時）\n利益水準\n\n\n\n\nFIFO（U.S.GAAP, IFRS）\n昔の購入価格（低い）\n最近の購入価格（高い）\n高い\n\n\nLIFO（U.S.GAAP only）\n最近の購入価格（高い）\n昔の購入価格（低い）\n低い\n\n\nWeighted average cost\n平均価格（中間）\n平均価格（中間）\n中間\n\n\n\nLIFOは最近の原価を売上に対応させるため、インフレ時の利益は現在の仕入コストに近い。一方、BSには古い取得原価が残るため、在庫の現在価値から乖離し得る。税務上もLIFOを用いれば、利益の低下によって税金が少なくなる可能性がある。税効果がなければ原価配分だけで現金収支は変わらない。"
+  },
+  {
+    "objectID": "inventory-fifo-lifo-3-7.html#lifo-liquidation",
+    "href": "inventory-fifo-lifo-3-7.html#lifo-liquidation",
+    "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
+    "section": "4 LIFO Liquidation",
+    "text": "4 LIFO Liquidation\n購入数量が販売数量を下回ると、古いLIFO在庫が売上原価に流入する。インフレ下では現在の仕入価格より低い原価が流入するため、COGSが低下し、利益が一時的に改善する。"
+  },
+  {
+    "objectID": "inventory-fifo-lifo-3-7.html#財務分析上の着眼点",
+    "href": "inventory-fifo-lifo-3-7.html#財務分析上の着眼点",
+    "title": "3-7 在庫の評価方法 ― その1（FIFOとLIFO）",
+    "section": "5 財務分析上の着眼点",
+    "text": "5 財務分析上の着眼点\n利益率の改善が価格決定力や生産効率の改善ではなく、古い在庫原価の取崩しに起因する可能性がある。LIFO Reserveの減少は手掛かりだが、価格下落等でも減少するため、それだけでLiquidationと断定しない。在庫数量、注記の利益影響額、翌期の補充コストも確認する。"
   }
 ]

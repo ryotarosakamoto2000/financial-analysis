@@ -148,11 +148,10 @@ window.Quarto = {
    
   <ul class="collapse">
   <li><a href="#fifoとlifo" id="toc-fifoとlifo" class="nav-link active" data-scroll-target="#fifoとlifo"><span class="header-section-number">1</span> FIFOとLIFO</a></li>
-  <li><a href="#fifoとlifoの差異図表3-173-21" id="toc-fifoとlifoの差異図表3-173-21" class="nav-link" data-scroll-target="#fifoとlifoの差異図表3-173-21"><span class="header-section-number">2</span> FIFOとLIFOの差異（図表3-17、3-21）</a></li>
+  <li><a href="#fifoとlifoの差異" id="toc-fifoとlifoの差異" class="nav-link" data-scroll-target="#fifoとlifoの差異"><span class="header-section-number">2</span> FIFOとLIFOの差異</a></li>
   <li><a href="#lifo-reserve" id="toc-lifo-reserve" class="nav-link" data-scroll-target="#lifo-reserve"><span class="header-section-number">3</span> LIFO Reserve</a></li>
-  <li><a href="#lifo-liquidationpp.217219" id="toc-lifo-liquidationpp.217219" class="nav-link" data-scroll-target="#lifo-liquidationpp.217219"><span class="header-section-number">4</span> LIFO Liquidation（pp.217–219）</a></li>
-  <li><a href="#理解度チェック" id="toc-理解度チェック" class="nav-link" data-scroll-target="#理解度チェック"><span class="header-section-number">5</span> 理解度チェック</a></li>
-  <li><a href="#参考資料" id="toc-参考資料" class="nav-link" data-scroll-target="#参考資料"><span class="header-section-number">6</span> 参考資料</a></li>
+  <li><a href="#lifo-liquidation" id="toc-lifo-liquidation" class="nav-link" data-scroll-target="#lifo-liquidation"><span class="header-section-number">4</span> LIFO Liquidation</a></li>
+  <li><a href="#財務分析上の着眼点" id="toc-財務分析上の着眼点" class="nav-link" data-scroll-target="#財務分析上の着眼点"><span class="header-section-number">5</span> 財務分析上の着眼点</a></li>
   </ul>
 </nav>
     </div>
@@ -264,8 +263,8 @@ window.Quarto = {
 </table>
 </section>
 </section>
-<section id="fifoとlifoの差異図表3-173-21" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="fifoとlifoの差異図表3-173-21"><span class="header-section-number">2</span> FIFOとLIFOの差異（図表3-17、3-21）</h2>
+<section id="fifoとlifoの差異" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="fifoとlifoの差異"><span class="header-section-number">2</span> FIFOとLIFOの差異</h2>
 <p>仕入価格が継続的に上昇し、古いLIFO在庫を取り崩さない場合の一般的な比較。</p>
 <table class="caption-top table">
 <colgroup>
@@ -307,134 +306,19 @@ window.Quarto = {
 </section>
 <section id="lifo-reserve" class="level2" data-number="3">
 <h2 data-number="3" class="anchored" data-anchor-id="lifo-reserve"><span class="header-section-number">3</span> LIFO Reserve</h2>
-<p>補足：異なる在庫評価方法を採用する企業を比較するため、LIFO Reserve（FIFO等とLIFOによる在庫評価額の差額）を利用する。FIFOとの差額として開示されている場合、次の調整が可能である。</p>
+<p>異なる在庫評価方法を採用する企業を比較するため、LIFO Reserve（FIFO等とLIFOによる在庫評価額の差額）を利用する。FIFOとの差額として開示されている場合、次の調整が可能である（ただ、在庫の評価法の比較まで決算書で開示してくれている発行体は見たことがありません．．．）</p>
 <p><span class="math display">\[\begin{aligned}
 Inventory_{FIFO}&amp;=Inventory_{LIFO}+LIFO\ Reserve\\
 COGS_{FIFO}&amp;=COGS_{LIFO}-\Delta LIFO\ Reserve
 \end{aligned}\]</span></p>
-<p>例えば期首Reserve 100、期末Reserve 150、LIFO COGS 900ならFIFO COGSは850。Reserveの増加50は当期の原価差であり、期末Reserve全額150を控除するわけではない。税率25%なら、単純化したBS調整では在庫＋150、繰延税金負債＋37.5、資本＋112.5となる。</p>
 </section>
-<section id="lifo-liquidationpp.217219" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="lifo-liquidationpp.217219"><span class="header-section-number">4</span> LIFO Liquidation（pp.217–219）</h2>
-<p>購入数量が販売数量を下回ると、古いLIFO在庫の層が売上原価に流入する。インフレ下では現在の仕入価格より低い原価が認識され、利益が一時的に改善する。</p>
-<section id="図表3-22の計算例" class="level3" data-number="4.1">
-<h3 data-number="4.1" class="anchored" data-anchor-id="図表3-22の計算例"><span class="header-section-number">4.1</span> 図表3-22の計算例</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>購入年</th>
-<th style="text-align: right;">個数</th>
-<th style="text-align: right;">購入単価</th>
-<th style="text-align: right;">在庫金額</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>2024</td>
-<td style="text-align: right;">240</td>
-<td style="text-align: right;">$10</td>
-<td style="text-align: right;">$2,400</td>
-</tr>
-<tr class="even">
-<td>2025</td>
-<td style="text-align: right;">280</td>
-<td style="text-align: right;">$11</td>
-<td style="text-align: right;">$3,080</td>
-</tr>
-<tr class="odd">
-<td>2026</td>
-<td style="text-align: right;">280</td>
-<td style="text-align: right;">$12</td>
-<td style="text-align: right;">$3,360</td>
-</tr>
-<tr class="even">
-<td>2027年期首</td>
-<td style="text-align: right;">800</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">$8,840</td>
-</tr>
-</tbody>
-</table>
-<p>2027年は仕入ゼロ、560個を販売。現在の仕入単価は $14 とする。</p>
-<p><span class="math display">\[COGS=280\times12+280\times11=6,440\]</span></p>
-<p><span class="math display">\[End.\ Inventory=240\times10=2,400\]</span></p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>項目</th>
-<th style="text-align: right;">通常どおり560個を補充した場合</th>
-<th style="text-align: right;">Liquidation発生</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>売上原価</td>
-<td style="text-align: right;">7,840</td>
-<td style="text-align: right;">6,440</td>
-</tr>
-<tr class="even">
-<td>粗利益の差</td>
-<td style="text-align: right;">—</td>
-<td style="text-align: right;">+1,400</td>
-</tr>
-</tbody>
-</table>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart LR
- A["販売560個&lt;br/&gt;仕入ゼロ"] --&gt; B["古い在庫層を取崩し"] --&gt; C["COGS低下&lt;br/&gt;$1,400"] --&gt; D["一時的な利益増加"]
- classDef blue fill:#e0ebf7,stroke:#85a5c9,color:#244568
- classDef amber fill:#f4e7d4,stroke:#c5a16c,color:#70522c
- class A,B blue
- class C,D amber
-</pre>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+<section id="lifo-liquidation" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="lifo-liquidation"><span class="header-section-number">4</span> LIFO Liquidation</h2>
+<p>購入数量が販売数量を下回ると、古いLIFO在庫が売上原価に流入する。インフレ下では現在の仕入価格より低い原価が流入するため、COGSが低下し、利益が一時的に改善する。</p>
 </section>
-<section id="財務分析上の着眼点" class="level3" data-number="4.2">
-<h3 data-number="4.2" class="anchored" data-anchor-id="財務分析上の着眼点"><span class="header-section-number">4.2</span> 財務分析上の着眼点</h3>
+<section id="財務分析上の着眼点" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="財務分析上の着眼点"><span class="header-section-number">5</span> 財務分析上の着眼点</h2>
 <p>利益率の改善が価格決定力や生産効率の改善ではなく、古い在庫原価の取崩しに起因する可能性がある。LIFO Reserveの減少は手掛かりだが、価格下落等でも減少するため、それだけでLiquidationと断定しない。在庫数量、注記の利益影響額、翌期の補充コストも確認する。</p>
-</section>
-</section>
-<section id="理解度チェック" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="理解度チェック"><span class="header-section-number">5</span> 理解度チェック</h2>
-<ol type="1">
-<li>インフレ下で通常、期末在庫が高くなるのはFIFOとLIFOのどちらか。</li>
-<li>LIFO Reserveが20増加した場合、FIFO換算のCOGSはLIFOよりいくら低いか。</li>
-<li>LIFO Liquidationによる利益増加を恒常的と考えてよいか。</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">ヒント</span>解答
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="1">
-<li>FIFO。</li>
-<li>20。</li>
-<li>原則として否。古い低原価在庫の取崩しは継続できるとは限らない。</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="参考資料" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="参考資料"><span class="header-section-number">6</span> 参考資料</h2>
-<ul>
-<li>勉強会参考資料 3-7（pp.215–220）、図表3-17～3-23。</li>
-</ul>
 
 
 </section>
